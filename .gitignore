@@ -1,3 +1,7 @@
 site-old/
 .playwright-mcp/
 .logo-prep/
+/*.htm
+/*.html
+/*.mhtml
+/*_files/

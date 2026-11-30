@@ -1,0 +1,164 @@
+/* TTH Business — navy & gold theme */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy: #10264A;
+  --navy-deep: #0B1B36;
+  --navy-panel: #16305C;
+  --gold: #D2A051;
+  --cream: #F3F1E8;
+  --cream-80: rgba(243,241,232,.8);
+  --cream-65: rgba(243,241,232,.65);
+  --cream-40: rgba(243,241,232,.4);
+}
+
+body {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  background: var(--navy);
+  color: var(--cream);
+  line-height: 1.65;
+  font-size: 16px;
+}
+
+h1, h2, h3, .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: normal; }
+
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+/* --- header --- */
+.site-header {
+  border-bottom: 1px solid rgba(210,160,81,.25);
+  background: var(--navy-deep);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap; gap: 12px;
+}
+.brand {
+  font-family: Georgia, serif;
+  font-size: 17px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--gold);
+  display: flex; align-items: center; gap: 12px;
+}
+.brand:hover { text-decoration: none; }
+.brand:hover img { opacity: .85; }
+.brand img { height: 38px; width: auto; display: block; }
+.main-nav { display: flex; gap: 26px; flex-wrap: wrap; }
+.main-nav a {
+  color: var(--cream-80); font-size: 15px; letter-spacing: .5px;
+}
+.main-nav a:hover, .main-nav a.active { color: var(--gold); text-decoration: none; }
+
+/* --- hero --- */
+.hero { padding: 96px 0 72px; text-align: center; }
+.hero .eyebrow {
+  font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 22px;
+}
+.hero h1 { font-size: 44px; line-height: 1.25; max-width: 780px; margin: 0 auto 22px; }
+.hero p.lead { font-size: 18px; color: var(--cream-80); max-width: 640px; margin: 0 auto 38px; }
+.divider { width: 64px; height: 1px; background: var(--gold); margin: 0 auto; }
+
+/* --- buttons --- */
+.btn-row { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-block; padding: 13px 32px; font-size: 15px;
+  letter-spacing: 1px; text-transform: uppercase; border-radius: 2px;
+}
+.btn-gold { background: var(--gold); color: var(--navy-deep); }
+.btn-gold:hover { background: #e2b264; text-decoration: none; color: var(--navy-deep); }
+.btn-outline { border: 1px solid var(--cream-40); color: var(--cream); }
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); text-decoration: none; }
+
+/* --- sections --- */
+.section { padding: 64px 0; }
+.section.alt { background: var(--navy-deep); }
+.section-head { text-align: center; margin-bottom: 48px; }
+.section-head h2 { font-size: 32px; margin-bottom: 14px; }
+.section-head p { color: var(--cream-65); max-width: 620px; margin: 0 auto; }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.grid.two { grid-template-columns: repeat(2, 1fr); }
+
+.card {
+  background: var(--navy-panel);
+  border: 1px solid rgba(210,160,81,.18);
+  border-radius: 4px; padding: 30px 26px;
+  transition: border-color .2s, transform .2s;
+}
+.card:hover { border-color: rgba(210,160,81,.55); transform: translateY(-2px); }
+.card h3 { font-size: 21px; color: var(--gold); margin-bottom: 12px; }
+.card p { color: var(--cream-80); font-size: 15px; }
+.card ul { margin-top: 12px; padding-left: 18px; color: var(--cream-80); font-size: 15px; }
+.card li { margin-bottom: 6px; }
+.card .num {
+  display: block; font-family: Georgia, serif; font-size: 30px;
+  color: var(--gold); margin-bottom: 10px;
+}
+
+/* --- text page blocks --- */
+.prose { max-width: 760px; margin: 0 auto; }
+.prose h2 { font-size: 28px; margin: 44px 0 14px; color: var(--gold); }
+.prose h2:first-child { margin-top: 0; }
+.prose p { color: var(--cream-80); margin-bottom: 16px; }
+.prose ul { color: var(--cream-80); margin: 0 0 16px 20px; }
+.prose li { margin-bottom: 8px; }
+.note {
+  border-left: 2px solid var(--gold);
+  padding: 14px 20px; background: var(--navy-panel);
+  color: var(--cream-80); font-size: 15px; margin: 28px 0;
+}
+
+/* --- contact blocks --- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 820px; margin: 0 auto; }
+.contact-line { margin-bottom: 22px; }
+.contact-line .label {
+  font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--cream-40); margin-bottom: 6px;
+}
+.contact-line a.big { font-size: 21px; color: var(--cream); border-bottom: 1px solid rgba(210,160,81,.4); }
+.contact-line a.big:hover { color: var(--gold); text-decoration: none; }
+
+/* --- imagery --- */
+.split {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 44px;
+  align-items: center; max-width: 980px; margin: 0 auto;
+}
+.img-frame {
+  border-radius: 6px; overflow: hidden;
+  border: 1px solid rgba(210,160,81,.35);
+  box-shadow: 0 18px 44px -18px rgba(0,0,0,.6);
+}
+.img-frame img { display: block; width: 100%; height: auto; }
+.split .prose { max-width: none; }
+
+/* --- cta band --- */
+.cta-band { text-align: center; padding: 72px 24px; background: var(--navy-deep); border-top: 1px solid rgba(210,160,81,.25); }
+.cta-band h2 { font-size: 30px; margin-bottom: 14px; }
+.cta-band p { color: var(--cream-65); margin-bottom: 30px; }
+
+/* --- footer --- */
+.site-footer {
+  background: var(--navy-deep); border-top: 1px solid rgba(210,160,81,.25);
+  padding: 40px 0; text-align: center; font-size: 14px; color: var(--cream-65);
+}
+.site-footer .brand { font-size: 14px; }
+.site-footer .foot-links { margin: 14px 0; display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; }
+.site-footer .foot-links a { color: var(--cream-65); }
+.site-footer .foot-links a:hover { color: var(--gold); }
+.site-footer .foot-logo { height: 46px; width: auto; }
+
+@media (max-width: 860px) {
+  .split { grid-template-columns: 1fr; }
+}
+
+/* --- responsive --- */
+@media (max-width: 860px) {
+  .grid, .grid.two { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .hero { padding: 64px 0 52px; }
+  .hero h1 { font-size: 30px; }
+  .section-head h2 { font-size: 26px; }
+}
