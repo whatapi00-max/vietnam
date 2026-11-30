@@ -12,6 +12,7 @@ const OUT = path.join(__dirname, 'site');
 const NAV = [
   ['Home', 'index.html', 'home'],
   ['Services', 'services/', 'services'],
+  ['Industries', 'industries/', 'industries'],
   ['Insights', 'insights/', 'insights'],
   ['About', 'about/', 'about'],
   ['Contact', 'contact/', 'contact'],
@@ -68,7 +69,7 @@ ${NAV.map(([label, href]) => `      <a href="${rel(root, href)}">${label}</a>`).
       <a href="tel:+84394430730">+84 394 430 730</a> ·
       <a href="tel:+84941573909">+84 941 573 909</a>
     </p>
-    <p style="margin-top:10px">Ho Chi Minh City, Vietnam · © 2026 TTH Business</p>
+    <p style="margin-top:10px">Ho Chi Minh City, Vietnam · <a href="${root}privacy/">Privacy</a> · © 2026 TTH Business</p>
   </div>
 </footer>
 
@@ -533,34 +534,66 @@ const svcProject = proseSection(`
 
 /* ---------------- insights pages ---------------- */
 
+const articleCard = (href, h3, p) =>
+  `      <a class="card" href="${href}/" style="display:block;color:inherit">
+        <h3>${h3}</h3>
+        <p>${p}</p>
+      </a>`;
+
 const insightsIndex = `
 <section class="section alt">
   <div class="wrap">
     <div class="grid two">
-      <a class="card" href="setting-up-company-vietnam-foreign-investor/" style="display:block;color:inherit">
-        <h3>Setting Up a Company in Vietnam as a Foreign Investor</h3>
-        <p>The two-certificate sequence, the decisions that control your timeline, and what actually happens after the ERC is issued.</p>
-      </a>
-      <a class="card" href="vietnam-market-entry-options/" style="display:block;color:inherit">
-        <h3>Vietnam Market Entry Options Compared</h3>
-        <p>Cross-border sales, distributors, representative offices, subsidiaries and JVs — an honest comparison of cost, speed and control.</p>
-      </a>
-      <a class="card" href="vietnam-work-permit-guide/" style="display:block;color:inherit">
-        <h3>Work Permits and TRCs for Foreign Staff in Vietnam</h3>
-        <p>Who needs a work permit, who qualifies for exemption, and the document chain that decides whether the application succeeds.</p>
-      </a>
-      <a class="card" href="vietnam-tax-basics-foreign-companies/" style="display:block;color:inherit">
-        <h3>Vietnam Tax Basics for Foreign-Invested Companies</h3>
-        <p>CIT, VAT, PIT and foreign contractor tax — what applies to a typical FDI company, when it is due, and the audit you cannot skip.</p>
-      </a>
-      <a class="card" href="vietnam-compliance-calendar/" style="display:block;color:inherit">
-        <h3>The Annual Compliance Calendar for a Vietnam LLC</h3>
-        <p>Every recurring obligation a foreign-invested company faces in a year — mapped so nothing is missed.</p>
-      </a>
-      <a class="card" href="vietnam-capital-bank-account-rules/" style="display:block;color:inherit">
-        <h3>Charter Capital and Bank Accounts: The 90-Day Rule</h3>
-        <p>How charter capital works in Vietnam, the contribution deadline new investors miss, and the bank account structure that keeps you compliant.</p>
-      </a>
+${[
+  articleCard('setting-up-company-vietnam-foreign-investor',
+    'Setting Up a Company in Vietnam as a Foreign Investor',
+    'The two-certificate sequence, the decisions that control your timeline, and what actually happens after the ERC is issued.'),
+  articleCard('vietnam-market-entry-options',
+    'Vietnam Market Entry Options Compared',
+    'Cross-border sales, distributors, representative offices, subsidiaries and JVs — an honest comparison of cost, speed and control.'),
+  articleCard('factory-setup-vietnam-checklist',
+    'Factory Setup in Vietnam: A Practical Checklist',
+    'Site selection, industrial zones, environmental approvals and the order of steps that keeps a factory project moving.'),
+  articleCard('representative-office-vs-company',
+    'Representative Office vs Company in Vietnam',
+    'What a rep office can and cannot do, when it makes sense, and when to skip straight to a full company.'),
+  articleCard('vietnam-work-permit-guide',
+    'Work Permits and TRCs for Foreign Staff in Vietnam',
+    'Who needs a work permit, who qualifies for exemption, and the document chain that decides whether the application succeeds.'),
+  articleCard('hiring-employees-vietnam',
+    'Hiring Employees in Vietnam: Contracts, Insurance, Payroll',
+    'Labour contract rules, the mandatory insurance trio, payroll withholding and the obligations employers forget.'),
+  articleCard('vietnam-tax-basics-foreign-companies',
+    'Vietnam Tax Basics for Foreign-Invested Companies',
+    'CIT, VAT, PIT and foreign contractor tax — what applies to a typical FDI company and the audit you cannot skip.'),
+  articleCard('vietnam-compliance-calendar',
+    'The Annual Compliance Calendar for a Vietnam LLC',
+    'Every recurring obligation a foreign-invested company faces in a year — mapped so nothing is missed.'),
+  articleCard('vietnam-capital-bank-account-rules',
+    'Charter Capital and Bank Accounts: The 90-Day Rule',
+    'How charter capital works, the contribution deadline new investors miss, and the account structure that keeps you compliant.'),
+  articleCard('ma-due-diligence-vietnam',
+    'Buying a Vietnamese Company: Due Diligence Basics',
+    'What to check before acquiring a Vietnamese business — registration, licences, land, labour, tax and contracts.'),
+  articleCard('vietnam-joint-venture-basics',
+    'Joint Ventures in Vietnam: Structure and Traps',
+    'Why JVs happen, the control and exit questions that decide whether they work, and how they are formed.'),
+  articleCard('vietnam-investment-incentives',
+    'Investment Incentives in Vietnam: What Exists and Who Qualifies',
+    'CIT preferences, land relief, duty exemptions and zone advantages — and the conditions that decide if they apply.'),
+  articleCard('document-legalization-apostille-vietnam',
+    'Document Legalisation and Apostille for Vietnam Filings',
+    'Why foreign documents need authentication, the notarise-legalise-translate chain, and what to legalise.'),
+  articleCard('beneficial-owner-reporting-vietnam',
+    'Beneficial Ownership (UBO) Reporting in Vietnam',
+    'Who counts as a beneficial owner, what must be declared, and why layered offshore structures need mapping first.'),
+  articleCard('setting-up-representative-office-vietnam',
+    'Setting Up a Representative Office in Vietnam',
+    'Conditions, registration and running rules for the lightest legal presence a foreign company can hold.'),
+  articleCard('vietnam-lease-review-guide',
+    'Office and Factory Leases in Vietnam: Review Points',
+    'Permitted use, deposits, exit rights, escalation and landlord title — what to check before signing.'),
+].join('\n')}
     </div>
   </div>
 </section>`;
@@ -727,6 +760,443 @@ const art6 = proseSection(`
         Setting up? We coordinate bank account opening and the capital contribution sequence so the paper trail is clean. <a href="../../contact/">Get in touch.</a>
       </div>`);
 
+/* ---------------- industries pages ---------------- */
+
+const industriesIndex = `
+<section class="section alt">
+  <div class="wrap">
+    <div class="grid two">
+      <a class="card" href="manufacturing-investors/" style="display:block;color:inherit">
+        <h3>Manufacturing Investors</h3>
+        <p>Site selection, industrial zones, factory licensing and the post-investment compliance a plant in Vietnam actually carries.</p>
+      </a>
+      <a class="card" href="technology-companies/" style="display:block;color:inherit">
+        <h3>Technology Companies</h3>
+        <p>Entity setup for software, IT services and digital businesses — plus hiring, data and contractor-tax points specific to tech.</p>
+      </a>
+      <a class="card" href="trading-distribution/" style="display:block;color:inherit">
+        <h3>Trading &amp; Distribution</h3>
+        <p>Import, wholesale and retail rights for foreign companies — what trading licences allow and what they do not.</p>
+      </a>
+      <a class="card" href="education-services/" style="display:block;color:inherit">
+        <h3>Education &amp; Training Providers</h3>
+        <p>Foreign-capital education institutions: the approval layers, the licensing authority and the operational conditions.</p>
+      </a>
+    </div>
+  </div>
+</section>`;
+
+const indManufacturing = proseSection(`
+      <h2>Setting up manufacturing in Vietnam</h2>
+      <p>Manufacturing is one of the most involved entry types in Vietnam — it combines the normal FDI approvals with land, construction and environmental layers. Done in the right order, it is predictable. Done out of order, it stalls for months.</p>
+
+      <h2>The decision chain</h2>
+      <ul>
+        <li><strong>Location first.</strong> Industrial zones and parks offer ready infrastructure and simplified land procedures; standalone sites offer flexibility. The choice shapes your approval path, utilities and incentives.</li>
+        <li><strong>Business lines.</strong> Manufacturing lines register the products made. Conditional production categories may need ministry-level comment on the IRC.</li>
+        <li><strong>Environment.</strong> Most factories need environmental approval or registration before construction or operation.</li>
+        <li><strong>Construction.</strong> Factory building triggers construction permits unless exempted; fire prevention design approval is a separate track.</li>
+      </ul>
+
+      <h2>Typical sequence</h2>
+      <ul>
+        <li>Site selection and lease/MOU with an industrial zone</li>
+        <li>IRC, then ERC for the manufacturing entity</li>
+        <li>Environmental procedures (report or registration depending on scale)</li>
+        <li>Construction and fire-safety approvals, then build-out</li>
+        <li>Equipment import, customs registration, utilities connection</li>
+        <li>Operational permits and first compliance filings</li>
+      </ul>
+
+      <h2>Where we help</h2>
+      <ul>
+        <li>Zone and site comparison — incentives, logistics, labour catchment</li>
+        <li>IRC/ERC applications with manufacturing business lines drafted correctly</li>
+        <li>Coordination of environmental, construction and customs steps with the responsible local parties</li>
+        <li>Ongoing compliance once the plant is running</li>
+      </ul>`);
+
+const indTech = proseSection(`
+      <h2>Tech companies entering Vietnam</h2>
+      <p>Software and IT-services businesses usually enter Vietnam for two reasons: selling into the market, or building a development/engineering team. The setup differs between the two — and so do the traps.</p>
+
+      <h2>Common structures</h2>
+      <ul>
+        <li><strong>Dev-center subsidiary.</strong> An LLC employing engineers serving the group abroad — intra-company services are the typical model.</li>
+        <li><strong>Trading-facing subsidiary.</strong> An LLC selling software/IT services to Vietnamese customers under local contracts.</li>
+        <li><strong>Contracting without an entity.</strong> Foreign tech firms can sometimes serve Vietnam clients cross-border — but foreign contractor tax and permanent-establishment risk need checking first.</li>
+      </ul>
+
+      <h2>Tech-specific points</h2>
+      <ul>
+        <li><strong>Business lines.</strong> Software production and IT services are registered activities; some digital products touch conditional areas (e.g., certain online services).</li>
+        <li><strong>Foreign contractor tax.</strong> Overseas vendors billing Vietnam entities attract FCT — apply it correctly to SaaS and cloud spend.</li>
+        <li><strong>Data rules.</strong> Handling personal data of users in Vietnam triggers protection obligations; transfers abroad need care.</li>
+        <li><strong>Transfer pricing.</strong> Dev-center cost-plus arrangements create related-party documentation duties from day one.</li>
+        <li><strong>Work permits.</strong> Foreign tech hires qualify under expert/technical categories, but documents still lead the timeline.</li>
+      </ul>
+
+      <div class="note">
+        Building a Vietnam dev team or selling into the market? <a href="../../contact/">Tell us your model</a> — we will outline the structure and the tax points.
+      </div>`);
+
+const indTrading = proseSection(`
+      <h2>Trading rights for foreign companies</h2>
+      <p>Vietnam treats trading as a licensed activity for foreign-invested companies. Owning a company is not the same as having the right to import, distribute, wholesale or retail — those rights are added through specific registrations and, for retail, a separate licence.</p>
+
+      <h2>What the layers look like</h2>
+      <ul>
+        <li><strong>Export/import rights</strong> — relatively straightforward registration alongside the business lines</li>
+        <li><strong>Distribution rights</strong> — wholesale and commission agency rights have their own registration layer</li>
+        <li><strong>Retail</strong> — a separate trading licence per outlet, with an economic-needs test in many cases</li>
+        <li><strong>Conditional goods</strong> — certain product categories (e.g., food, medical, chemicals, telecoms equipment) carry sector conditions on top</li>
+      </ul>
+
+      <h2>Common models we support</h2>
+      <ul>
+        <li>Import-plus-distribution subsidiary for international brands</li>
+        <li>Sourcing entity buying Vietnamese goods for export</li>
+        <li>E-commerce and marketplace structures</li>
+        <li>Logistics and warehousing coordination alongside trading rights</li>
+      </ul>
+
+      <div class="note">
+        The right licence stack depends on your goods and channels. <a href="../../contact/">Tell us what you sell</a> and we will map the registrations needed.
+      </div>`);
+
+const indEducation = proseSection(`
+      <h2>Foreign investment in Vietnamese education</h2>
+      <p>Education is a conditional sector in Vietnam — open to foreign investors, but through a defined institutional framework with approval layers above the normal company-registration path.</p>
+
+      <h2>What the framework involves</h2>
+      <ul>
+        <li>A foreign-invested education institution requires its own establishment approval in addition to investment and enterprise registration</li>
+        <li>Capital, facilities and programme conditions apply — minimum investment levels and capacity requirements exist for most institution types</li>
+        <li>Different rules cover kindergartens, schools, universities and short-course training centres — the category decides the licensing authority and conditions</li>
+        <li>Foreign teacher recruitment brings its own qualification and permit requirements</li>
+      </ul>
+
+      <h2>How projects typically proceed</h2>
+      <ul>
+        <li>Feasibility and category selection — what type of institution you are licensed to run</li>
+        <li>Investment approval at the required government level</li>
+        <li>Company and institutional registration in sequence</li>
+        <li>Facility, curriculum and staffing approvals before opening</li>
+        <li>Ongoing education-authority compliance once operating</li>
+      </ul>
+
+      <div class="note">
+        Education projects have more approval layers than most sectors — sequencing matters. <a href="../../contact/">Talk to us early</a> so the plan is built around the real order of approvals.
+      </div>`);
+
+/* ---------------- privacy page ---------------- */
+
+const privacyBody = `
+<section class="section alt">
+  <div class="wrap">
+    <div class="prose">
+      <h2>What we collect</h2>
+      <p>This website does not use contact forms, analytics trackers or advertising cookies. The only personal data we receive is what you choose to send us directly — by email, phone or WhatsApp.</p>
+
+      <h2>How we use it</h2>
+      <ul>
+        <li>To respond to your enquiry and advise on your matter</li>
+        <li>To perform any engagement you retain us for</li>
+        <li>To meet obligations required by Vietnamese law where applicable</li>
+      </ul>
+      <p>We do not sell, rent or share your personal data with third parties for marketing.</p>
+
+      <h2>How long we keep it</h2>
+      <p>Enquiry correspondence that does not lead to an engagement is not retained longer than needed for reasonable follow-up. Matter files are kept for the engagement and any period required by law or professional practice.</p>
+
+      <h2>Your rights</h2>
+      <p>You may ask us at any time what personal data we hold about you, request correction, or request deletion where we are not required to keep it. Write to <a href="mailto:tthservices.info@gmail.com">tthservices.info@gmail.com</a>.</p>
+
+      <div class="note">
+        Questions about this notice? Contact us at <a href="mailto:tthservices.info@gmail.com">tthservices.info@gmail.com</a>.
+      </div>
+    </div>
+  </div>
+</section>`;
+
+/* ---------------- insights articles (batch 2) ---------------- */
+
+const art7 = proseSection(`
+      <p><em>Practical guide — requirements vary by project and location.</em></p>
+      <h2>Before you commit to a site</h2>
+      <ul>
+        <li>Confirm your products' business lines and any production conditions</li>
+        <li>Compare industrial zones on land cost, utilities, logistics and labour supply</li>
+        <li>Check the zone's remaining lease term and master plan status</li>
+        <li>Estimate the full approval timeline — environmental and construction steps dominate it</li>
+      </ul>
+
+      <h2>The approval track</h2>
+      <ul>
+        <li>Land/sublease arrangement with the industrial zone</li>
+        <li>IRC and ERC for the manufacturing company</li>
+        <li>Environmental procedures scaled to the project's size and sector</li>
+        <li>Construction permit and fire-prevention design approval</li>
+        <li>Fit-out, machinery import and customs registration</li>
+        <li>Operational licences and commencement of compliance reporting</li>
+      </ul>
+
+      <h2>What catches investors out</h2>
+      <ul>
+        <li>Signing a land commitment before confirming the zone can host your production category</li>
+        <li>Underestimating environmental procedures for the specific product line</li>
+        <li>Importing machinery before the customs and tax registrations exist</li>
+        <li>Treating fire-safety approval as an afterthought — it gates operation</li>
+      </ul>
+
+      <div class="note">
+        Evaluating factory setup? <a href="../../contact/">Send us the product and target region</a> — we will outline the approval sequence.
+      </div>`);
+
+const art8 = proseSection(`
+      <p><em>Common comparison — the right answer depends on what you need the entity to do.</em></p>
+      <h2>What a representative office is</h2>
+      <p>A representative office is a registered presence that exists to liaise, research and promote its parent company. It is not a separate legal entity and — the decisive point — <strong>it cannot conduct business</strong>: no selling, no invoicing, no customer contracts, no profit-making activities.</p>
+
+      <h2>What it can and cannot do</h2>
+      <ul>
+        <li><strong>Can:</strong> hire staff (through permitted arrangements), lease an office, research the market, coordinate with partners, promote the parent brand.</li>
+        <li><strong>Cannot:</strong> sign sales contracts, issue invoices, earn revenue, or act for the parent in commercial transactions.</li>
+      </ul>
+
+      <h2>When it makes sense</h2>
+      <ul>
+        <li>Exploring Vietnam before committing capital</li>
+        <li>Managing distributors or suppliers without selling directly</li>
+        <li>A lightweight presence while the parent builds the business case for a full company</li>
+      </ul>
+
+      <h2>When to skip straight to a company</h2>
+      <ul>
+        <li>You will invoice Vietnamese customers — you need the LLC</li>
+        <li>You want to hire engineers or staff producing deliverable work — grey territory for a rep office</li>
+        <li>The parent expects the Vietnam operation to sign contracts of any commercial kind</li>
+      </ul>
+
+      <div class="note">
+        Choosing between the two? <a href="../../contact/">Tell us what the Vietnam office will actually do</a> — the honest answer is usually quick.
+      </div>`);
+
+const art9 = proseSection(`
+      <p><em>Employment basics — thresholds and rates change; verify current figures.</em></p>
+      <h2>Labour contracts</h2>
+      <p>Vietnam recognises definite-term and indefinite-term labour contracts. A definite-term contract can be renewed once before the employment converts to indefinite status — plan headcount commitments with that in mind. Contracts must cover the prescribed contents; foreign-employee contracts additionally interact with work permit terms.</p>
+
+      <h2>The insurance trio</h2>
+      <ul>
+        <li><strong>Social insurance</strong> — retirement, sickness, maternity and occupational coverage; mandatory for employees under contract</li>
+        <li><strong>Health insurance</strong> — mandatory alongside social insurance</li>
+        <li><strong>Unemployment insurance</strong> — applies to employees on definite-term and indefinite contracts</li>
+      </ul>
+      <p>Contributions are shared between employer and employee and calculated on the insurance-declared salary — which is not always identical to the gross salary.</p>
+
+      <h2>Payroll and PIT</h2>
+      <ul>
+        <li>Employers withhold and declare PIT monthly or quarterly</li>
+        <li>Annual PIT finalisation applies to the workforce</li>
+        <li>Foreign employees' tax residency status changes the calculation — 183 days is the basic line, but registration matters too</li>
+      </ul>
+
+      <h2>Obligations employers forget</h2>
+      <ul>
+        <li>Internal labour regulations once the workforce reaches ten employees</li>
+        <li>Periodic labour reports to the labour authority</li>
+        <li>Occupational safety training records</li>
+      </ul>
+
+      <div class="note">
+        Building a Vietnam team? <a href="../../contact/">Ask about HR and immigration support</a> — we coordinate the setup so payroll and permits stay consistent.
+      </div>`);
+
+const art10 = proseSection(`
+      <p><em>For investors buying into, or buying out, a Vietnamese business.</em></p>
+      <h2>What due diligence is really for</h2>
+      <p>In Vietnam, the purpose of diligence is not just to value the target — it is to find out whether the company you are buying is the company you think it is. Registration particulars, licences, land rights and liabilities all need checking against reality.</p>
+
+      <h2>What to check</h2>
+      <ul>
+        <li><strong>Registration chain.</strong> IRC/ERC history, amendment records, actual business lines versus what is registered, charter capital actually contributed.</li>
+        <li><strong>Licences.</strong> Every sector licence the business relies on — valid, in the right entity name, transferable or not.</li>
+        <li><strong>Land and premises.</strong> Land-use-right certificates, lease terms, sublease rights in industrial zones.</li>
+        <li><strong>Labour.</strong> Contracts, insurance arrears, foreign-worker permits.</li>
+        <li><strong>Tax.</strong> Filing history, open inspections, exposure on transfer pricing and foreign contractor tax.</li>
+        <li><strong>Contracts and litigation.</strong> Key customer/supplier terms, disputes, pledges and security interests.</li>
+      </ul>
+
+      <h2>Deal mechanics that matter</h2>
+      <ul>
+        <li>Share purchases by foreign investors can themselves need approval — particularly where the target holds land or operates in a conditional sector</li>
+        <li>Ownership caps may apply after acquisition, not just at setup</li>
+        <li>Completion typically involves registration changes at investment and enterprise level</li>
+      </ul>
+
+      <div class="note">
+        We coordinate diligence document collection, local checks and the approval sequence for acquisitions. <a href="../../contact/">Outline the target and we will explain the process.</a>
+      </div>`);
+
+const art11 = proseSection(`
+      <p><em>Incentives change by year and location — treat this as orientation, not a quotation.</em></p>
+      <h2>What kinds of incentives exist</h2>
+      <ul>
+        <li><strong>CIT preferences</strong> — reduced rates and holiday periods for encouraged sectors, locations and large projects</li>
+        <li><strong>Land-related preferences</strong> — rent reductions or exemptions in encouraged locations and zones</li>
+        <li><strong>Import duty relief</strong> — exemptions on goods imported to form fixed assets, and on certain inputs in encouraged projects</li>
+        <li><strong>Zone-level advantages</strong> — industrial, economic and high-tech zones bundle infrastructure and administrative streamlining</li>
+      </ul>
+
+      <h2>Who actually qualifies</h2>
+      <p>Incentives attach to <em>what you do and where</em>, not simply to being foreign. Encouraged sectors (e.g., high-tech, supporting industry, R&amp;D, education, healthcare, certain manufacturing) and disadvantaged locations receive the strongest treatment. The same project can qualify differently in a different district.</p>
+
+      <h2>Practical cautions</h2>
+      <ul>
+        <li>Incentives are often self-assessed against conditions — if the conditions are later judged unmet, back taxes and interest follow</li>
+        <li>Some reliefs require registration or certification, not just eligibility</li>
+        <li>Headline rates in marketing material are rarely the effective outcome — model the real cash effect</li>
+      </ul>
+
+      <div class="note">
+        We can screen your project's likely incentive position as part of market-entry advisory. <a href="../../contact/">Contact us</a> with the sector and location.
+      </div>`);
+
+const art12 = proseSection(`
+      <p><em>Structuring notes — JV terms are deal-specific; this covers the recurring issues.</em></p>
+      <h2>Why JVs happen in Vietnam</h2>
+      <ul>
+        <li>The sector caps foreign ownership — a Vietnamese partner is mandatory</li>
+        <li>The partner brings licences, land, customers or distribution you cannot easily build</li>
+        <li>Risk-sharing on a market you are still learning</li>
+      </ul>
+
+      <h2>The questions that decide whether it works</h2>
+      <ul>
+        <li><strong>Control.</strong> Vietnam reserves some decisions to defined voting thresholds — understand what your percentage actually controls, not just what it owns.</li>
+        <li><strong>Contributions.</strong> Capital, assets, land-use rights and IP each contribute differently — and are valued differently.</li>
+        <li><strong>Exit.</strong> Deadlock resolution, buy-out mechanics and transfer restrictions decide whether you can ever leave.</li>
+        <li><strong>Compliance.</strong> Who controls seals, bank accounts and filings day to day — control of the paperwork is control of the company.</li>
+      </ul>
+
+      <h2>Formation notes</h2>
+      <ul>
+        <li>A JV is usually an LLC or JSC owned jointly — formed through the normal IRC/ERC path, with the JV agreement as the foundation</li>
+        <li>Partner diligence matters as much as partner chemistry — verify licences, litigation, finances and beneficial owners before the agreement</li>
+      </ul>
+
+      <div class="note">
+        Negotiating a JV? We coordinate local checks and the approval sequence alongside your counsel. <a href="../../contact/">Get in touch.</a>
+      </div>`);
+
+const art13 = proseSection(`
+      <p><em>Document logistics — the step that silently decides your filing timeline.</em></p>
+      <h2>Why foreign documents need work</h2>
+      <p>Vietnamese authorities will not accept overseas corporate and personal documents as-is. Before a Vietnamese filing can rely on them, foreign documents typically need a chain of authentication — and then certified translation into Vietnamese.</p>
+
+      <h2>The usual chain</h2>
+      <ul>
+        <li><strong>Notarisation</strong> in the country of issue</li>
+        <li><strong>Apostille or consular legalisation</strong> — apostille where the issuing country and Vietnam's treaty position allows it; otherwise legalisation via the foreign ministry and the Vietnamese embassy</li>
+        <li><strong>Certified translation</strong> into Vietnamese for submission</li>
+      </ul>
+
+      <h2>What to legalise</h2>
+      <ul>
+        <li>Investor-side corporate documents: incorporation certificates, registers, authorisations</li>
+        <li>Financial-capacity evidence for the investment project</li>
+        <li>Personal documents for work permits: degrees, experience letters, criminal records, marriage/birth certificates for dependents</li>
+      </ul>
+
+      <h2>Practical advice</h2>
+      <ul>
+        <li>Start legalisation in the home country early — it is regularly the longest lead time in a setup</li>
+        <li>Check validity windows: some documents (criminal records, health checks) expire quickly for filing purposes</li>
+        <li>Use translators whose certification the receiving authority accepts — a rejected translation resets the clock</li>
+      </ul>
+
+      <div class="note">
+        We coordinate the document chain end to end — legalisation, translation and filing. <a href="../../contact/">Send us your document list</a> for a sequence and timeline.
+      </div>`);
+
+const art14 = proseSection(`
+      <p><em>Reporting duty — applies to most Vietnamese companies, including yours.</em></p>
+      <h2>What the obligation is</h2>
+      <p>Vietnam requires companies to identify and report their beneficial owners — the real individuals who ultimately own or control the entity — to the business registration authority. For foreign-invested companies with layered offshore structures, this means tracing ownership down to natural persons.</p>
+
+      <h2>Who counts as a beneficial owner</h2>
+      <ul>
+        <li>Individuals with a qualifying share of ownership or voting rights (the regime uses a threshold concept)</li>
+        <li>Individuals who control the company by other means — appointment power, agreements, dominance over decisions</li>
+        <li>Where no individual qualifies, the senior managing official concept fills the gap</li>
+      </ul>
+
+      <h2>What to file and when</h2>
+      <ul>
+        <li>Beneficial-owner information accompanies enterprise registration and must be kept current — changes are reported within the prescribed period</li>
+        <li>The company's own register of beneficial owners must also be maintained at the office</li>
+      </ul>
+
+      <h2>Why it matters for foreign structures</h2>
+      <ul>
+        <li>Nominee layers must be untangled to real persons — a holding company name is not an answer</li>
+        <li>Groups should map the chain to individuals before filing season, not during it</li>
+        <li>Penalties exist for missing or false declarations</li>
+      </ul>
+
+      <div class="note">
+        Need your ownership chain mapped for filing? <a href="../../contact/">Send us your structure chart</a> — we will identify what must be declared.
+      </div>`);
+
+const art15 = proseSection(`
+      <p><em>Setup guide for the lightest legal presence a foreign company can hold in Vietnam.</em></p>
+      <h2>What a rep office is for</h2>
+      <p>A representative office lets a foreign company keep boots on the ground without creating a taxable trading entity. It exists to liaise, research the market and promote the parent — and it stops there.</p>
+
+      <h2>Conditions and registration</h2>
+      <ul>
+        <li>The parent company must generally have operated for a minimum period before applying</li>
+        <li>Registration is with the provincial industry-and-trade authority, producing a rep office licence with a defined term</li>
+        <li>A chief representative is appointed; the office registers a seal, tax code and address like a company</li>
+      </ul>
+
+      <h2>Running a rep office</h2>
+      <ul>
+        <li>Funded entirely by the parent — it earns nothing locally</li>
+        <li>Employs staff, which triggers labour registration, insurance and PIT duties even without revenue</li>
+        <li>Reports periodically on its activities and must renew its licence to continue</li>
+      </ul>
+
+      <h2>Upgrade path</h2>
+      <p>Many investors run a rep office for 6–18 months, then incorporate an LLC once the business case is proven. The rep office does not "convert" — the company is formed separately and the office is wound down or kept for liaison alongside it.</p>
+
+      <div class="note">
+        Considering a rep office as your first step? <a href="../../contact/">Tell us the parent's home country and purpose</a> — we will confirm eligibility and the filing path.
+      </div>`);
+
+const art16 = proseSection(`
+      <p><em>Leasing notes — Vietnam office and industrial leases have their own traps.</em></p>
+      <h2>Before you sign</h2>
+      <ul>
+        <li><strong>Use rights.</strong> Confirm the permitted use covers your registered business lines — some buildings restrict FDI or manufacturing tenants.</li>
+        <li><strong>Registration.</strong> Your registered address is the lease address; a bad address means filing problems later.</li>
+        <li><strong>Term and renewal.</strong> Match the lease term to your investment horizon; Vietnamese leases commonly run 3–5 years for offices and longer for factories.</li>
+      </ul>
+
+      <h2>Clauses to review hard</h2>
+      <ul>
+        <li><strong>Deposit and reinstatement.</strong> Deposits of several months are normal — check what triggers forfeiture and what condition you must restore.</li>
+        <li><strong>Early exit.</strong> Break rights and notice periods differ widely; subletting often needs landlord consent.</li>
+        <li><strong>Escalation.</strong> Rent review formulas and service-charge caps decide your real cost in year three.</li>
+        <li><strong>Fit-out approvals.</strong> Construction sign-off and fire-safety responsibility for your own works.</li>
+        <li><strong>Landlord title.</strong> Verify the lessor actually holds the right to lease — sublease chains without head-lease consent are a real risk.</li>
+      </ul>
+
+      <div class="note">
+        Signing a lease for a Vietnam office or site? <a href="../../contact/">Have it reviewed first</a> — we coordinate lease review with licensed local counsel.
+      </div>`);
+
 /* ---------------- page registry ---------------- */
 
 const PAGES = [
@@ -850,6 +1320,134 @@ const PAGES = [
     h1: 'Charter Capital and Bank Accounts: The 90-Day Rule',
     lead: 'The contribution deadline new investors miss, and the account structure that keeps you compliant.',
     body: art6 + ctaBand('../../', 'Setting up your capital structure?', 'We coordinate bank accounts and the contribution sequence end to end.') },
+
+  { file: 'insights/factory-setup-vietnam-checklist/index.html', root: '../../', active: 'insights',
+    title: 'Factory Setup in Vietnam: A Practical Checklist — TTH Business',
+    desc: 'Factory setup in Vietnam: site selection, industrial zones, environmental and construction approvals, and the order that works.',
+    eyebrow: 'Insights',
+    h1: 'Factory Setup in Vietnam: A Practical Checklist',
+    lead: 'Site selection, approval layers and the order of steps that keeps a factory project moving.',
+    body: art7 + ctaBand('../../', 'Evaluating a factory project?', 'Send the product and target region — we will outline the approval sequence.') },
+
+  { file: 'insights/representative-office-vs-company/index.html', root: '../../', active: 'insights',
+    title: 'Representative Office vs Company in Vietnam — TTH Business',
+    desc: 'What a representative office in Vietnam can and cannot do, and when a full foreign-invested company is the better answer.',
+    eyebrow: 'Insights',
+    h1: 'Representative Office vs Company in Vietnam',
+    lead: 'The decisive difference: a rep office cannot trade. When that is fine — and when it is not.',
+    body: art8 + ctaBand('../../', 'Choosing your Vietnam presence?', 'Tell us what the office will actually do — the answer is usually quick.') },
+
+  { file: 'insights/hiring-employees-vietnam/index.html', root: '../../', active: 'insights',
+    title: 'Hiring Employees in Vietnam — TTH Business',
+    desc: 'Labour contracts, mandatory social/health/unemployment insurance, payroll withholding and employer obligations in Vietnam.',
+    eyebrow: 'Insights',
+    h1: 'Hiring Employees in Vietnam: Contracts, Insurance, Payroll',
+    lead: 'Contract rules, the insurance trio and the employer obligations that are easy to miss.',
+    body: art9 + ctaBand('../../', 'Building a Vietnam team?', 'We coordinate HR setup so payroll, insurance and permits stay consistent.') },
+
+  { file: 'insights/ma-due-diligence-vietnam/index.html', root: '../../', active: 'insights',
+    title: 'Buying a Vietnamese Company: Due Diligence Basics — TTH Business',
+    desc: 'Due diligence for acquiring a Vietnamese company — registration, licences, land, labour, tax and contract checks.',
+    eyebrow: 'Insights',
+    h1: 'Buying a Vietnamese Company: Due Diligence Basics',
+    lead: 'Find out whether the company you are buying is the company you think it is.',
+    body: art10 + ctaBand('../../', 'Looking at an acquisition in Vietnam?', 'Outline the target — we will explain the diligence and approval process.') },
+
+  { file: 'insights/vietnam-joint-venture-basics/index.html', root: '../../', active: 'insights',
+    title: 'Joint Ventures in Vietnam: Structure and Traps — TTH Business',
+    desc: 'Why joint ventures happen in Vietnam, the control and exit questions that decide success, and how JVs are formed.',
+    eyebrow: 'Insights',
+    h1: 'Joint Ventures in Vietnam: Structure and Traps',
+    lead: 'What your percentage actually controls, and the exit questions to settle before signing.',
+    body: art12 + ctaBand('../../', 'Negotiating a Vietnam joint venture?', 'We coordinate local checks and approvals alongside your counsel.') },
+
+  { file: 'insights/vietnam-investment-incentives/index.html', root: '../../', active: 'insights',
+    title: 'Investment Incentives in Vietnam — TTH Business',
+    desc: 'Vietnam investment incentives: CIT preferences, land relief, import duty exemptions and zone advantages — and who qualifies.',
+    eyebrow: 'Insights',
+    h1: 'Investment Incentives in Vietnam: What Exists and Who Qualifies',
+    lead: 'Incentives attach to what you do and where — not simply to being foreign.',
+    body: art11 + ctaBand('../../', 'Want your incentive position screened?', 'Tell us the sector and location — we will assess what likely applies.') },
+
+  { file: 'insights/document-legalization-apostille-vietnam/index.html', root: '../../', active: 'insights',
+    title: 'Document Legalisation and Apostille for Vietnam — TTH Business',
+    desc: 'Why foreign documents need authentication for Vietnam filings — notarisation, apostille or consular legalisation, translation.',
+    eyebrow: 'Insights',
+    h1: 'Document Legalisation and Apostille for Vietnam Filings',
+    lead: 'The authentication chain foreign documents need before Vietnamese authorities will accept them.',
+    body: art13 + ctaBand('../../', 'Documents to prepare for Vietnam?', 'Send your document list — we will map the chain and timeline.') },
+
+  { file: 'insights/beneficial-owner-reporting-vietnam/index.html', root: '../../', active: 'insights',
+    title: 'Beneficial Ownership (UBO) Reporting in Vietnam — TTH Business',
+    desc: 'Vietnam beneficial owner reporting: who counts, what must be declared, and why layered structures need mapping first.',
+    eyebrow: 'Insights',
+    h1: 'Beneficial Ownership (UBO) Reporting in Vietnam',
+    lead: 'Companies must declare the real individuals who own or control them — layered structures need mapping first.',
+    body: art14 + ctaBand('../../', 'Need your ownership chain mapped?', 'Send us your structure chart — we will identify what must be declared.') },
+
+  { file: 'insights/setting-up-representative-office-vietnam/index.html', root: '../../', active: 'insights',
+    title: 'Setting Up a Representative Office in Vietnam — TTH Business',
+    desc: 'Representative office setup in Vietnam: eligibility, registration, running rules and the upgrade path to a company.',
+    eyebrow: 'Insights',
+    h1: 'Setting Up a Representative Office in Vietnam',
+    lead: 'The lightest legal presence a foreign company can hold — conditions, registration and running rules.',
+    body: art15 + ctaBand('../../', 'Starting with a rep office?', 'Tell us the parent company and purpose — we will confirm eligibility.') },
+
+  { file: 'insights/vietnam-lease-review-guide/index.html', root: '../../', active: 'insights',
+    title: 'Office and Factory Leases in Vietnam: Review Points — TTH Business',
+    desc: 'Vietnam lease review for offices and factories: use rights, deposits, exit clauses, escalation and landlord title.',
+    eyebrow: 'Insights',
+    h1: 'Office and Factory Leases in Vietnam: Review Points',
+    lead: 'What to check before signing a Vietnam lease — the clauses that decide your real cost and your filings.',
+    body: art16 + ctaBand('../../', 'Signing a Vietnam lease?', 'Have it reviewed first — we coordinate lease review with licensed counsel.') },
+
+  { file: 'industries/index.html', root: '../', active: 'industries',
+    title: 'Industries — TTH Business',
+    desc: 'Advisory for foreign investors by industry: manufacturing, technology, trading & distribution, and education in Vietnam.',
+    eyebrow: 'Industries',
+    h1: 'Advisory by industry',
+    lead: 'Vietnam entry looks different in every sector. These pages cover what is specific to yours.',
+    body: industriesIndex + ctaBand('../', 'Your industry is not listed?', 'Contact us anyway — the approval logic applies across sectors.') },
+
+  { file: 'industries/manufacturing-investors/index.html', root: '../../', active: 'industries',
+    title: 'Advisory for Manufacturing Investors in Vietnam — TTH Business',
+    desc: 'Manufacturing setup in Vietnam: site selection, industrial zones, environmental and construction approvals, ongoing compliance.',
+    eyebrow: 'Industries',
+    h1: 'Manufacturing Investors',
+    lead: 'The most involved entry type in Vietnam — and predictable when done in the right order.',
+    body: indManufacturing + ctaBand('../../', 'Planning production in Vietnam?', 'Send the product and region — we will map the approval chain.') },
+
+  { file: 'industries/technology-companies/index.html', root: '../../', active: 'industries',
+    title: 'Advisory for Technology Companies in Vietnam — TTH Business',
+    desc: 'Vietnam entry for software and IT companies: entity setup, dev centers, data rules, contractor tax and transfer pricing.',
+    eyebrow: 'Industries',
+    h1: 'Technology Companies',
+    lead: 'Selling into Vietnam or building a team here — the setup differs, and so do the traps.',
+    body: indTech + ctaBand('../../', 'Bringing a tech business to Vietnam?', 'Describe the model — we will outline structure and tax points.') },
+
+  { file: 'industries/trading-distribution/index.html', root: '../../', active: 'industries',
+    title: 'Trading & Distribution Rights in Vietnam — TTH Business',
+    desc: 'Trading rights for foreign companies in Vietnam: import, wholesale, retail licences and conditional goods.',
+    eyebrow: 'Industries',
+    h1: 'Trading &amp; Distribution',
+    lead: 'Owning a company is not the same as having the right to trade — the licence layers explained.',
+    body: indTrading + ctaBand('../../', 'Planning to trade in Vietnam?', 'Tell us your goods and channels — we will map the registrations.') },
+
+  { file: 'industries/education-services/index.html', root: '../../', active: 'industries',
+    title: 'Advisory for Education Providers in Vietnam — TTH Business',
+    desc: 'Foreign-invested education institutions in Vietnam: approval layers, licensing authorities and operational conditions.',
+    eyebrow: 'Industries',
+    h1: 'Education &amp; Training Providers',
+    lead: 'A conditional sector — open to foreign investors, but through defined institutional approvals.',
+    body: indEducation + ctaBand('../../', 'Planning an education project?', 'Talk to us early — sequencing the approvals matters here.') },
+
+  { file: 'privacy/index.html', root: '../', active: '',
+    title: 'Privacy Notice — TTH Business',
+    desc: 'How TTH Business handles personal data — what we collect, how we use it, and your rights.',
+    eyebrow: 'Privacy',
+    h1: 'Privacy notice',
+    lead: 'What we collect, how we use it, and how to reach us about your data.',
+    body: privacyBody },
 
   { file: 'about/index.html', root: '../', active: 'about',
     title: 'About — TTH Business',
