@@ -300,6 +300,7 @@ const aboutBody = `
         <li>Trading and distribution companies entering the market</li>
         <li>Technology and services firms hiring in Vietnam</li>
         <li>Existing foreign-invested companies needing ongoing compliance support</li>
+        <li>Local Vietnamese businesses seeking business development, strategic partnerships, market expansion, and operational support</li>
       </ul>
     </div>
   </div>
