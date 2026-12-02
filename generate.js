@@ -24,7 +24,7 @@ function rel(root, target) {
   return root + target;
 }
 
-function layout({ active, root, title, desc, eyebrow, h1, lead, body }) {
+function layout({ active, root, title, desc, eyebrow, h1, lead, body, heroBg }) {
   const nav = NAV.map(([label, href, key]) =>
     `      <a href="${rel(root, href)}"${key === active ? ' class="active"' : ''}>${label}</a>`,
   ).join('\n');
@@ -48,7 +48,7 @@ ${nav}
   </div>
 </header>
 
-<section class="hero">
+<section class="hero${heroBg ? ' has-bg' : ''}">
   <div class="wrap">
     <div class="eyebrow">${eyebrow}</div>
     <h1>${h1}</h1>
@@ -1266,7 +1266,7 @@ const PAGES = [
     lead: 'One coordination point on the ground for your acquisition, joint venture or expansion.',
     body: svcProject + ctaBand('../../', 'Have a transaction or project in Vietnam?', 'Outline it briefly — we will tell you how we would run the coordination.') },
 
-  { file: 'insights/index.html', root: '../', active: 'insights',
+  { file: 'insights/index.html', root: '../', active: 'insights', heroBg: true,
     title: 'Insights — TTH Business',
     desc: 'Practical guides for foreign investors in Vietnam: company setup, market entry, work permits, tax and compliance.',
     eyebrow: 'Insights',
