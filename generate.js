@@ -42,6 +42,10 @@ function layout({ active, root, title, desc, eyebrow, h1, lead, body, heroBg }) 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="${root}index.html"><img src="${root}assets/img/tth-logo.png" alt="TTH Business"></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-burger" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </label>
     <nav class="main-nav">
 ${nav}
     </nav>

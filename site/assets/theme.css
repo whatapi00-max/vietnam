@@ -50,6 +50,9 @@ a:hover { text-decoration: underline; }
   color: var(--cream-80); font-size: 15px; letter-spacing: .5px;
 }
 .main-nav a:hover, .main-nav a.active { color: var(--gold); text-decoration: none; }
+.nav-toggle { display: none; }
+.nav-burger { display: none; color: var(--cream); cursor: pointer; padding: 6px; }
+.nav-burger:hover { color: var(--gold); }
 
 /* --- hero --- */
 .hero { padding: 96px 0 72px; text-align: center; }
@@ -219,4 +222,18 @@ a:hover { text-decoration: underline; }
   .hero { padding: 64px 0 52px; }
   .hero h1 { font-size: 30px; }
   .section-head h2 { font-size: 26px; }
+
+  /* hamburger nav */
+  .nav-burger { display: block; }
+  .main-nav {
+    display: none; flex-direction: column; gap: 0;
+    flex-basis: 100%; border-top: 1px solid rgba(210,160,81,.25);
+    margin-top: 14px; padding-top: 6px;
+  }
+  .main-nav a {
+    padding: 13px 4px; font-size: 17px;
+    border-bottom: 1px solid rgba(210,160,81,.12);
+  }
+  .main-nav a:last-child { border-bottom: 0; }
+  .nav-toggle:checked ~ .main-nav { display: flex; }
 }
