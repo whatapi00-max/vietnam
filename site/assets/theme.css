@@ -63,6 +63,13 @@ a:hover { text-decoration: underline; }
     linear-gradient(rgba(11,27,54,.84), rgba(11,27,54,.9)),
     url("img/bg2.jpeg") center/cover no-repeat;
 }
+
+/* photo-backed content section */
+.section.photo-bg {
+  background:
+    linear-gradient(rgba(11,27,54,.86), rgba(11,27,54,.92)),
+    url("img/bg5.jpeg") center/cover no-repeat;
+}
 .hero .eyebrow {
   font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
   color: var(--gold); margin-bottom: 22px;

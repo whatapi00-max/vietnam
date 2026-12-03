@@ -115,7 +115,7 @@ const homeBody = `
   </div>
 </section>
 
-<section class="section alt">
+<section class="section photo-bg">
   <div class="wrap">
     <div class="section-head">
       <h2>What we do</h2>
