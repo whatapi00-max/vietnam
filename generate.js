@@ -201,6 +201,12 @@ const homeBody = `
     </div>
   </div>
 </section>
+
+<section class="section" style="padding-top:56px;padding-bottom:56px">
+  <div class="wrap">
+    <div class="img-frame" style="max-width:980px;margin:0 auto"><img src="assets/img/bg6.jpeg" alt="A TTH Business advisory session"></div>
+  </div>
+</section>
 `;
 
 const servicesBody = `
