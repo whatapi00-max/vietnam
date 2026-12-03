@@ -204,6 +204,12 @@ const homeBody = `
 `;
 
 const servicesBody = `
+<section class="section" style="padding-top:56px;padding-bottom:56px">
+  <div class="wrap">
+    <div class="img-frame" style="max-width:980px;margin:0 auto"><img src="../assets/img/bg4.jpeg" alt="TTH Business partnership handshake in Ho Chi Minh City"></div>
+  </div>
+</section>
+
 <section class="section alt">
   <div class="wrap">
     <div class="prose">
