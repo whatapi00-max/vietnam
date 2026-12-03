@@ -343,18 +343,28 @@ const contactBody = `
           <a class="big" href="https://wa.me/84394430730" target="_blank" rel="noopener">Chat on WhatsApp</a>
         </div>
       </div>
-      <div class="prose">
-        <h2>What to include in your message</h2>
-        <ul>
-          <li>What you plan to do in Vietnam — in a sentence or two</li>
-          <li>Your timeline, if you have one</li>
-          <li>Any specific questions you already know about</li>
-        </ul>
-        <p>That is enough for a first reply. We will come back with an honest view of your options, the likely sequence, and what it would cost.</p>
-        <div class="note">
-          We do not use website contact forms. Please email or call us directly — your message goes straight to the person who will handle your enquiry.
-        </div>
-        <div class="contact-line">
+      <div>
+        <form class="enquiry-form" method="POST" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="13fcc78b-af9a-4d94-b0fc-0b32a087bdd5">
+          <input type="hidden" name="subject" value="TTH website enquiry">
+          <input type="hidden" name="from_name" value="TTH Website">
+          <input type="hidden" name="redirect" value="https://www.tthbusiness.com/thank-you/">
+          <input type="hidden" name="form_type" value="enquiry">
+          <input type="hidden" name="source" value="contact-page">
+          <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Website<input type="checkbox" name="botcheck" style="display:none"></label></p>
+          <input type="text" name="name" required placeholder="Your name">
+          <input type="text" name="company" placeholder="Company">
+          <input type="email" name="email" required placeholder="Work email">
+          <input type="tel" name="phone" placeholder="Phone (optional)">
+          <textarea rows="4" name="message" required placeholder="What are you planning in Vietnam?"></textarea>
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>I agree that TTH may use my details to respond to this enquiry. See our <a href="../privacy/">privacy notice</a>.</span>
+          </label>
+          <button class="btn btn-gold" type="submit" style="justify-self:start">Send enquiry</button>
+          <p class="form-note">Submitting this form does not create any advisory or legal relationship. You can also email or call us directly.</p>
+        </form>
+        <div class="contact-line" style="margin-top:26px">
           <div class="label">Location</div>
           <p style="font-size:19px">Ho Chi Minh City, Vietnam</p>
         </div>
@@ -857,7 +867,8 @@ const privacyBody = `
   <div class="wrap">
     <div class="prose">
       <h2>What we collect</h2>
-      <p>This website does not use contact forms, analytics trackers or advertising cookies. The only personal data we receive is what you choose to send us directly — by email, phone or WhatsApp.</p>
+      <p>The only personal data we receive is what you choose to send us — through the enquiry form on our contact page (your name, company, email, phone number and message), or directly by email, phone or WhatsApp. This website does not use analytics trackers or advertising cookies.</p>
+      <p>Form submissions are processed by Web3Forms, a third-party form-handling service, which delivers your message to us by email.</p>
 
       <h2>How we use it</h2>
       <ul>
@@ -1431,6 +1442,29 @@ const PAGES = [
     h1: 'Get in touch',
     lead: 'Tell us briefly what you are working on. We reply within one business day.',
     body: contactBody },
+
+  { file: 'thank-you/index.html', root: '../', active: 'contact',
+    title: 'Thank you — TTH Business',
+    desc: 'Thank you for your enquiry — TTH Business will reply within one business day.',
+    eyebrow: 'Enquiry received',
+    h1: 'Thank you',
+    lead: 'Your message has been sent. We will reply within one business day.',
+    body: `
+<section class="section alt">
+  <div class="wrap">
+    <div class="prose" style="max-width:640px;margin:0 auto;text-align:center">
+      <p>If your matter is urgent, you can also reach us directly:</p>
+      <p>
+        <a href="mailto:tthservices.info@gmail.com">tthservices.info@gmail.com</a><br>
+        <a href="tel:+84394430730">+84 394 430 730</a> · <a href="tel:+84941573909">+84 941 573 909</a>
+      </p>
+      <div class="btn-row" style="justify-content:center;display:flex;gap:14px;margin-top:26px">
+        <a class="btn btn-gold" href="../">Back to home</a>
+        <a class="btn btn-outline" href="../insights/">Read insights</a>
+      </div>
+    </div>
+  </div>
+</section>` },
 ];
 
 // Article pages are generated from ALL_ARTICLES (CORE_ARTICLES + EXTRA_ARTICLES).

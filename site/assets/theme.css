@@ -138,6 +138,35 @@ a:hover { text-decoration: underline; }
 .contact-line a.big { font-size: 21px; color: var(--cream); border-bottom: 1px solid rgba(210,160,81,.4); }
 .contact-line a.big:hover { color: var(--gold); text-decoration: none; }
 
+/* --- enquiry form --- */
+.enquiry-form {
+  display: grid; gap: 14px; padding: 30px;
+  background: var(--navy-panel); border: 1px solid rgba(210,160,81,.35);
+  border-radius: 6px;
+}
+.enquiry-form input[type="text"],
+.enquiry-form input[type="email"],
+.enquiry-form input[type="tel"],
+.enquiry-form textarea {
+  padding: 13px 15px; font-size: 16px; font-family: inherit;
+  color: var(--cream); background: rgba(255,255,255,.06);
+  border: 1px solid rgba(210,160,81,.3); border-radius: 4px; width: 100%;
+}
+.enquiry-form input::placeholder,
+.enquiry-form textarea::placeholder { color: rgba(243,237,227,.45); }
+.enquiry-form input:focus,
+.enquiry-form textarea:focus {
+  outline: none; border-color: var(--gold);
+}
+.enquiry-form textarea { resize: vertical; }
+.enquiry-form .consent {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 14px; line-height: 1.5; color: var(--cream-65);
+}
+.enquiry-form .consent input { margin-top: 3px; width: 17px; height: 17px; accent-color: var(--gold); }
+.enquiry-form .consent a { color: var(--gold); }
+.enquiry-form .form-note { font-size: 13px; color: var(--cream-40); }
+
 /* --- imagery --- */
 .split {
   display: grid; grid-template-columns: 1fr 1fr; gap: 44px;
