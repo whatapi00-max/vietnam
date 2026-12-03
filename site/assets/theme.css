@@ -167,6 +167,18 @@ a:hover { text-decoration: underline; }
 .enquiry-form .consent a { color: var(--gold); }
 .enquiry-form .form-note { font-size: 13px; color: var(--cream-40); }
 
+/* --- floating whatsapp button --- */
+.wa-float {
+  position: fixed; right: 22px; bottom: 22px; z-index: 999;
+  display: flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #25D366; color: #fff;
+  box-shadow: 0 8px 24px -6px rgba(0,0,0,.5);
+  transition: transform .2s, box-shadow .2s;
+}
+.wa-float:hover { transform: scale(1.08); box-shadow: 0 12px 30px -6px rgba(0,0,0,.6); }
+.wa-float svg { width: 30px; height: 30px; fill: currentColor; }
+
 /* --- imagery --- */
 .split {
   display: grid; grid-template-columns: 1fr 1fr; gap: 44px;
