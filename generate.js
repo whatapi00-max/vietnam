@@ -559,64 +559,6 @@ const articleCard = (href, h3, p) =>
         <p>${p}</p>
       </a>`;
 
-const insightsIndex = `
-<section class="section alt">
-  <div class="wrap">
-    <div class="grid two">
-${[
-  articleCard('setting-up-company-vietnam-foreign-investor',
-    'Setting Up a Company in Vietnam as a Foreign Investor',
-    'The two-certificate sequence, the decisions that control your timeline, and what actually happens after the ERC is issued.'),
-  articleCard('vietnam-market-entry-options',
-    'Vietnam Market Entry Options Compared',
-    'Cross-border sales, distributors, representative offices, subsidiaries and JVs — an honest comparison of cost, speed and control.'),
-  articleCard('factory-setup-vietnam-checklist',
-    'Factory Setup in Vietnam: A Practical Checklist',
-    'Site selection, industrial zones, environmental approvals and the order of steps that keeps a factory project moving.'),
-  articleCard('representative-office-vs-company',
-    'Representative Office vs Company in Vietnam',
-    'What a rep office can and cannot do, when it makes sense, and when to skip straight to a full company.'),
-  articleCard('vietnam-work-permit-guide',
-    'Work Permits and TRCs for Foreign Staff in Vietnam',
-    'Who needs a work permit, who qualifies for exemption, and the document chain that decides whether the application succeeds.'),
-  articleCard('hiring-employees-vietnam',
-    'Hiring Employees in Vietnam: Contracts, Insurance, Payroll',
-    'Labour contract rules, the mandatory insurance trio, payroll withholding and the obligations employers forget.'),
-  articleCard('vietnam-tax-basics-foreign-companies',
-    'Vietnam Tax Basics for Foreign-Invested Companies',
-    'CIT, VAT, PIT and foreign contractor tax — what applies to a typical FDI company and the audit you cannot skip.'),
-  articleCard('vietnam-compliance-calendar',
-    'The Annual Compliance Calendar for a Vietnam LLC',
-    'Every recurring obligation a foreign-invested company faces in a year — mapped so nothing is missed.'),
-  articleCard('vietnam-capital-bank-account-rules',
-    'Charter Capital and Bank Accounts: The 90-Day Rule',
-    'How charter capital works, the contribution deadline new investors miss, and the account structure that keeps you compliant.'),
-  articleCard('ma-due-diligence-vietnam',
-    'Buying a Vietnamese Company: Due Diligence Basics',
-    'What to check before acquiring a Vietnamese business — registration, licences, land, labour, tax and contracts.'),
-  articleCard('vietnam-joint-venture-basics',
-    'Joint Ventures in Vietnam: Structure and Traps',
-    'Why JVs happen, the control and exit questions that decide whether they work, and how they are formed.'),
-  articleCard('vietnam-investment-incentives',
-    'Investment Incentives in Vietnam: What Exists and Who Qualifies',
-    'CIT preferences, land relief, duty exemptions and zone advantages — and the conditions that decide if they apply.'),
-  articleCard('document-legalization-apostille-vietnam',
-    'Document Legalisation and Apostille for Vietnam Filings',
-    'Why foreign documents need authentication, the notarise-legalise-translate chain, and what to legalise.'),
-  articleCard('beneficial-owner-reporting-vietnam',
-    'Beneficial Ownership (UBO) Reporting in Vietnam',
-    'Who counts as a beneficial owner, what must be declared, and why layered offshore structures need mapping first.'),
-  articleCard('setting-up-representative-office-vietnam',
-    'Setting Up a Representative Office in Vietnam',
-    'Conditions, registration and running rules for the lightest legal presence a foreign company can hold.'),
-  articleCard('vietnam-lease-review-guide',
-    'Office and Factory Leases in Vietnam: Review Points',
-    'Permitted use, deposits, exit rights, escalation and landlord title — what to check before signing.'),
-].join('\n')}
-    </div>
-  </div>
-</section>`;
-
 const art1 = proseSection(`
       <p><em>Practical guide — for general information, not legal advice for a specific matter.</em></p>
       <h2>The two certificates</h2>
@@ -1216,6 +1158,140 @@ const art16 = proseSection(`
         Signing a lease for a Vietnam office or site? <a href="../../contact/">Have it reviewed first</a> — we coordinate lease review with licensed local counsel.
       </div>`);
 
+/* ---------------- article registry ---------------- */
+
+const { EXTRA_ARTICLES } = require('./articles-content.js');
+
+const CATS = {
+  'fdi-market-entry': 'FDI & Market Entry',
+  'company-setup': 'Company Setup & Corporate',
+  'tax-accounting': 'Tax & Accounting',
+  'labour-immigration': 'Labour & Immigration',
+  'manufacturing': 'Manufacturing & Industrial',
+  'trade-customs': 'Trade & Customs',
+  'data-technology': 'Data & Technology',
+  'ma-transactions': 'M&A & Transactions',
+};
+
+// The 16 founding articles — bodies are already wrapped in proseSection().
+const CORE_ARTICLES = [
+  { slug: 'setting-up-company-vietnam-foreign-investor', cat: 'company-setup', wrapped: true, body: art1,
+    cardT: 'Setting Up a Company in Vietnam as a Foreign Investor',
+    cardD: 'The two-certificate sequence, the decisions that control your timeline, and what actually happens after the ERC is issued.',
+    title: 'Setting Up a Company in Vietnam as a Foreign Investor — TTH Business',
+    h1: 'Setting Up a Company in Vietnam as a Foreign Investor',
+    lead: 'The two-certificate sequence, the decisions that control your timeline, and what happens after the ERC is issued.' },
+  { slug: 'vietnam-market-entry-options', cat: 'fdi-market-entry', wrapped: true, body: art2,
+    cardT: 'Vietnam Market Entry Options Compared',
+    cardD: 'Cross-border sales, distributors, representative offices, subsidiaries and JVs — an honest comparison of cost, speed and control.',
+    title: 'Vietnam Market Entry Options Compared — TTH Business',
+    h1: 'Vietnam Market Entry Options Compared',
+    lead: 'Six realistic ways into the Vietnamese market — and the trade-offs of each.' },
+  { slug: 'vietnam-work-permit-guide', cat: 'labour-immigration', wrapped: true, body: art3,
+    cardT: 'Work Permits and TRCs for Foreign Staff in Vietnam',
+    cardD: 'Who needs a work permit, who qualifies for exemption, and the document chain that decides whether the application succeeds.',
+    title: 'Work Permits and TRCs for Foreign Staff in Vietnam — TTH Business',
+    h1: 'Work Permits and TRCs for Foreign Staff in Vietnam',
+    lead: 'Who needs a permit, who qualifies for exemption, and the document chain that decides whether the application succeeds.' },
+  { slug: 'vietnam-tax-basics-foreign-companies', cat: 'tax-accounting', wrapped: true, body: art4,
+    cardT: 'Vietnam Tax Basics for Foreign-Invested Companies',
+    cardD: 'CIT, VAT, PIT and foreign contractor tax — what applies to a typical FDI company and the audit you cannot skip.',
+    title: 'Vietnam Tax Basics for Foreign-Invested Companies — TTH Business',
+    h1: 'Vietnam Tax Basics for Foreign-Invested Companies',
+    lead: 'The four taxes that matter, when they are due, and the obligations companies forget.' },
+  { slug: 'vietnam-compliance-calendar', cat: 'company-setup', wrapped: true, body: art5,
+    cardT: 'The Annual Compliance Calendar for a Vietnam LLC',
+    cardD: 'Every recurring obligation a foreign-invested company faces in a year — mapped so nothing is missed.',
+    title: 'The Annual Compliance Calendar for a Vietnam LLC — TTH Business',
+    h1: 'The Annual Compliance Calendar for a Vietnam LLC',
+    lead: 'The recurring obligations of a foreign-invested company, mapped across a year.' },
+  { slug: 'vietnam-capital-bank-account-rules', cat: 'company-setup', wrapped: true, body: art6,
+    cardT: 'Charter Capital and Bank Accounts: The 90-Day Rule',
+    cardD: 'How charter capital works, the contribution deadline new investors miss, and the account structure that keeps you compliant.',
+    title: 'Charter Capital and Bank Accounts: The 90-Day Rule — TTH Business',
+    h1: 'Charter Capital and Bank Accounts: The 90-Day Rule',
+    lead: 'The contribution deadline new investors miss, and the account structure that keeps you compliant.' },
+  { slug: 'factory-setup-vietnam-checklist', cat: 'manufacturing', wrapped: true, body: art7,
+    cardT: 'Factory Setup in Vietnam: A Practical Checklist',
+    cardD: 'Site selection, industrial zones, environmental approvals and the order of steps that keeps a factory project moving.',
+    title: 'Factory Setup in Vietnam: A Practical Checklist — TTH Business',
+    h1: 'Factory Setup in Vietnam: A Practical Checklist',
+    lead: 'Site selection, approval layers and the order of steps that keeps a factory project moving.' },
+  { slug: 'representative-office-vs-company', cat: 'company-setup', wrapped: true, body: art8,
+    cardT: 'Representative Office vs Company in Vietnam',
+    cardD: 'What a rep office can and cannot do, when it makes sense, and when to skip straight to a full company.',
+    title: 'Representative Office vs Company in Vietnam — TTH Business',
+    h1: 'Representative Office vs Company in Vietnam',
+    lead: 'The decisive difference: a rep office cannot trade. When that is fine — and when it is not.' },
+  { slug: 'hiring-employees-vietnam', cat: 'labour-immigration', wrapped: true, body: art9,
+    cardT: 'Hiring Employees in Vietnam: Contracts, Insurance, Payroll',
+    cardD: 'Labour contract rules, the mandatory insurance trio, payroll withholding and the obligations employers forget.',
+    title: 'Hiring Employees in Vietnam — TTH Business',
+    h1: 'Hiring Employees in Vietnam: Contracts, Insurance, Payroll',
+    lead: 'Contract rules, the insurance trio and the employer obligations that are easy to miss.' },
+  { slug: 'ma-due-diligence-vietnam', cat: 'ma-transactions', wrapped: true, body: art10,
+    cardT: 'Buying a Vietnamese Company: Due Diligence Basics',
+    cardD: 'What to check before acquiring a Vietnamese business — registration, licences, land, labour, tax and contracts.',
+    title: 'Buying a Vietnamese Company: Due Diligence Basics — TTH Business',
+    h1: 'Buying a Vietnamese Company: Due Diligence Basics',
+    lead: 'Find out whether the company you are buying is the company you think it is.' },
+  { slug: 'vietnam-investment-incentives', cat: 'fdi-market-entry', wrapped: true, body: art11,
+    cardT: 'Investment Incentives in Vietnam: What Exists and Who Qualifies',
+    cardD: 'CIT preferences, land relief, duty exemptions and zone advantages — and the conditions that decide if they apply.',
+    title: 'Investment Incentives in Vietnam — TTH Business',
+    h1: 'Investment Incentives in Vietnam: What Exists and Who Qualifies',
+    lead: 'Incentives attach to what you do and where — not simply to being foreign.' },
+  { slug: 'vietnam-joint-venture-basics', cat: 'fdi-market-entry', wrapped: true, body: art12,
+    cardT: 'Joint Ventures in Vietnam: Structure and Traps',
+    cardD: 'Why JVs happen, the control and exit questions that decide whether they work, and how they are formed.',
+    title: 'Joint Ventures in Vietnam: Structure and Traps — TTH Business',
+    h1: 'Joint Ventures in Vietnam: Structure and Traps',
+    lead: 'What your percentage actually controls, and the exit questions to settle before signing.' },
+  { slug: 'document-legalization-apostille-vietnam', cat: 'company-setup', wrapped: true, body: art13,
+    cardT: 'Document Legalisation and Apostille for Vietnam Filings',
+    cardD: 'Why foreign documents need authentication, the notarise-legalise-translate chain, and what to legalise.',
+    title: 'Document Legalisation and Apostille for Vietnam — TTH Business',
+    h1: 'Document Legalisation and Apostille for Vietnam Filings',
+    lead: 'The authentication chain foreign documents need before Vietnamese authorities will accept them.' },
+  { slug: 'beneficial-owner-reporting-vietnam', cat: 'company-setup', wrapped: true, body: art14,
+    cardT: 'Beneficial Ownership (UBO) Reporting in Vietnam',
+    cardD: 'Who counts as a beneficial owner, what must be declared, and why layered offshore structures need mapping first.',
+    title: 'Beneficial Ownership (UBO) Reporting in Vietnam — TTH Business',
+    h1: 'Beneficial Ownership (UBO) Reporting in Vietnam',
+    lead: 'Companies must declare the real individuals who own or control them — layered structures need mapping first.' },
+  { slug: 'setting-up-representative-office-vietnam', cat: 'company-setup', wrapped: true, body: art15,
+    cardT: 'Setting Up a Representative Office in Vietnam',
+    cardD: 'Conditions, registration and running rules for the lightest legal presence a foreign company can hold.',
+    title: 'Setting Up a Representative Office in Vietnam — TTH Business',
+    h1: 'Setting Up a Representative Office in Vietnam',
+    lead: 'The lightest legal presence a foreign company can hold — conditions, registration and running rules.' },
+  { slug: 'vietnam-lease-review-guide', cat: 'company-setup', wrapped: true, body: art16,
+    cardT: 'Office and Factory Leases in Vietnam: Review Points',
+    cardD: 'Permitted use, deposits, exit rights, escalation and landlord title — what to check before signing.',
+    title: 'Office and Factory Leases in Vietnam: Review Points — TTH Business',
+    h1: 'Office and Factory Leases in Vietnam: Review Points',
+    lead: 'What to check before signing a Vietnam lease — the clauses that decide your real cost and your filings.' },
+];
+
+const ALL_ARTICLES = [...CORE_ARTICLES, ...EXTRA_ARTICLES];
+
+// Insights index grouped by category
+const insightsIndex = `
+<section class="section alt">
+  <div class="wrap">
+${Object.keys(CATS).map((cat) => {
+  const arts = ALL_ARTICLES.filter((a) => a.cat === cat);
+  if (!arts.length) return '';
+  return `    <div class="section-head" style="margin-bottom:26px${cat === Object.keys(CATS)[0] ? '' : ';margin-top:56px'}">
+      <h2 style="font-size:26px">${CATS[cat]}</h2>
+    </div>
+    <div class="grid two" style="margin-bottom:40px">
+${arts.map((a) => articleCard(a.slug, a.cardT, a.cardD)).join('\n')}
+    </div>`;
+}).join('\n')}
+  </div>
+</section>`;
+
 /* ---------------- page registry ---------------- */
 
 const PAGES = [
@@ -1292,134 +1368,6 @@ const PAGES = [
     lead: 'Practical guides written for foreign investors — the things we explain to clients every week.',
     body: insightsIndex + ctaBand('../', 'Have a question we have not covered?', 'Ask us directly — if it matters to investors, we will write about it.') },
 
-  { file: 'insights/setting-up-company-vietnam-foreign-investor/index.html', root: '../../', active: 'insights',
-    title: 'Setting Up a Company in Vietnam as a Foreign Investor — TTH Business',
-    desc: 'The IRC/ERC sequence, decisions that control the timeline, and the post-registration checklist for foreign investors in Vietnam.',
-    eyebrow: 'Insights',
-    h1: 'Setting Up a Company in Vietnam as a Foreign Investor',
-    lead: 'The two-certificate sequence, the decisions that control your timeline, and what happens after the ERC is issued.',
-    body: art1 + ctaBand('../../', 'Planning a Vietnam setup?', 'Tell us the intended activity — we will outline your approval path.') },
-
-  { file: 'insights/vietnam-market-entry-options/index.html', root: '../../', active: 'insights',
-    title: 'Vietnam Market Entry Options Compared — TTH Business',
-    desc: 'Cross-border sales, distributors, representative offices, subsidiaries, JVs and M&A — an honest comparison for Vietnam.',
-    eyebrow: 'Insights',
-    h1: 'Vietnam Market Entry Options Compared',
-    lead: 'Six realistic ways into the Vietnamese market — and the trade-offs of each.',
-    body: art2 + ctaBand('../../', 'Choosing an entry route?', 'Describe your model — we will compare the options for your case.') },
-
-  { file: 'insights/vietnam-work-permit-guide/index.html', root: '../../', active: 'insights',
-    title: 'Work Permits and TRCs for Foreign Staff in Vietnam — TTH Business',
-    desc: 'Who needs a Vietnam work permit, exemption cases, the document chain and the TRC — a practical guide for employers.',
-    eyebrow: 'Insights',
-    h1: 'Work Permits and TRCs for Foreign Staff in Vietnam',
-    lead: 'Who needs a permit, who qualifies for exemption, and the document chain that decides whether the application succeeds.',
-    body: art3 + ctaBand('../../', 'Posting foreign staff to Vietnam?', 'Ask us for an eligibility check before the offer is signed.') },
-
-  { file: 'insights/vietnam-tax-basics-foreign-companies/index.html', root: '../../', active: 'insights',
-    title: 'Vietnam Tax Basics for Foreign-Invested Companies — TTH Business',
-    desc: 'CIT, VAT, PIT and foreign contractor tax in Vietnam — what applies to a typical FDI company and the audit you cannot skip.',
-    eyebrow: 'Insights',
-    h1: 'Vietnam Tax Basics for Foreign-Invested Companies',
-    lead: 'The four taxes that matter, when they are due, and the obligations companies forget.',
-    body: art4 + ctaBand('../../', 'Need your Vietnam taxes coordinated?', 'We match you with licensed accountants and keep filings on schedule.') },
-
-  { file: 'insights/vietnam-compliance-calendar/index.html', root: '../../', active: 'insights',
-    title: 'The Annual Compliance Calendar for a Vietnam LLC — TTH Business',
-    desc: 'Every recurring obligation a foreign-invested LLC faces in Vietnam across a year — monthly, quarterly and event-driven.',
-    eyebrow: 'Insights',
-    h1: 'The Annual Compliance Calendar for a Vietnam LLC',
-    lead: 'The recurring obligations of a foreign-invested company, mapped across a year.',
-    body: art5 + ctaBand('../../', 'Want this calendar managed for you?', 'We track and file every recurring obligation for client entities.') },
-
-  { file: 'insights/vietnam-capital-bank-account-rules/index.html', root: '../../', active: 'insights',
-    title: 'Charter Capital and Bank Accounts: The 90-Day Rule — TTH Business',
-    desc: 'Charter capital in Vietnam, the 90-day contribution deadline, and the capital account structure FDI companies must use.',
-    eyebrow: 'Insights',
-    h1: 'Charter Capital and Bank Accounts: The 90-Day Rule',
-    lead: 'The contribution deadline new investors miss, and the account structure that keeps you compliant.',
-    body: art6 + ctaBand('../../', 'Setting up your capital structure?', 'We coordinate bank accounts and the contribution sequence end to end.') },
-
-  { file: 'insights/factory-setup-vietnam-checklist/index.html', root: '../../', active: 'insights',
-    title: 'Factory Setup in Vietnam: A Practical Checklist — TTH Business',
-    desc: 'Factory setup in Vietnam: site selection, industrial zones, environmental and construction approvals, and the order that works.',
-    eyebrow: 'Insights',
-    h1: 'Factory Setup in Vietnam: A Practical Checklist',
-    lead: 'Site selection, approval layers and the order of steps that keeps a factory project moving.',
-    body: art7 + ctaBand('../../', 'Evaluating a factory project?', 'Send the product and target region — we will outline the approval sequence.') },
-
-  { file: 'insights/representative-office-vs-company/index.html', root: '../../', active: 'insights',
-    title: 'Representative Office vs Company in Vietnam — TTH Business',
-    desc: 'What a representative office in Vietnam can and cannot do, and when a full foreign-invested company is the better answer.',
-    eyebrow: 'Insights',
-    h1: 'Representative Office vs Company in Vietnam',
-    lead: 'The decisive difference: a rep office cannot trade. When that is fine — and when it is not.',
-    body: art8 + ctaBand('../../', 'Choosing your Vietnam presence?', 'Tell us what the office will actually do — the answer is usually quick.') },
-
-  { file: 'insights/hiring-employees-vietnam/index.html', root: '../../', active: 'insights',
-    title: 'Hiring Employees in Vietnam — TTH Business',
-    desc: 'Labour contracts, mandatory social/health/unemployment insurance, payroll withholding and employer obligations in Vietnam.',
-    eyebrow: 'Insights',
-    h1: 'Hiring Employees in Vietnam: Contracts, Insurance, Payroll',
-    lead: 'Contract rules, the insurance trio and the employer obligations that are easy to miss.',
-    body: art9 + ctaBand('../../', 'Building a Vietnam team?', 'We coordinate HR setup so payroll, insurance and permits stay consistent.') },
-
-  { file: 'insights/ma-due-diligence-vietnam/index.html', root: '../../', active: 'insights',
-    title: 'Buying a Vietnamese Company: Due Diligence Basics — TTH Business',
-    desc: 'Due diligence for acquiring a Vietnamese company — registration, licences, land, labour, tax and contract checks.',
-    eyebrow: 'Insights',
-    h1: 'Buying a Vietnamese Company: Due Diligence Basics',
-    lead: 'Find out whether the company you are buying is the company you think it is.',
-    body: art10 + ctaBand('../../', 'Looking at an acquisition in Vietnam?', 'Outline the target — we will explain the diligence and approval process.') },
-
-  { file: 'insights/vietnam-joint-venture-basics/index.html', root: '../../', active: 'insights',
-    title: 'Joint Ventures in Vietnam: Structure and Traps — TTH Business',
-    desc: 'Why joint ventures happen in Vietnam, the control and exit questions that decide success, and how JVs are formed.',
-    eyebrow: 'Insights',
-    h1: 'Joint Ventures in Vietnam: Structure and Traps',
-    lead: 'What your percentage actually controls, and the exit questions to settle before signing.',
-    body: art12 + ctaBand('../../', 'Negotiating a Vietnam joint venture?', 'We coordinate local checks and approvals alongside your counsel.') },
-
-  { file: 'insights/vietnam-investment-incentives/index.html', root: '../../', active: 'insights',
-    title: 'Investment Incentives in Vietnam — TTH Business',
-    desc: 'Vietnam investment incentives: CIT preferences, land relief, import duty exemptions and zone advantages — and who qualifies.',
-    eyebrow: 'Insights',
-    h1: 'Investment Incentives in Vietnam: What Exists and Who Qualifies',
-    lead: 'Incentives attach to what you do and where — not simply to being foreign.',
-    body: art11 + ctaBand('../../', 'Want your incentive position screened?', 'Tell us the sector and location — we will assess what likely applies.') },
-
-  { file: 'insights/document-legalization-apostille-vietnam/index.html', root: '../../', active: 'insights',
-    title: 'Document Legalisation and Apostille for Vietnam — TTH Business',
-    desc: 'Why foreign documents need authentication for Vietnam filings — notarisation, apostille or consular legalisation, translation.',
-    eyebrow: 'Insights',
-    h1: 'Document Legalisation and Apostille for Vietnam Filings',
-    lead: 'The authentication chain foreign documents need before Vietnamese authorities will accept them.',
-    body: art13 + ctaBand('../../', 'Documents to prepare for Vietnam?', 'Send your document list — we will map the chain and timeline.') },
-
-  { file: 'insights/beneficial-owner-reporting-vietnam/index.html', root: '../../', active: 'insights',
-    title: 'Beneficial Ownership (UBO) Reporting in Vietnam — TTH Business',
-    desc: 'Vietnam beneficial owner reporting: who counts, what must be declared, and why layered structures need mapping first.',
-    eyebrow: 'Insights',
-    h1: 'Beneficial Ownership (UBO) Reporting in Vietnam',
-    lead: 'Companies must declare the real individuals who own or control them — layered structures need mapping first.',
-    body: art14 + ctaBand('../../', 'Need your ownership chain mapped?', 'Send us your structure chart — we will identify what must be declared.') },
-
-  { file: 'insights/setting-up-representative-office-vietnam/index.html', root: '../../', active: 'insights',
-    title: 'Setting Up a Representative Office in Vietnam — TTH Business',
-    desc: 'Representative office setup in Vietnam: eligibility, registration, running rules and the upgrade path to a company.',
-    eyebrow: 'Insights',
-    h1: 'Setting Up a Representative Office in Vietnam',
-    lead: 'The lightest legal presence a foreign company can hold — conditions, registration and running rules.',
-    body: art15 + ctaBand('../../', 'Starting with a rep office?', 'Tell us the parent company and purpose — we will confirm eligibility.') },
-
-  { file: 'insights/vietnam-lease-review-guide/index.html', root: '../../', active: 'insights',
-    title: 'Office and Factory Leases in Vietnam: Review Points — TTH Business',
-    desc: 'Vietnam lease review for offices and factories: use rights, deposits, exit clauses, escalation and landlord title.',
-    eyebrow: 'Insights',
-    h1: 'Office and Factory Leases in Vietnam: Review Points',
-    lead: 'What to check before signing a Vietnam lease — the clauses that decide your real cost and your filings.',
-    body: art16 + ctaBand('../../', 'Signing a Vietnam lease?', 'Have it reviewed first — we coordinate lease review with licensed counsel.') },
-
   { file: 'industries/index.html', root: '../', active: 'industries', heroBg: 'has-bg2',
     title: 'Industries — TTH Business',
     desc: 'Advisory for foreign investors by industry: manufacturing, technology, trading & distribution, and education in Vietnam.',
@@ -1484,6 +1432,20 @@ const PAGES = [
     lead: 'Tell us briefly what you are working on. We reply within one business day.',
     body: contactBody },
 ];
+
+// Article pages are generated from ALL_ARTICLES (CORE_ARTICLES + EXTRA_ARTICLES).
+for (const a of ALL_ARTICLES) {
+  PAGES.push({
+    file: `insights/${a.slug}/index.html`, root: '../../', active: 'insights',
+    title: a.title,
+    desc: a.cardD,
+    eyebrow: 'Insights · ' + CATS[a.cat],
+    h1: a.h1,
+    lead: a.lead,
+    body: (a.wrapped ? a.body : proseSection(a.body)) +
+      ctaBand('../../', a.ctaH2 || 'Questions about your situation in Vietnam?', a.ctaP || 'Send us a short description — we will point you in the right direction.'),
+  });
+}
 
 /* ---------------- render ---------------- */
 
