@@ -48,7 +48,7 @@ ${nav}
   </div>
 </header>
 
-<section class="hero${heroBg ? ' has-bg' : ''}">
+<section class="hero${heroBg ? ' ' + (heroBg === true ? 'has-bg' : heroBg) : ''}">
   <div class="wrap">
     <div class="eyebrow">${eyebrow}</div>
     <h1>${h1}</h1>
@@ -1402,7 +1402,7 @@ const PAGES = [
     lead: 'What to check before signing a Vietnam lease — the clauses that decide your real cost and your filings.',
     body: art16 + ctaBand('../../', 'Signing a Vietnam lease?', 'Have it reviewed first — we coordinate lease review with licensed counsel.') },
 
-  { file: 'industries/index.html', root: '../', active: 'industries',
+  { file: 'industries/index.html', root: '../', active: 'industries', heroBg: 'has-bg2',
     title: 'Industries — TTH Business',
     desc: 'Advisory for foreign investors by industry: manufacturing, technology, trading & distribution, and education in Vietnam.',
     eyebrow: 'Industries',
