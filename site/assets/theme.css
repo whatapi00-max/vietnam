@@ -310,13 +310,85 @@ a:hover { text-decoration: underline; }
 .foot-bottom { border-top: 1px solid rgba(210,160,81,.2); padding-top: 22px; font-size: 13px; }
 
 @media (max-width: 860px) {
-  .quote-split, .contact-split { grid-template-columns: 1fr; gap: 32px; }
+  .quote-split, .contact-split, .ems-split { grid-template-columns: 1fr; gap: 32px; }
+  .market-grid { grid-template-columns: 1fr; }
   .foot-cols { grid-template-columns: 1fr 1fr; gap: 30px; }
   .stat-strip .stat { padding: 18px 24px; }
   .header-cta { display: none; }
   .topbar-inner { gap: 18px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
   .topbar a { font-size: 12px; }
 }
+
+/* --- market-style cards (sector cards with spec rows) --- */
+.market-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.market-card {
+  background: #fff; border: 1px solid rgba(16,38,74,.1); border-radius: 8px;
+  padding: 26px; transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.market-card:hover {
+  transform: translateY(-3px); border-color: rgba(210,160,81,.6);
+  box-shadow: 0 16px 38px -16px rgba(16,38,74,.3);
+}
+.market-card .mc-head { display: flex; justify-content: space-between; align-items: center; }
+.market-card .mc-head h3 { font-size: 21px; color: var(--navy); margin: 0; }
+.market-card .mc-head h3 a { color: inherit; }
+.market-card .mc-head .mc-arrow { color: #B08A2E; font-size: 22px; line-height: 1; }
+.market-card .mc-loc {
+  font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: rgba(16,38,74,.5); margin: 6px 0 12px;
+}
+.market-card .mc-desc { font-size: 14px; color: rgba(16,38,74,.72); margin-bottom: 18px; }
+.market-card .mc-spec {
+  display: flex; justify-content: space-between; align-items: center;
+  border-top: 1px solid rgba(16,38,74,.1); padding: 10px 0; font-size: 14px;
+}
+.market-card .mc-spec:last-child { padding-bottom: 0; }
+.market-card .mc-spec span {
+  font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: rgba(16,38,74,.5);
+}
+.market-card .mc-spec b { color: var(--navy); font-weight: 600; }
+
+/* --- tracker showcase (ems-style) --- */
+.ems-split {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 56px;
+  align-items: center; max-width: 1000px; margin: 0 auto;
+}
+.ems-feats { display: grid; gap: 16px; margin-top: 30px; }
+.ems-feat { display: flex; gap: 14px; align-items: flex-start; }
+.ems-feat .fi {
+  width: 38px; height: 38px; border-radius: 9px; flex-shrink: 0;
+  background: rgba(210,160,81,.14); color: var(--gold);
+  display: flex; align-items: center; justify-content: center;
+}
+.ems-feat .fi svg { width: 19px; height: 19px; }
+.ems-feat h4 { font-size: 16px; color: var(--cream); margin: 0 0 4px; }
+.ems-feat p { font-size: 14px; color: var(--cream-65); margin: 0; }
+
+.tracker-card {
+  background: #fff; border-radius: 10px; padding: 26px;
+  box-shadow: 0 30px 70px -28px rgba(0,0,0,.6); color: var(--navy);
+}
+.tracker-card .tc-eyebrow {
+  font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+  color: rgba(16,38,74,.5); margin-bottom: 6px;
+}
+.tracker-card .tc-title { font-family: Georgia, serif; font-size: 20px; margin-bottom: 16px; }
+.tracker-card .tc-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 12px 0; border-bottom: 1px solid rgba(16,38,74,.08); font-size: 14px;
+}
+.tracker-card .tc-row:last-of-type { border-bottom: 0; }
+.tracker-card .status {
+  font-size: 10px; letter-spacing: 1px; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 20px; white-space: nowrap;
+}
+.st-done { background: rgba(37,140,80,.13); color: #1d7a46; }
+.st-prog { background: rgba(210,160,81,.2); color: #8a6a1f; }
+.st-next { background: rgba(16,38,74,.08); color: rgba(16,38,74,.55); }
+.tc-bar { height: 6px; border-radius: 3px; background: rgba(16,38,74,.1); margin-top: 20px; overflow: hidden; }
+.tc-bar i { display: block; height: 100%; width: 62%; background: var(--gold); border-radius: 3px; }
+.tc-note { font-size: 12px; color: rgba(16,38,74,.5); margin-top: 10px; }
 
 /* --- floating whatsapp button --- */
 .wa-float {
