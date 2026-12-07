@@ -181,31 +181,37 @@ const homeBody = `
     </div>
     <div class="grid">
       <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="18" rx="1"/><path d="M16 9h4v12"/><path d="M4 21h20"/><path d="M8 7h4M8 10h4M8 13h4M8 16h4"/></svg></div>
         <h3><a href="services/company-formation-vietnam/">Company Formation &amp; Licensing</a></h3>
         <p>Choosing the right entity, preparing applications, and managing the sequence from investment certificate to operating licences.</p>
         <a class="more" href="services/company-formation-vietnam/">Learn more →</a>
       </div>
       <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
         <h3><a href="services/market-entry-vietnam/">Market Entry Advisory</a></h3>
         <p>Clear, practical answers on how to enter Vietnam: structure options, timelines, costs and the regulatory points that matter.</p>
         <a class="more" href="services/market-entry-vietnam/">Learn more →</a>
       </div>
       <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <h3><a href="services/compliance-support-vietnam/">Compliance Support</a></h3>
         <p>Ongoing support with the filings, reports and renewals a foreign-invested company faces — so deadlines are met.</p>
         <a class="more" href="services/compliance-support-vietnam/">Learn more →</a>
       </div>
       <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 10h2M11 10h2M14 10h2M8 14h2M11 14h2M14 14h2M8 18h2M11 18h2M14 18h2"/></svg></div>
         <h3><a href="services/tax-accounting-coordination/">Tax &amp; Accounting Coordination</a></h3>
         <p>Coordination with local accountants and tax agents, plus plain-language explanations of what your obligations actually are.</p>
         <a class="more" href="services/tax-accounting-coordination/">Learn more →</a>
       </div>
       <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/><path d="M17 8h4M17 12h4"/></svg></div>
         <h3><a href="services/work-permits-immigration/">HR &amp; Immigration Support</a></h3>
         <p>Work permits, temporary residence cards and employment paperwork for foreign directors and staff.</p>
         <a class="more" href="services/work-permits-immigration/">Learn more →</a>
       </div>
       <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11l-4 4 4 4"/><path d="M3 15h11a4 4 0 0 0 4-4V8"/><path d="M17 13l4-4-4-4"/><path d="M21 9H10a4 4 0 0 0-4 4"/></svg></div>
         <h3><a href="services/project-transaction-support/">Project &amp; Transaction Support</a></h3>
         <p>Local coordination for investments, acquisitions and expansions — from document gathering through to completion.</p>
         <a class="more" href="services/project-transaction-support/">Learn more →</a>
@@ -398,6 +404,49 @@ const homeBody = `
 `;
 
 const servicesBody = `
+<section class="section light">
+  <div class="wrap">
+    <div class="grid">
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="18" rx="1"/><path d="M16 9h4v12"/><path d="M4 21h20"/><path d="M8 7h4M8 10h4M8 13h4M8 16h4"/></svg></div>
+        <h3><a href="company-formation-vietnam/">Company Formation &amp; Licensing</a></h3>
+        <p>Entity choice, IRC and ERC applications, sector licences and the post-registration steps that follow.</p>
+        <a class="more" href="company-formation-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
+        <h3><a href="market-entry-vietnam/">Market Entry Advisory</a></h3>
+        <p>Structure options, sector conditions, ownership limits and realistic timelines for your specific plan.</p>
+        <a class="more" href="market-entry-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3><a href="compliance-support-vietnam/">Compliance Support</a></h3>
+        <p>Annual filings, authority reports, corporate changes and licence renewals — kept on schedule.</p>
+        <a class="more" href="compliance-support-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 10h2M11 10h2M14 10h2M8 14h2M11 14h2M14 14h2M8 18h2M11 18h2M14 18h2"/></svg></div>
+        <h3><a href="tax-accounting-coordination/">Tax &amp; Accounting Coordination</a></h3>
+        <p>Local accountant coordination plus plain-language briefings on CIT, PIT, VAT and contractor tax.</p>
+        <a class="more" href="tax-accounting-coordination/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/><path d="M17 8h4M17 12h4"/></svg></div>
+        <h3><a href="work-permits-immigration/">HR &amp; Immigration Support</a></h3>
+        <p>Work permits, exemptions, residence cards and employment paperwork for foreign staff.</p>
+        <a class="more" href="work-permits-immigration/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11l-4 4 4 4"/><path d="M3 15h11a4 4 0 0 0 4-4V8"/><path d="M17 13l4-4-4-4"/><path d="M21 9H10a4 4 0 0 0-4 4"/></svg></div>
+        <h3><a href="project-transaction-support/">Project &amp; Transaction Support</a></h3>
+        <p>Local coordination for investments, acquisitions and expansions — documents through completion.</p>
+        <a class="more" href="project-transaction-support/">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" style="padding-top:56px;padding-bottom:56px">
   <div class="wrap">
     <div class="img-frame" style="max-width:980px;margin:0 auto"><img src="../assets/img/bg4.jpeg" alt="TTH Business partnership handshake in Ho Chi Minh City"></div>

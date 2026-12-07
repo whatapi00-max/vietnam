@@ -231,6 +231,16 @@ a:hover { text-decoration: underline; }
 .card-light .num { display: block; font-family: Georgia, serif; font-size: 30px; color: var(--gold-deep, #B08A2E); margin-bottom: 10px; }
 .card-light .more { font-size: 14px; color: #B08A2E; letter-spacing: .5px; margin-top: 14px; display: inline-block; }
 
+/* --- icon tiles on cards --- */
+.card-icon {
+  width: 52px; height: 52px; border-radius: 12px;
+  background: rgba(16,38,74,.07); color: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px;
+}
+.card-icon svg { width: 26px; height: 26px; }
+.card .card-icon { background: rgba(210,160,81,.13); color: var(--gold); }
+
 /* --- logo/stat strip --- */
 .stat-strip {
   display: flex; justify-content: center; gap: 0; flex-wrap: wrap;
