@@ -11,8 +11,20 @@ const OUT = path.join(__dirname, 'site');
 
 const NAV = [
   ['Home', 'index.html', 'home'],
-  ['Services', 'services/', 'services'],
-  ['Industries', 'industries/', 'industries'],
+  ['Services', 'services/', 'services', [
+    ['Company Formation & Licensing', 'services/company-formation-vietnam/'],
+    ['Market Entry Advisory', 'services/market-entry-vietnam/'],
+    ['Compliance Support', 'services/compliance-support-vietnam/'],
+    ['Tax & Accounting Coordination', 'services/tax-accounting-coordination/'],
+    ['HR & Immigration Support', 'services/work-permits-immigration/'],
+    ['Project & Transaction Support', 'services/project-transaction-support/'],
+  ]],
+  ['Industries', 'industries/', 'industries', [
+    ['Manufacturing Investors', 'industries/manufacturing-investors/'],
+    ['Technology Companies', 'industries/technology-companies/'],
+    ['Trading & Distribution', 'industries/trading-distribution/'],
+    ['Education & Training Providers', 'industries/education-services/'],
+  ]],
   ['Insights', 'insights/', 'insights'],
   ['About', 'about/', 'about'],
   ['Contact', 'contact/', 'contact'],
@@ -25,9 +37,12 @@ function rel(root, target) {
 }
 
 function layout({ active, root, title, desc, eyebrow, h1, lead, body, heroBg }) {
-  const nav = NAV.map(([label, href, key]) =>
-    `      <a href="${rel(root, href)}"${key === active ? ' class="active"' : ''}>${label}</a>`,
-  ).join('\n');
+  const nav = NAV.map(([label, href, key, drop]) => {
+    const inner = `<a href="${rel(root, href)}"${key === active ? ' class="active"' : ''}>${label}</a>`;
+    if (!drop) return `      ${inner}`;
+    const items = drop.map(([l, h]) => `          <a href="${rel(root, h)}">${l}</a>`).join('\n');
+    return `      <div class="nav-item">\n        ${inner}\n        <div class="nav-drop">\n${items}\n        </div>\n      </div>`;
+  }).join('\n');
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -49,6 +64,7 @@ function layout({ active, root, title, desc, eyebrow, h1, lead, body, heroBg }) 
     <nav class="main-nav">
 ${nav}
     </nav>
+    <a class="header-cta" href="${root}contact/">Get in touch</a>
   </div>
 </header>
 
@@ -64,16 +80,49 @@ ${body}
 
 <footer class="site-footer">
   <div class="wrap">
-    <div><img class="foot-logo" src="${root}assets/img/tth-logo.png" alt="TTH Business"></div>
-    <div class="foot-links">
-${NAV.map(([label, href]) => `      <a href="${rel(root, href)}">${label}</a>`).join('\n')}
+    <div class="foot-cols">
+      <div class="foot-brand">
+        <img class="foot-logo" src="${root}assets/img/tth-logo.png" alt="TTH Business">
+        <p>Independent advisory firm in Ho Chi Minh City, supporting foreign investors and local businesses in Vietnam.</p>
+        <p style="margin-top:12px">
+          <a href="mailto:tthservices.info@gmail.com">tthservices.info@gmail.com</a><br>
+          <a href="tel:+84394430730">+84 394 430 730</a><br>
+          <a href="tel:+84941573909">+84 941 573 909</a>
+        </p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="${root}services/company-formation-vietnam/">Company Formation</a></li>
+          <li><a href="${root}services/market-entry-vietnam/">Market Entry</a></li>
+          <li><a href="${root}services/compliance-support-vietnam/">Compliance Support</a></li>
+          <li><a href="${root}services/tax-accounting-coordination/">Tax &amp; Accounting</a></li>
+          <li><a href="${root}services/work-permits-immigration/">HR &amp; Immigration</a></li>
+          <li><a href="${root}services/project-transaction-support/">Transactions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="${root}industries/manufacturing-investors/">Manufacturing</a></li>
+          <li><a href="${root}industries/technology-companies/">Technology</a></li>
+          <li><a href="${root}industries/trading-distribution/">Trading &amp; Distribution</a></li>
+          <li><a href="${root}industries/education-services/">Education &amp; Training</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="${root}about/">About us</a></li>
+          <li><a href="${root}insights/">Insights</a></li>
+          <li><a href="${root}contact/">Contact</a></li>
+          <li><a href="${root}privacy/">Privacy</a></li>
+        </ul>
+      </div>
     </div>
-    <p>
-      <a href="mailto:tthservices.info@gmail.com">tthservices.info@gmail.com</a> ·
-      <a href="tel:+84394430730">+84 394 430 730</a> ·
-      <a href="tel:+84941573909">+84 941 573 909</a>
-    </p>
-    <p style="margin-top:10px">Ho Chi Minh City, Vietnam · <a href="${root}privacy/">Privacy</a> · © 2026 TTH Business</p>
+    <div class="foot-bottom">
+      <p>Ho Chi Minh City, Vietnam · TTH Business is an advisory firm, not a law firm · © 2026 TTH Business</p>
+    </div>
   </div>
 </footer>
 
@@ -109,6 +158,54 @@ ${inner}
 /* ---------------- existing core pages ---------------- */
 
 const homeBody = `
+<div class="stat-strip">
+  <div class="stat"><b>2020</b><span>Advising in Vietnam</span></div>
+  <div class="stat"><b>6</b><span>Service lines</span></div>
+  <div class="stat"><b>4</b><span>Sector practices</span></div>
+  <div class="stat"><b>2</b><span>Languages</span></div>
+</div>
+
+<section class="section light">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What we do</h2>
+      <p>Focused advisory and coordination services for companies entering or already operating in the Vietnamese market.</p>
+    </div>
+    <div class="grid">
+      <div class="card-light">
+        <h3><a href="services/company-formation-vietnam/">Company Formation &amp; Licensing</a></h3>
+        <p>Choosing the right entity, preparing applications, and managing the sequence from investment certificate to operating licences.</p>
+        <a class="more" href="services/company-formation-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <h3><a href="services/market-entry-vietnam/">Market Entry Advisory</a></h3>
+        <p>Clear, practical answers on how to enter Vietnam: structure options, timelines, costs and the regulatory points that matter.</p>
+        <a class="more" href="services/market-entry-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <h3><a href="services/compliance-support-vietnam/">Compliance Support</a></h3>
+        <p>Ongoing support with the filings, reports and renewals a foreign-invested company faces — so deadlines are met.</p>
+        <a class="more" href="services/compliance-support-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <h3><a href="services/tax-accounting-coordination/">Tax &amp; Accounting Coordination</a></h3>
+        <p>Coordination with local accountants and tax agents, plus plain-language explanations of what your obligations actually are.</p>
+        <a class="more" href="services/tax-accounting-coordination/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <h3><a href="services/work-permits-immigration/">HR &amp; Immigration Support</a></h3>
+        <p>Work permits, temporary residence cards and employment paperwork for foreign directors and staff.</p>
+        <a class="more" href="services/work-permits-immigration/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <h3><a href="services/project-transaction-support/">Project &amp; Transaction Support</a></h3>
+        <p>Local coordination for investments, acquisitions and expansions — from document gathering through to completion.</p>
+        <a class="more" href="services/project-transaction-support/">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
     <div class="split">
@@ -123,63 +220,106 @@ const homeBody = `
   </div>
 </section>
 
-<section class="section photo-bg">
+<section class="section light">
   <div class="wrap">
-    <div class="section-head">
-      <h2>What we do</h2>
-      <p>Focused advisory and coordination services for companies entering or already operating in the Vietnamese market.</p>
-    </div>
-    <div class="grid">
-      <div class="card">
-        <h3><a href="services/company-formation-vietnam/" style="color:inherit">Company Formation &amp; Licensing</a></h3>
-        <p>Guidance on choosing the right entity, preparing applications, and managing the registration sequence from investment certificate to operating licences.</p>
-      </div>
-      <div class="card">
-        <h3><a href="services/market-entry-vietnam/" style="color:inherit">Market Entry Advisory</a></h3>
-        <p>Clear, practical answers on how to enter Vietnam: structure options, timelines, costs and the regulatory points that matter for your sector.</p>
-      </div>
-      <div class="card">
-        <h3><a href="services/compliance-support-vietnam/" style="color:inherit">Compliance Support</a></h3>
-        <p>Ongoing support with the filings, reports and renewals a foreign-invested company faces — so deadlines are met and nothing slips.</p>
-      </div>
-      <div class="card">
-        <h3><a href="services/tax-accounting-coordination/" style="color:inherit">Tax &amp; Accounting Coordination</a></h3>
-        <p>Coordination with local accountants and tax agents, plus plain-language explanations of what your obligations actually are.</p>
-      </div>
-      <div class="card">
-        <h3><a href="services/work-permits-immigration/" style="color:inherit">HR &amp; Immigration Support</a></h3>
-        <p>Support with work permits, temporary residence cards and employment paperwork for foreign directors and staff.</p>
-      </div>
-      <div class="card">
-        <h3><a href="services/project-transaction-support/" style="color:inherit">Project &amp; Transaction Support</a></h3>
-        <p>Local coordination for investments, acquisitions and expansions — from document gathering through to completion.</p>
+    <div class="quote-split">
+      <div class="img-frame"><img src="assets/img/bg3.jpeg" alt="TTH Business meeting room"></div>
+      <div>
+        <blockquote>"Good advice in Vietnam is not about knowing the law — it is about knowing which steps actually matter, in which order, for your project."</blockquote>
+        <div class="attr">How we approach every engagement</div>
+        <p style="margin-top:20px"><a href="about/" class="btn btn-outline" style="border-color:rgba(16,38,74,.35);color:var(--navy)">Our approach</a></p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section light" style="padding-top:0">
   <div class="wrap">
     <div class="section-head">
       <h2>How we work</h2>
       <p>A straightforward process, with one point of contact throughout.</p>
     </div>
     <div class="grid">
-      <div class="card">
+      <div class="card-light">
         <span class="num">01</span>
         <h3>First conversation</h3>
         <p>A free introductory call to understand your plans. You leave with a realistic view of options, sequence and timeline.</p>
       </div>
-      <div class="card">
+      <div class="card-light">
         <span class="num">02</span>
         <h3>Proposal &amp; plan</h3>
         <p>A written proposal setting out scope, fees and milestones — agreed before any work begins. No surprises later.</p>
       </div>
-      <div class="card">
+      <div class="card-light">
         <span class="num">03</span>
         <h3>Execution &amp; support</h3>
         <p>We coordinate the work locally, keep you updated in plain language, and stay available after the engagement ends.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section photo-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Advisory by industry</h2>
+      <p>Vietnam entry looks different in every sector. These are the ones we work in most.</p>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3><a href="industries/manufacturing-investors/" style="color:inherit">Manufacturing Investors</a></h3>
+        <p>Site selection, industrial zones, factory licensing and the post-investment compliance a plant in Vietnam actually carries.</p>
+      </div>
+      <div class="card">
+        <h3><a href="industries/technology-companies/" style="color:inherit">Technology Companies</a></h3>
+        <p>Entity setup for software, IT services and digital businesses — plus hiring, data and contractor-tax points specific to tech.</p>
+      </div>
+      <div class="card">
+        <h3><a href="industries/trading-distribution/" style="color:inherit">Trading &amp; Distribution</a></h3>
+        <p>Import, wholesale and retail rights for foreign companies — what trading licences allow and what they do not.</p>
+      </div>
+      <div class="card">
+        <h3><a href="industries/education-services/" style="color:inherit">Education &amp; Training Providers</a></h3>
+        <p>Foreign-capital education institutions: the approval layers, the licensing authority and the operational conditions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Latest insights</h2>
+      <p>Practical notes on the 2025–2026 regulations affecting foreign businesses in Vietnam.</p>
+    </div>
+    <div class="grid">
+      <div class="article-card">
+        <div class="thumb"><span class="cat">Tax</span><img src="assets/img/bg5.jpeg" alt=""></div>
+        <div class="body">
+          <h3><a href="insights/new-cit-law-2025-vietnam/">CIT Law 2025: What the New Corporate Income Tax Changes</a></h3>
+          <p>Incentive reform, new rate brackets and what foreign-invested companies should review before filing season.</p>
+          <a class="more" href="insights/new-cit-law-2025-vietnam/">Read article →</a>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="thumb"><span class="cat">Data</span><img src="assets/img/bg1.jpeg" alt=""></div>
+        <div class="body">
+          <h3><a href="insights/pdpl-compliance-checklist-2026/">Personal Data Protection Law 2026: Compliance Checklist</a></h3>
+          <p>Vietnam's first comprehensive data protection law is in force — the checklist of what businesses must actually do.</p>
+          <a class="more" href="insights/pdpl-compliance-checklist-2026/">Read article →</a>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="thumb"><span class="cat">FDI</span><img src="assets/img/bg2.jpeg" alt=""></div>
+        <div class="body">
+          <h3><a href="insights/investment-law-2025-fdi-changes/">The New Investment Law: What Changes for FDI</a></h3>
+          <p>Conditional lines, capital rules and approval mechanics under the updated investment framework.</p>
+          <a class="more" href="insights/investment-law-2025-fdi-changes/">Read article →</a>
+        </div>
+      </div>
+    </div>
+    <div class="btn-row" style="margin-top:36px">
+      <a class="btn btn-outline" style="border-color:rgba(16,38,74,.35);color:var(--navy)" href="insights/">All 57 insights</a>
     </div>
   </div>
 </section>
@@ -207,12 +347,44 @@ const homeBody = `
         <p>No ticket systems and no call centres. You speak directly with the people handling your work, by phone, WhatsApp or email.</p>
       </div>
     </div>
+    <div class="img-frame" style="max-width:980px;margin:56px auto 0"><img src="assets/img/bg6.jpeg" alt="A TTH Business advisory session"></div>
   </div>
 </section>
 
-<section class="section" style="padding-top:56px;padding-bottom:56px">
+<section class="section" style="background:var(--navy-deep);border-top:1px solid rgba(210,160,81,.25)">
   <div class="wrap">
-    <div class="img-frame" style="max-width:980px;margin:0 auto"><img src="assets/img/bg6.jpeg" alt="A TTH Business advisory session"></div>
+    <div class="contact-split">
+      <div class="prose" style="margin:0">
+        <h2>Tell us what you are working on</h2>
+        <p>Send a short brief — we reply within one business day with an honest view of your options, the likely sequence, and what it would cost.</p>
+        <div class="contact-line" style="margin-top:28px">
+          <div class="label">Email</div>
+          <a class="big" href="mailto:tthservices.info@gmail.com">tthservices.info@gmail.com</a>
+        </div>
+        <div class="contact-line">
+          <div class="label">WhatsApp / Hotline</div>
+          <a class="big" href="tel:+84394430730">+84 394 430 730</a><br>
+          <a class="big" href="tel:+84941573909">+84 941 573 909</a>
+        </div>
+      </div>
+      <form class="enquiry-form" method="POST" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="13fcc78b-af9a-4d94-b0fc-0b32a087bdd5">
+        <input type="hidden" name="subject" value="TTH website enquiry">
+        <input type="hidden" name="from_name" value="TTH Website">
+        <input type="hidden" name="redirect" value="https://www.tthbusiness.com/thank-you/">
+        <input type="hidden" name="form_type" value="enquiry">
+        <input type="hidden" name="source" value="home-page">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Website<input type="checkbox" name="botcheck" style="display:none"></label></p>
+        <input type="text" name="name" required placeholder="Your name">
+        <input type="email" name="email" required placeholder="Work email">
+        <textarea rows="4" name="message" required placeholder="What are you planning in Vietnam?"></textarea>
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>I agree that TTH may use my details to respond to this enquiry. See our <a href="privacy/">privacy notice</a>.</span>
+        </label>
+        <button class="btn btn-gold" type="submit" style="justify-self:start">Send enquiry</button>
+      </form>
+    </div>
   </div>
 </section>
 `;
@@ -1321,7 +1493,7 @@ const PAGES = [
     h1: 'Business advisory for foreign investors in Vietnam',
     lead: 'TTH Business helps international companies and investors establish, operate and grow in Vietnam — with practical guidance from the first enquiry through to day-to-day operations.',
     heroButtons: true,
-    body: homeBody + ctaBand('', 'Planning to enter or expand in Vietnam?', 'Tell us what you are working on — we will outline your options.') },
+    body: homeBody },
 
   { file: 'services/index.html', root: '../', active: 'services',
     title: 'Services — TTH Business',
