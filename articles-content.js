@@ -1137,4 +1137,304 @@ module.exports.EXTRA_ARTICLES = [
       </ul>`,
   ctaH2: 'Planning a transaction touching Vietnam?', ctaP: 'Share the deal profile — we will assess the filing duty.' },
 
+{ slug: 'trademark-registration-vietnam-foreign-company', cat: 'company-setup',
+  cardT: 'Trademark Registration in Vietnam for Foreign Companies',
+  cardD: 'First-to-file rules, the NOIP application route, Madrid Protocol options and realistic timelines for brand protection.',
+  title: 'Trademark Registration in Vietnam for Foreign Companies — TTH Business',
+  h1: 'Trademark Registration in Vietnam for Foreign Companies',
+  lead: 'Vietnam is strictly first-to-file — whoever registers the mark first owns it here, regardless of who used it elsewhere.',
+  body: `
+      <h2>Why filing early matters</h2>
+      <p>Vietnam gives the trademark to the first applicant, not the first user. A distributor, agent or squatter who files your brand before you do can hold it hostage — and recovering a squatted mark is slow and uncertain. Filing before market entry, not after, is the standard advice.</p>
+      <h2>The filing routes</h2>
+      <ul>
+        <li><strong>Direct national filing</strong> — application to the Intellectual Property Office of Vietnam (NOIP). Foreign applicants normally file through a local IP agent</li>
+        <li><strong>Madrid Protocol</strong> — Vietnam is a member, so an international registration can designate Vietnam through your home IP office</li>
+        <li>Multi-class applications are possible; class selection should match actual and planned business lines</li>
+      </ul>
+      <h2>What the process looks like</h2>
+      <ul>
+        <li>Search first — a clearance search surfaces conflicting marks before you commit</li>
+        <li>Formality examination, then publication, then substantive examination — total lead time commonly runs well past a year in practice</li>
+        <li>Registration lasts ten years, renewable indefinitely</li>
+      </ul>
+      <h2>Practical notes</h2>
+      <ul>
+        <li>Register the Vietnamese/English versions separately if both will be used</li>
+        <li>Cover key goods and services broadly — narrow registrations leave gaps competitors exploit</li>
+        <li>A registered mark strengthens customs and enforcement actions against counterfeits</li>
+      </ul>`,
+  ctaH2: 'Protecting a brand in Vietnam?', ctaP: 'Tell us the mark and the products — we will check availability and file the application.' },
+
+{ slug: 'importer-of-record-vietnam-guide', cat: 'trade-customs',
+  cardT: 'Importer of Record in Vietnam: How It Works',
+  cardD: 'Selling into Vietnam without a local entity — how an importer-of-record arrangement moves your goods through customs lawfully.',
+  title: 'Importer of Record in Vietnam — TTH Business',
+  h1: 'Importer of Record in Vietnam: How It Works',
+  lead: 'You can sell into Vietnam before you have a Vietnamese entity — an importer of record carries the customs responsibility for you.',
+  body: `
+      <h2>What an importer of record does</h2>
+      <ul>
+        <li>Imports goods under its own Vietnamese entity and import rights</li>
+        <li>Acts as the responsible party for customs declarations, HS classification, duties and taxes</li>
+        <li>Holds the compliance exposure — misclassification and undervaluation land on the importer of record, not on you</li>
+      </ul>
+      <h2>When it makes sense</h2>
+      <ul>
+        <li>Testing the market before committing to a Vietnamese entity</li>
+        <li>Selling equipment or goods to Vietnamese customers who cannot or will not act as importer</li>
+        <li>Delivering project equipment where the installation contractor has no import rights</li>
+        <li>Channels where your distributor should not control the import relationship</li>
+      </ul>
+      <h2>What it does not solve</h2>
+      <ul>
+        <li>Selling to end users still needs the right downstream structure — IOR gets goods in, it does not confer retail or distribution rights on you</li>
+        <li>Conditional goods still need their sector licences — the IOR's licences must cover your product</li>
+        <li>It is a service, not a tax dodge — duties, VAT and fees are still paid in full</li>
+      </ul>
+      <h2>Choosing a provider</h2>
+      <ul>
+        <li>Confirm their entity actually holds import rights for your goods category</li>
+        <li>Check who bears the cost and the risk if a declaration is challenged later</li>
+        <li>Clarify title transfer — when ownership passes to your customer</li>
+      </ul>`,
+  ctaH2: 'Need goods into Vietnam without an entity?', ctaP: 'Describe the product and buyer — we will confirm the workable route.' },
+
+{ slug: 'product-registration-vietnam-regulated-goods', cat: 'trade-customs',
+  cardT: 'Product Registration for Regulated Goods in Vietnam',
+  cardD: 'Which products need registration before sale — cosmetics, health products, food, medical devices — and how the approvals work.',
+  title: 'Product Registration for Regulated Goods in Vietnam — TTH Business',
+  h1: 'Product Registration for Regulated Goods in Vietnam',
+  lead: 'Many consumer and technical products cannot be sold until they are registered with the right Vietnamese authority — plan for it before launch.',
+  body: `
+      <h2>Categories that commonly need registration</h2>
+      <ul>
+        <li><strong>Cosmetics</strong> — product notification filing before sale</li>
+        <li><strong>Food and health supplements</strong> — registration or self-declaration depending on category</li>
+        <li><strong>Medical devices</strong> — classification-based registration with the health authority</li>
+        <li><strong>Pharmaceuticals</strong> — the heaviest track: marketing authorisation with dossier review</li>
+        <li><strong>Telecoms and wireless equipment</strong> — conformity certification for radio devices</li>
+      </ul>
+      <h2>How the process runs</h2>
+      <ul>
+        <li>A Vietnamese entity must hold the registration — the manufacturer, an appointed distributor or a registration holder service</li>
+        <li>Dossiers typically require product specs, test reports, free-sale certificates and labels — many documents need legalisation</li>
+        <li>Timelines range from weeks (cosmetic notification) to a year or more (drug marketing authorisation)</li>
+      </ul>
+      <h2>Common failure points</h2>
+      <ul>
+        <li>Registering under a distributor you later part with — the registration goes with the holder, not the brand</li>
+        <li>Labels missing mandatory Vietnamese content</li>
+        <li>Assuming an approval from another market carries over — Vietnam wants its own dossier</li>
+      </ul>`,
+  ctaH2: 'Launching a regulated product?', ctaP: 'Tell us the product type — we will map the registration track and holder options.' },
+
+{ slug: 'virtual-office-fdi-rules-vietnam', cat: 'company-setup',
+  cardT: 'Virtual Offices and FDI Companies: What Is Allowed',
+  cardD: 'When a virtual office works as a registered address for a foreign-invested company, and where the restrictions bite.',
+  title: 'Virtual Offices and FDI Companies in Vietnam — TTH Business',
+  h1: 'Virtual Offices and FDI Companies: What Is Allowed',
+  lead: 'A virtual office can work as a registered address — but not for every business line, and not in every building.',
+  body: `
+      <h2>The baseline rule</h2>
+      <p>A foreign-invested company needs a real registered address — somewhere authorities can physically verify. The question is not "virtual or not" but whether the address and its landlord documentation qualify for your business lines.</p>
+      <h2>Where virtual offices work</h2>
+      <ul>
+        <li>Consulting, IT, trading and service companies in many cases can register at serviced-office addresses</li>
+        <li>The building must be legally allowed to host business registration — residential apartments and private homes are generally excluded</li>
+        <li>The landlord must supply the documents the registration authority wants: ownership proof, lease, the right to sublease office space</li>
+      </ul>
+      <h2>Where they fail</h2>
+      <ul>
+        <li>Manufacturing, warehousing and retail activities need premises that match the activity</li>
+        <li>Some conditional sectors want dedicated premises, not shared desks</li>
+        <li>A registered address where inspections find nobody and nothing invites scrutiny — at minimum keep mail handling and a presence credible</li>
+      </ul>
+      <h2>Practical checklist</h2>
+      <ul>
+        <li>Confirm the provider can produce the landlord document set before signing</li>
+        <li>Match the address type to your business lines — upgrading later means an ERC amendment</li>
+        <li>Budget the address as a recurring cost — cheap addresses with missing papers cost more at filing</li>
+      </ul>`,
+  ctaH2: 'Need a compliant registered address?', ctaP: 'Tell us your business lines — we will confirm which address types qualify.' },
+
+{ slug: 'business-visa-vs-work-permit-vietnam', cat: 'labour-immigration',
+  cardT: 'Business Visa vs Work Permit in Vietnam',
+  cardD: 'What each allows — meetings and market research versus actual employment — and where the line is drawn.',
+  title: 'Business Visa vs Work Permit in Vietnam — TTH Business',
+  h1: 'Business Visa vs Work Permit in Vietnam',
+  lead: 'A business visa lets you visit and explore — it does not let you work. The line between them is enforced.',
+  body: `
+      <h2>What a business visa covers</h2>
+      <ul>
+        <li>Meetings, negotiations, conferences and market research</li>
+        <li>Short exploratory trips before establishing a presence</li>
+        <li>Duration and entries depend on the visa class — single or multiple entry, typically up to 90 days per entry</li>
+      </ul>
+      <h2>What needs a work permit</h2>
+      <ul>
+        <li>Any actual employment by a Vietnamese entity — managing, working, being paid for work performed in Vietnam</li>
+        <li>Long-term assignment to a Vietnamese subsidiary or project</li>
+        <li>Repeated "business trips" that look like continuous work — this is the pattern inspectors look for</li>
+      </ul>
+      <h2>The grey zone people get wrong</h2>
+      <ul>
+        <li>"I'm paid overseas" does not legalise working in Vietnam — the place of work matters, not the place of payment</li>
+        <li>Founders running their own Vietnamese company need permits too — ownership does not exempt work</li>
+        <li>Serial 90-day business visas with laptop work at a local office is a classic enforcement trigger</li>
+      </ul>
+      <h2>The practical sequence</h2>
+      <ul>
+        <li>Explore on a business visa; incorporate; then apply for work permits (or exemption) for the people who will actually operate</li>
+        <li>Pair the permit with the right residence document for long stays — a TRC follows the permit</li>
+      </ul>`,
+  ctaH2: 'Unsure which route you need?', ctaP: 'Describe the role and stay pattern — we will confirm the correct documentation.' },
+
+{ slug: 'business-license-fee-abolished-2026-vietnam', cat: 'tax-accounting',
+  cardT: 'Business License Fee Abolished From January 2026',
+  cardD: 'The annual business license tax ends for companies from 2026 — what it was, what changes, and what remains payable.',
+  title: 'Business License Fee Abolished From 2026 — TTH Business',
+  h1: 'Business License Fee Abolished From January 2026',
+  lead: 'From 1 January 2026 the annual business license fee no longer applies to companies — a small but real cost removal for every entity.',
+  body: `
+      <p><em>Effective 1 January 2026 — applies to the 2026 fee year onward.</em></p>
+      <h2>What the fee was</h2>
+      <ul>
+        <li>An annual levy every registered business paid, tiered by charter capital or revenue</li>
+        <li>Newly established companies historically got a first-year exemption, then paid annually</li>
+        <li>Amounts were modest — but missing the deadline still produced penalties</li>
+      </ul>
+      <h2>What changes now</h2>
+      <ul>
+        <li>Companies stop paying the annual license fee from 2026</li>
+        <li>Related registration obligations should still be handled on time — abolishing the fee does not abolish other filings</li>
+        <li>Business households and certain categories may have different treatment — check which side of the change you sit on</li>
+      </ul>
+      <h2>What remains payable</h2>
+      <ul>
+        <li>All substantive taxes — CIT, VAT, PIT, FCT — are untouched by this change</li>
+        <li>Filing calendars continue as before; only the license-fee line drops off</li>
+      </ul>`,
+  ctaH2: 'Want your annual filing list checked?', ctaP: 'Send your entity type — we will confirm what 2026 still requires.' },
+
+{ slug: 'fintech-company-vietnam-foreign-ownership', cat: 'data-technology',
+  cardT: 'Fintech Companies in Vietnam: Ownership and Licences',
+  cardD: 'Payment services, lending platforms and financial-adjacent tech — what foreign fintech founders can and cannot own.',
+  title: 'Fintech Companies in Vietnam — TTH Business',
+  h1: 'Fintech Companies in Vietnam: Ownership and Licences',
+  lead: 'Fintech sits in regulated territory — the tech layer is open, but the financial activity underneath often needs a State Bank licence.',
+  body: `
+      <h2>What is genuinely open</h2>
+      <ul>
+        <li>Software development, SaaS, back-office tech sold to banks and financial institutions</li>
+        <li>Tools and infrastructure — where you sell technology, not financial services</li>
+      </ul>
+      <h2>What is regulated</h2>
+      <ul>
+        <li><strong>Payment services</strong> — intermediary payment services (e-wallets, gateways, switching) require a State Bank of Vietnam licence, and foreign ownership in those entities is constrained in practice</li>
+        <li><strong>Lending and credit</strong> — lending activity sits in regulated territory; pure peer-to-peer models face scrutiny</li>
+        <li><strong>Securities, insurance, fund services</strong> — each carries its own regulator and licensing regime</li>
+      </ul>
+      <h2>Structures founders actually use</h2>
+        <li>A Vietnam tech company serving overseas licensed entities — the regulated activity stays offshore or with licensed partners</li>
+        <li>Partnership with licensed local institutions — you supply the tech, they hold the licence</li>
+        <li>Direct licensing where the model qualifies — slower and heavier, but real</li>
+      <h2>Before committing</h2>
+      <ul>
+        <li>Classify what your product actually does — moving money, holding money, advising, or just software</li>
+        <li>Check whether the regulator treats your model as licensed activity — this is the question that decides structure</li>
+      </ul>`,
+  ctaH2: 'Building fintech for Vietnam?', ctaP: 'Describe the product flow — we will map which licence layer applies.' },
+
+{ slug: 'cloud-computing-business-vietnam-setup', cat: 'data-technology',
+  cardT: 'Cloud Computing Business in Vietnam: Setup Rules',
+  cardD: 'Foreign ownership structures for cloud and data services — WTO commitments, telecoms overlay and the data-localisation angle.',
+  title: 'Cloud Computing Business in Vietnam — TTH Business',
+  h1: 'Cloud Computing Business in Vietnam: Setup Rules',
+  lead: 'Selling cloud services into Vietnam touches telecoms regulation — the entity structure depends on whether you host, resell, or just write software.',
+  body: `
+      <h2>Three different models, three different answers</h2>
+      <ul>
+        <li><strong>Software/SaaS</strong> — selling applications cross-border or through a local entity; largely open to foreign ownership</li>
+        <li><strong>Data centre / hosting</strong> — operating data centres and hosting services sits under telecoms-related rules with ownership restrictions and licensing</li>
+        <li><strong>Reseller/cloud services provision</strong> — reselling capacity or providing cloud services to Vietnamese customers can pull in telecom-adjacent obligations</li>
+      </ul>
+      <h2>The telecoms overlay</h2>
+      <ul>
+        <li>Telecom services in Vietnam are a conditional line — foreign participation is capped and needs agreement-type arrangements in many cases</li>
+        <li>Whether "cloud service" counts as telecom service depends on the service definition — this classification drives everything</li>
+      </ul>
+      <h2>The data angle</h2>
+      <ul>
+        <li>Cybersecurity rules push certain data categories toward local storage — foreign cloud providers serving Vietnam users should know which data they must host where</li>
+        <li>The 2026 data protection law adds processing and transfer duties on top</li>
+      </ul>
+      <h2>Practical setups</h2>
+      <ul>
+        <li>Vietnam LLC selling software and professional services — the common, workable route</li>
+        <li>Partnering with licensed local infrastructure providers for hosting-heavy models</li>
+      </ul>`,
+  ctaH2: 'Planning a cloud or data business?', ctaP: 'Tell us the service model — we will classify the regulatory treatment.' },
+
+{ slug: 'pharmaceutical-registration-vietnam-guide', cat: 'fdi-market-entry',
+  cardT: 'Pharmaceutical Product Registration in Vietnam',
+  cardD: 'Drug registration with the Drug Administration — dossier requirements, timelines and the structures foreign pharma uses.',
+  title: 'Pharmaceutical Product Registration in Vietnam — TTH Business',
+  h1: 'Pharmaceutical Product Registration in Vietnam',
+  lead: 'Drugs need marketing authorisation before sale — one of Vietnam\u2019s heaviest registration tracks, run by the Drug Administration.',
+  body: `
+      <h2>The approval</h2>
+      <p>Every pharmaceutical product sold in Vietnam needs a marketing authorisation (registration number) issued by the Drug Administration of Vietnam. The dossier is substantial — CTD-format documentation covering quality, safety and efficacy, plus Certificates of Pharmaceutical Product from competent authorities.</p>
+      <h2>Who holds the registration</h2>
+      <ul>
+        <li>A Vietnamese entity holds the marketing authorisation — manufacturers abroad cannot hold it directly</li>
+        <li>Options: your own licensed Vietnamese subsidiary, an appointed MA-holder, or a distributor partner</li>
+        <li>Who holds it matters commercially — a registration held by an ex-distributor does not move with the product</li>
+      </ul>
+      <h2>Timeline reality</h2>
+      <ul>
+        <li>Registration review commonly runs well beyond a year — new drugs and biologics longer still</li>
+        <li>GMP compliance of the manufacturing site is checked — site status issues stall dossiers</li>
+        <li>Renewals, variations and supplements each carry their own filing</li>
+      </ul>
+      <h2>Around the registration</h2>
+      <ul>
+        <li>Importing the product needs import licences tied to the MA</li>
+        <li>Pricing declarations and tender rules govern how products reach hospitals</li>
+        <li>Pharmacovigilance and recall duties attach to the MA holder</li>
+      </ul>`,
+  ctaH2: 'Registering pharma products in Vietnam?', ctaP: 'Tell us the product and current approvals — we will map the realistic path.' },
+
+{ slug: 'e-visa-vietnam-business-travel-2026', cat: 'labour-immigration',
+  cardT: 'Vietnam E-Visa for Business Travel in 2026',
+  cardD: 'How the 90-day e-visa works for business visitors — eligibility, entries, limits and when you need more.',
+  title: 'Vietnam E-Visa for Business Travel in 2026 — TTH Business',
+  h1: 'Vietnam E-Visa for Business Travel in 2026',
+  lead: 'The e-visa covers most short business trips — up to 90 days, single or multiple entry, applied for entirely online.',
+  body: `
+      <h2>What the e-visa gives you</h2>
+      <ul>
+        <li>Up to 90 days per entry, available as single or multiple entry</li>
+        <li>Online application — no consulate visit needed for eligible nationalities</li>
+        <li>Entry through approved international gates — airports, land borders and seaports on the published list</li>
+      </ul>
+      <h2>What it is for — and not for</h2>
+      <ul>
+        <li>Meetings, market research, contract talks, conferences — legitimate short business activity</li>
+        <li><strong>Not work.</strong> An e-visa does not authorise employment or hands-on work for a Vietnamese entity</li>
+        <li>Not residency — repeated consecutive stays are not a substitute for a work permit and TRC</li>
+      </ul>
+      <h2>Applying</h2>
+      <ul>
+        <li>Apply through the official immigration portal — third-party agents charge a markup on top</li>
+        <li>Processing is a few working days in normal cases; apply before booking tight itineraries</li>
+        <li>Print or carry the e-visa PDF — check the name, passport number and entry gate match your documents exactly</li>
+      </ul>
+      <h2>When you need more than an e-visa</h2>
+      <ul>
+        <li>Working in-country → work permit or exemption + appropriate visa/TRC</li>
+        <li>Long assignments → employer-sponsored documentation, not visa runs</li>
+      </ul>`,
+  ctaH2: 'Planning business trips to Vietnam?', ctaP: 'Tell us the trip pattern — we will confirm the right visa class.' },
+
 ];
