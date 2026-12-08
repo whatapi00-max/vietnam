@@ -29,7 +29,15 @@ module.exports = [
       <ul>
         <li>Fines and enforcement powers are real under the new law — regulator attention starts where consumer-facing data is processed at scale</li>
         <li>Existing Decree 13 practices remain the foundation — the law builds on, rather than replaces, that base</li>
-      </ul>`,
+      </ul>      <h2>A working implementation sequence</h2>
+      <ul>
+        <li><strong>Weeks 1–2 — data inventory.</strong> List what personal data you hold (customers, staff, website users), where it sits, who can access it, and whether it crosses borders. Sensitive categories (health, location, financial, children's data) get stricter handling.</li>
+        <li><strong>Weeks 3–4 — lawful basis and notices.</strong> For each processing purpose, fix the legal basis — consent is not always required, but where it is, it must be informed and withdrawable. Update privacy notices and consent capture points to match.</li>
+        <li><strong>Month 2 — contracts and transfers.</strong> Data-processing agreements with every vendor handling personal data (payroll provider, SaaS tools, marketing platforms). Cross-border transfers need an impact-assessment dossier filed within the deadline after first transfer.</li>
+        <li><strong>Ongoing — operations.</strong> A request-handling procedure (access, correction, deletion, objection — with response deadlines), breach-notification readiness (regulator notice within the statutory window), staff training, and a responsible person or DPO where your processing scale requires one.</li>
+      </ul>
+      <div class="note">The PDPL took effect in January 2026 — the window for filing transfer dossiers and correcting practices is limited. A gap review now costs far less than a violation finding later.</div>
+`,
   ctaH2: `Need a PDPL readiness check?`,
   ctaP: `Tell us what data you process — we will flag your must-do items.`,
 },
@@ -67,7 +75,21 @@ module.exports = [
         <li>Map every outbound data flow before the authorities ask</li>
         <li>Prepare the transfer impact assessment per flow type rather than per vendor panic</li>
         <li>Consider Vietnam-region hosting where feasible — it removes a recurring compliance task</li>
-      </ul>`,
+      </ul>      <h2>What counts as a cross-border transfer</h2>
+      <p>The rule reaches further than most companies expect: sending customer records to a regional HQ, giving the parent company dashboard access, hosting HR data on a group server abroad, even routine SaaS usage where personal data of people in Vietnam is stored offshore. If personal data collected in Vietnam leaves the country — physically or by remote access — it is a transfer.</p>
+      <h2>The compliance mechanics</h2>
+      <ul>
+        <li><strong>Transfer impact assessment.</strong> A documented dossier describing the data, purpose, destination and protection measures — prepared before transfer and filed with the authority within the statutory window.</li>
+        <li><strong>Consent and notice.</strong> Data subjects must be told their data goes abroad; for sensitive data, consent requirements tighten.</li>
+        <li><strong>Vendor chain.</strong> Your processor's sub-processors count too — a payroll tool that mirrors data to a third-country data centre is part of your transfer picture.</li>
+      </ul>
+      <h2>Practical shortcuts that do not work</h2>
+      <ul>
+        <li>Anonymising loosely — if re-identification is possible, it is still personal data</li>
+        <li>Assuming intra-group transfers are exempt — they are not; group entities still need the dossier</li>
+        <li>Relying on the vendor's own compliance — the obligation sits with you as the data controller</li>
+      </ul>
+`,
   ctaH2: `Moving data offshore?`,
   ctaP: `Describe the flows — we will outline the assessment duties.`,
 },

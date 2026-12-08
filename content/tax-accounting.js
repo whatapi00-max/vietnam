@@ -61,7 +61,21 @@ module.exports = [
       <ul>
         <li>Incentives do not disappear, but their net benefit can shrink for in-scope groups</li>
         <li>Investment decisions increasingly model the post-QDMTT effective rate, not headline incentives</li>
-      </ul>`,
+      </ul>      <h2>Who is actually affected</h2>
+      <p>The 15% global minimum tax applies to multinational groups with consolidated revenue of EUR 750 million or more in at least two of the last four years. Below that threshold, QDMTT does not touch you — most mid-size investors can stop reading. Above it, every Vietnamese entity and permanent establishment in the group becomes a potential top-up tax point.</p>
+      <h2>What the mechanics look like</h2>
+      <ul>
+        <li><strong>Effective-rate computation.</strong> Each jurisdiction's covered taxes are divided by GloBE income — Vietnam entities paying below a 15% effective rate create a top-up.</li>
+        <li><strong>QDMTT first.</strong> Vietnam collects the top-up on low-taxed local profits itself (that is the point of QDMTT), before the parent's jurisdiction applies the income-inclusion rule.</li>
+        <li><strong>Incentive interaction.</strong> CIT holidays and preferential rates that pushed real rates below 15% are exactly what the rule recaptures — incentive value shrinks for in-scope groups, though payroll and tangible-asset substance carve-outs soften it.</li>
+      </ul>
+      <h2>What to have ready</h2>
+      <ul>
+        <li>Registration with the tax authority within the deadline for in-scope groups</li>
+        <li>GloBE information-return coordination — usually filed at group level, but the Vietnamese entity supplies local data</li>
+        <li>QDMTT return and payment by the applicable deadline for the fiscal year</li>
+      </ul>
+`,
   ctaH2: `Is your group in QDMTT scope?`,
   ctaP: `Tell us the group revenue level — we will outline the Vietnam-side duties.`,
 },
@@ -275,7 +289,17 @@ module.exports = [
       </ul>
       <div class="note">
         We monitor implementing guidance for clients. If your planning horizon reaches 2027, build reviews around decree issuance — that is where obligations actually change.
-      </div>`,
+      </div>      <h2>The pipeline to track</h2>
+      <ul>
+        <li><strong>Investment Law implementation.</strong> The 2025 Law's guiding decrees and circulars continue rolling out — SIP procedures, ERC-first mechanics and termination triggers will be clarified in practice through 2027.</li>
+        <li><strong>PDPL secondary rules.</strong> Guiding decrees on data-transfer dossiers, breach-notification format and sector rules (finance, telecoms, advertising) are still landing — expect tighter specifics.</li>
+        <li><strong>Tax administration.</strong> E-invoicing scope expands and digital-filing integration deepens; the FCT treatment of cross-border digital services keeps evolving.</li>
+        <li><strong>Labour.</strong> Social-insurance implementation under the 2024 Law matures — contribution base and withdrawal mechanics are watched closely by employers.</li>
+        <li><strong>Enterprise law.</strong> UBO reporting detail, e-governance filings and corporate-registry digitisation continue to tighten.</li>
+      </ul>
+      <h2>How we track it for clients</h2>
+      <p>We watch decree and circular issuance at source rather than English-language summaries — a filing obligation that appears in a circular can be effective within weeks. If you run a Vietnamese entity, the practical habit is a quarterly regulatory check: what issued, does it touch us, by when.</p>
+`,
   ctaH2: `Want changes flagged for your sector?`,
   ctaP: `Tell us your industry — we will watch the relevant rules for you.`,
 },

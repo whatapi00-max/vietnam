@@ -62,7 +62,23 @@ module.exports = [
         <li>Registering the increase but missing the contribution deadline — the company then carries a deficit between declared and actual capital</li>
         <li>Contributing through the wrong bank account, breaking the paper trail</li>
         <li>Forgetting that capital changes may cascade into licence, tax and bank updates</li>
-      </ul>`,
+      </ul>      <h2>When companies actually increase capital</h2>
+      <p>In practice the trigger is usually one of these: the bank or a counterparty wants a stronger balance sheet, a licence or visa category requires a higher declared capital, the group wants to fund expansion through equity rather than intercompany loans, or the original charter capital was set unrealistically low at incorporation and now limits what the company can do.</p>
+      <h2>What the process involves</h2>
+      <ul>
+        <li>Members' or shareholders' resolution approving the increase and the new figure</li>
+        <li>Charter amendment reflecting the new capital</li>
+        <li>ERC amendment filing with the registration authority — within the statutory window after the change</li>
+        <li>Actual contribution of the increased amount through the capital account — the declaration and the cash must match</li>
+      </ul>
+      <h2>Practical points</h2>
+      <ul>
+        <li>The increase only counts when the money lands — a declared increase without the contribution is a compliance gap auditors and banks notice</li>
+        <li>Keep the capital-account trail clean: contribution references should match the ERC filing</li>
+        <li>If the increase accompanies a new investor joining, treat it as a share/capital purchase — the approval path is different and may need prior share-purchase approval</li>
+        <li>Decreases are harder than increases — creditors and the authority scrutinise them, so set the figure carefully the first time</li>
+      </ul>
+`,
   ctaH2: `Planning a capital change?`,
   ctaP: `Tell us current and target capital — we will sequence the filings.`,
 },
@@ -153,7 +169,21 @@ module.exports = [
         <li>Map the chain from the Vietnamese entity up to natural persons — through holding companies, funds and nominees</li>
         <li>Standardise the collected data per owner so future updates are mechanical</li>
         <li>Align the declaration with shareholder registers — discrepancies are visible to the authority</li>
-      </ul>`,
+      </ul>      <h2>How the declaration works in practice</h2>
+      <p>The beneficial-owner filing is not a one-off checkbox — it is a standing obligation. The declaration maps your ownership chain down to natural persons: anyone holding the threshold share (directly or through layers), anyone exercising control by other means, and where no natural person qualifies, the senior managing official.</p>
+      <h2>What we see companies get wrong</h2>
+      <ul>
+        <li>Declaring only the immediate shareholder — a foreign parent company is not a beneficial owner; the chain must reach individuals</li>
+        <li>Forgetting updates — a share transfer, new investor or restructure triggers a fresh declaration, and late updates are where most penalties land</li>
+        <li>Nominee layers with no disclosed principal — this is precisely the structure the rule targets; an undisclosed nominee arrangement is a liability, not a workaround</li>
+      </ul>
+      <h2>Keeping it clean</h2>
+      <ul>
+        <li>Keep an ownership chart on file that matches what was declared — inspectors compare the filing against the charter and shareholders' register</li>
+        <li>Review the declaration at every corporate change, not annually</li>
+        <li>For layered holding structures, identify the natural persons with real control early — control can run through voting agreements, not only share percentages</li>
+      </ul>
+`,
   ctaH2: `Need a UBO filing prepared?`,
   ctaP: `Send your ownership chart — we will produce the declaration.`,
 },

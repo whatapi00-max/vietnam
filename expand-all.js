@@ -55,6 +55,31 @@ const ENRICH = {
   'business-license-fee-abolished-2026-vietnam': 'business-license-in-vietnam',
   'legal-representative-rules-vietnam': 'local-authorized-representative',
   'cloud-computing-business-vietnam-setup': 'cloud-computing-company-in-vietnam-foreign-ownership-structures-and-setup',
+  // round 2 — thin articles
+  'company-dissolution-vietnam-process': 'close-company-in-vietnam',
+  'vietnam-project-termination-article-36': 'close-company-in-vietnam',
+  'registered-address-rules-fdi-vietnam': 'business-location-in-vietnam',
+  'erc-amendment-deadlines-vietnam': 'company-registry-in-vietnam',
+  'saas-software-business-vietnam': 'why-you-should-set-up-an-it-company-in-vietnam',
+  'fdi-market-entry-checklist-2026': 'guide-to-fdi-company-formation-in-vietnam',
+  'investment-law-2025-fdi-changes': 'foreigners-guide-to-company-registration-in-vietnam',
+  'nominee-arrangements-vietnam-risks': 'set-up-local-company-vietnam-instead-of-foreign-company',
+  'social-insurance-law-2024-vietnam': 'payroll-calculation-vietnam',
+  'work-permit-decree-219-2025-vietnam': 'employing-foreign-workers-vietnam',
+  'minimum-wage-vietnam-2026': 'vietnam-salary-guide',
+  'internal-labour-regulations-vietnam': 'hiring-guide',
+  'foreign-teacher-work-permit-vietnam': 'work-in-vietnam',
+  'share-purchase-approval-vietnam': 'mergers-and-acquisitions-in-vietnam',
+  'merger-filing-competition-vietnam': 'mergers-and-acquisitions-in-vietnam',
+  'environmental-approval-factory-vietnam': 'setting-up-a-manufacturing-company-in-vietnam-a-comprehensive-guide',
+  'epe-status-vietnam-export-processing': 'special-economic-zones-vietnam',
+  'machinery-import-tax-exemption-vietnam': 'guide-import-vietnam',
+  'fire-safety-approval-factory-vietnam': 'setting-up-a-manufacturing-company-in-vietnam-a-comprehensive-guide',
+  'vat-law-2025-changes-vietnam': 'vietnam-tax-guide-tax-planning-in-vietnam',
+  'foreign-contractor-tax-vietnam-guide': 'vietnam-tax-guide-tax-planning-in-vietnam',
+  'transfer-pricing-vietnam-2026': 'vietnam-corporate-tax-guide',
+  'e-invoice-decree-70-2025-vietnam': 'tax-reporting-vietnam',
+  'personal-income-tax-expats-vietnam': 'payroll-calculation-vietnam',
 };
 
 // --- new articles: [their-slug, our-cat] ---
@@ -208,13 +233,14 @@ async function fetchSlug(us) {
   for (const [cat, entries] of Object.entries(byCat)) {
     const file = 'content/' + cat + '.js';
     let s = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '// TTH Business articles — category: ' + cat + '\nmodule.exports = [\n];\n';
+    const fresh = entries.filter(e => !s.includes(e.match(/slug: `([^`]+)`/)[1]));
+    if (!fresh.length) { console.log('cat', cat, 'skip (already imported)'); continue; }
     const idx = s.lastIndexOf('];');
-    s = s.slice(0, idx) + entries.join('') + s.slice(idx);
+    s = s.slice(0, idx) + fresh.join('') + s.slice(idx);
     s = s.replace(/\}\n\n\{/g, '},\n\n{').replace(/\}\s*\n\];/g, '}\n];').replace(/\}\n\n\{  slug/g, '},\n\n{  slug');
-    // ensure comma between previous last entry and new block
     s = s.replace(/\}(\s*)\n\{/g, '},\n{');
     fs.writeFileSync(file, s);
-    console.log('cat', cat, '+', entries.length);
+    console.log('cat', cat, '+', fresh.length);
   }
   console.log('DONE');
 })();
