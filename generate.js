@@ -1829,6 +1829,7 @@ const CATS = {
   'trade-customs': 'Trade & Customs',
   'data-technology': 'Data & Technology',
   'ma-transactions': 'M&A & Transactions',
+  'sector-guides': 'Sector Guides',
 };
 
 // The 16 founding articles — bodies are already wrapped in proseSection().
