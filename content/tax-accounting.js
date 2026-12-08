@@ -753,4 +753,188 @@ module.exports = [
   ctaH2: `Need help with this in Vietnam?`,
   ctaP: `Send us your question — we will point you at the right path.`,
 },
+
+{
+  slug: `financial-statement-in-vietnam`,
+  cat: `tax-accounting`,
+  cardT: `Financial Statement In Vietnam`,
+  cardD: `As an entrepreneur, the first quarter of a new calendar year is busy.`,
+  title: `Financial Statement In Vietnam — TTH Business`,
+  h1: `Financial Statement In Vietnam`,
+  lead: `As an entrepreneur, the first quarter of a new calendar year is busy.`,
+  body: `
+      <p>As an entrepreneur, the first quarter of a new calendar year is busy. On top of working on business strategies for the upcoming year, it is also time to start thinking about submitting your compliance reports for the past year.</p>
+      <p>In this article, we will answer some of the most</p>
+      <p> frequently asked questions about filing a financial statement in Vietnam</p>
+      <p>.</p>
+      <h2>What is the deadline for submitting a financial statement in Vietnam?</h2>
+      <p>The deadline for submitting your 2018 financial statement in Vietnam is 1 April</p>
+      <p> 2019</p>
+      <p>However, if your company’s financial year is not a calendar year, the deadlines will be different. In that case, contact us for more details via</p>
+      <p>vietnam@TTH Business.com</p>
+      <p>.</p>
+      <p>Also, not every company that was registered in Vietnam in 2018 has to submit a financial report yet. If you registered your company in or after October 2018, you are allowed to file your 2018 financial statement together with the financial report of 2019.</p>
+      <p>Companies that were registered</p>
+      <p>before October 2018</p>
+      <p>, on the other hand, must submit a financial statement for 2018.</p>
+      <h2>What does a financial statement in Vietnam include?</h2>
+      <p>Under the Vietnamese law on accounting, the financial statement in Vietnam must include the following:</p>
+      <ul>
+        <li>Balance sheet</li>
+        <li>Profit and loss</li>
+        <li>Cash flow</li>
+        <li>Note of financial statement</li>
+      </ul>
+      <p>If you have a local company in Vietnam, it is sufficient if you only submit the financial report for 2018. However, if your company is a foreign-owned company,</p>
+      <p>an independent Vietnamese auditing company needs to audit your financial statement as well.</p>
+      <p>As for local companies, the financial statements will be submitted directly to the Department of Taxation, the General Statistics Office of Vietnam, the Department of Planning and Investment and to other superior enterprises (e.g., the parent company).</p>
+      <p>If you have a foreign-owned company, on the other hand, you also need to submit the annual report to a financial institution, in addition to the departments mentioned above.</p>
+      <h2>Other annual reports and compliance requirements in Vietnam</h2>
+      <p>Besides submitting an annual report, companies in Vietnam have several other compliance requirements to follow at the beginning of a year.</p>
+      <h3>#1 Business license tax in Vietnam</h3>
+      <p>Businesses have to pay the business license tax annually.</p>
+      <p>The deadline for the business license tax is 30 January 2019.</p>
+      <p>There are three levels of business license tax:</p>
+      <p>CategoriesBusiness license tax in Vietnamese dong/yearBusiness license tax in</p>
+      <p> US dollar/year*</p>
+      <table class="spec-table">
+        <tr><td>Registered charter capital of the company is more than VND 10 billion</td><td>VND 3,000,000</td><td>~US$ 132.13</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Registered charter capital is VND 10 billion or less</td><td>VND 2,000,000</td><td>~US$ 88.07</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Branches, representative offices, public service providers, and other business organizations</td><td>VND 1,000,000</td><td>~US$ 44.04</td></tr>
+      </table>
+      <p>*As of current exchange rates</p>
+      <h3>#2 Tax declarations and payments for Q4 of 2018</h3>
+      <p>By 30 January 2019</p>
+      <p>, companies in Vietnam also need to declare and pay taxes for the last quarter of 2018:</p>
+      <p>Type of TaxDeclaration and payment due</p>
+      <table class="spec-table">
+        <tr><td>Value-added Tax (VAT)</td><td>30 January 2019</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Personal Income Tax (PIT)</td><td>30 January 2019</td></tr>
+      </table>
+      <p> Corporate Income Tax (CIT) | 30 January 2019</p>
+      <p> Paid on estimates, no declaration is required |</p>
+      <h3>#3 Other annual reports</h3>
+      <p> In addition to the financial statement, other annual reports that need to be submitted are:</p>
+      <ul>
+        <li>Corporate Income Tax settlement declaration for 2018</li>
+        <li>Personal Income Tax settlement declaration for 2018</li>
+        <li>Statistics report for 2018</li>
+      </ul>
+      <p>Note that the company has to pay a larger sum of CIT and PIT after the settlement if the total tax amounts paid quarterly in 2018 are smaller than the total tax amount in the settlement.</p>
+      <p>The deadline for these settlement declarations and payments is</p>
+      <p>1 April 2019</p>
+      <p>.</p>
+      <h2>Note to self: important dates for companies in Vietnam in the first quarter of 2019</h2>
+      <p>If you would like to know more about corporate compliance in Vietnam, including quarterly and biannual requirements, take a look at our previous article</p>
+      <p>A Year in the Life of a Foreign Company</p>
+      <p>.</p>
+      <h2>What happens if I submit my financial report in Vietnam too late?</h2>
+      <p>Companies that are unable to meet the deadline and submit their declaration late will face a fine. The fine for non-timely financial statements in Vietnam starts from VND 700,000 (~US$30) and can go up to VND 25,000,000 (~US$1,100).</p>
+      <p>Emerging markets, such as Vietnam, are known for their numerous regulations. Thus, getting to know all the local laws takes time. Moreover, the information you find might not even be up-to-date since laws in Vietnam tend to change frequently.</p>
+      <p>Avoid the risk of facing a fine by letting professionals handle your compliance. This way you will also optimize your activities and focus on what’s important - that is, to improve your business.</p>
+      <p>TTH Business offers various</p>
+      <p>accounting and tax services in Vietnam</p>
+      <p>, including:</p>
+      <ul>
+        <li>Tax accounting</li>
+        <li>Monthly, quarterly, and yearly tax reporting</li>
+        <li>Payroll payments</li>
+      </ul>
+      <p>Contact us by filling in the form below and let us know how we can help you do better business in Vietnam.Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>How to Start a Manufacturing Company in Vietnam: What Foreign Investors Need to Know</h3>
+      <p>Amira Jeffrey→Vietnam</p>
+      <h3>Audited Financial Statements in Vietnam: Guide for Foreign Companies</h3>
+      <p>Amira Jeffrey→Vietnam</p>
+      <h3>Case Study: Finding And Managing Tech Talent In Vietnam</h3>
+      <p>Grace Patel→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `corporate-income-tax-for-foreign-branch-office-vietnam`,
+  cat: `tax-accounting`,
+  cardT: `Corporate Income Tax For Foreign Branch Office Vietnam`,
+  cardD: `Understanding corporate income tax is important for setting up a foreign branch office in Vietnam and staying legally compliant with local tax laws.`,
+  title: `Corporate Income Tax For Foreign Branch Office Vietnam — TTH Business`,
+  h1: `Corporate Income Tax For Foreign Branch Office Vietnam`,
+  lead: `Understanding corporate income tax is important for setting up a foreign branch office in Vietnam and staying legally compliant with local tax laws.`,
+  body: `
+      <p>Understanding corporate income tax is important for setting up a foreign branch office in Vietnam and staying legally compliant with local tax laws. In this article, we’ll outline the key corporate income tax for foreign branch offices in Vietnam, their tax rates, and calculation formulas.</p>
+      <h2>Key Obligatory Corporate Income Tax for Vietnam Foreign Branch Offices</h2>
+      <p>In Vietnam, there are a few corporate income tax obligations and requirements to keep in mind when establishing a foreign branch office in the country. It is important to abide by these regulations to ensure your business operations run smoothly and to avoid getting heavy penalties:</p>
+      <ul>
+        <li>Varying CIT Rates: The standard CIT Rate is 20% but higher rates may apply to certain sectors like mining operations or oil and gas depending on their contracts. (ex: corporations involved in mining precious and rare natural resources have a 50% CIT rate)</li>
+        <li>Filing and Payment: Foreign branches must register for a tax code and file CIT returns every quarter. You can make tax payments on the General Department of Taxation’s online portal.</li>
+        <li>Tax Compliance: Foreign branch offices must maintain proper accounting records and submit audited financial statements if required. All tax filings must be in Vietnamese.</li>
+      </ul>
+      <h2>Tax Obligations for Foreign Branch Offices in Vietnam</h2>
+      <h3>Value Added Tax (VAT)</h3>
+      <p>Businesses engaging in taxable activities like the sale of goods and services for consumption and trading must register for VAT. According to Decree180/2024/ND-CP, the standard VAT rate in Vietnam has currently been temporarily reduced to 8% from the standard 10%. This applies to all goods and services except those related to:</p>
+      <ul>
+        <li>Telecommunication</li>
+        <li>Financial Activities</li>
+        <li>Banking Activities</li>
+        <li>Securities</li>
+        <li>Insurance</li>
+        <li>Trading of Real Estate</li>
+        <li>Metal and Precast Metal Products</li>
+        <li>Mining Products (excluding coal mining)</li>
+        <li>Coke Mining</li>
+        <li>Refined Oil</li>
+        <li>Chemical Products.</li>
+      </ul>
+      <p>*Note that the standard rate will revert back to 10% after December 31st 2026.</p>
+      <p>In addition to this, a reduced rate may apply for certain goods and services as follows:</p>
+      <ul>
+        <li>A 0% rate applies to exported goods and services</li>
+        <li>A 5% rate applies to essential goods and services (clean water, medical supplies, etc.)</li>
+      </ul>
+      <p>Foreign branches must file VAT returns monthly, detailing their sales and purchases. Any VAT due must be paid by the 20th of the following month. There are two calculation methods for VAT in Vietnam:</p>
+      <p>Deduction/Credit Method: This is the most common method with a formula of Payable VAT Amount = Output VAT Amount - Creditable Input VAT Amount</p>
+      <p>*Output VAT is the total VAT on sold goods and services indicated in the VAT invoices.</p>
+      <p>*Creditable Input VAT is the total VAT on goods or services purchased as indicated in VAT invoices and other relevant documents.</p>
+      <p>Direct Method: Usually for micro-enterprises and household businesses with less than VND 1 billion in annual revenue. VAT calculation is based on total revenue and monthly payments are provisional. The final VAT amount is determined at the end of the year during tax finalization procedures.</p>
+      <h3>Corporate Income Tax (CIT)</h3>
+      <p>Foreign branch offices are subject to Corporate Income Tax in Vietnam if they engage in production and business activities that generate taxable income. Additionally, companies must pay quarterly income tax based on estimates. You must make any underpayments by the next annual tax return.</p>
+      <p>The calculation of CIT in Vietnam is by using this formula: Taxable Income x CIT Rate</p>
+      <p>*There is a deduction for science and technology which is a deductible research and development expense for your company, but only if it is applicable.</p>
+      <p>*Taxable Income is calculated as Revenue - Deductible Expenses + Other Income, minus any exempt income and losses carried forward from previous years</p>
+      <h3>Business License Tax (BLT)</h3>
+      <p>This is an annual tax for entities conducting business activities in Vietnam. Hence, foreign branch offices must pay Business License Tax annually, with the rate being VND 1 million per year. This is because they are subsidiaries of the parent company and not separate legal entities.</p>
+      <p>The amount of BLT payable is based on the registered capital listed on the business registration certificate. For state-owned enterprises, limited liability companies, and joint stock companies, the BLT rates vary depending on the registered capital:</p>
+      <ul>
+        <li>VND 1 million per year for businesses with registered capital less than VND 10 billion.</li>
+        <li>VND 2 million per year for businesses with registered capital from VND 10 billion to VND 100 billion.</li>
+        <li>VND 3 million per year for businesses with registered capital exceeding VND 100 billion</li>
+      </ul>
+      <p>The collection of business license tax (BLT) is before the 30th of January each year.</p>
+      <h2>Staying Compliant with TTH Business’s Tax Services</h2>
+      <p>Staying compliant with the local taxation laws in Vietnam can be challenging. Failure to comply may result in heavy fines or suspension of your business operations. As such, our team at TTH Business can make sure you stay compliant and in line with the local law regulations.</p>
+      <p>TTH Business’s team of local consultants can assist with your business tax needs from registering with the local authorities to calculating and filing the taxes on your behalf. Our tax service includes VAT, audited financial statements, business license tax, and corporate income tax for Vietnam.</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
+      <p>Sohaib Arshad→Vietnam</p>
+      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
+      <p>Sarah Paul→Vietnam</p>
+      <h3>How to Start a Manufacturing Company in Vietnam: What Foreign Investors Need to Know</h3>
+      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
 ];

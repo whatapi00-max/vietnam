@@ -1099,4 +1099,310 @@ module.exports = [
   ctaH2: `Need help with this in Vietnam?`,
   ctaP: `Send us your question — we will point you at the right path.`,
 },
+
+{
+  slug: `key-locations-considerations-to-start-a-restaurant-in-vietnam`,
+  cat: `sector-guides`,
+  cardT: `Key Locations Considerations To Start A Restaurant In Vietnam`,
+  cardD: `Vietnam’s Food and Beverage (F&B) industry is one of the most attractive sectors for foreign investment.`,
+  title: `Key Locations Considerations To Start A Restaurant In Vietnam — TTH Business`,
+  h1: `Key Locations Considerations To Start A Restaurant In Vietnam`,
+  lead: `Vietnam’s Food and Beverage (F&B) industry is one of the most attractive sectors for foreign investment.`,
+  body: `
+      <p>Vietnam’s Food and Beverage (F&B) industry is one of the most attractive sectors for foreign investment. Driven by the country’s tourism, digital economy, and the market’s fast-growing middle class, many foreigners are starting their own restaurants in hot spot areas in the country.</p>
+      <p>Whether you are dreaming of a fine-dining establishment in the heart of Hanoi or a beachside bistro in Da Nang, entering the Vietnamese market requires more than just a great menu. You need to navigate the country’s legal landscape, understand local consumer behavior, and choose a location that aligns with your concept.</p>
+      <p>In this guide, we will walk you through the essentials of starting a restaurant in Vietnam. We will cover popular locations to start a restaurant, the legal requirements for starting an F&B business as a foreigner, and what you need to prepare.</p>
+      <h2>Where is the Best Place to Start a Restaurant Business in Vietnam?</h2>
+      <p>Location is the single most important factor for any restaurant. You want a location that satisfies your customers as well as the direction you want to take for your business.</p>
+      <h3>1. Hanoi</h3>
+      <p>Hanoi is widely recognized as the cultural heart of Vietnam– a title rooted in its status as a 1,000-year-old capital. In the F&B sector, Hanoian cuisine is more traditional with iconic staples like Phở or Bún Chả.</p>
+      <p>Reputation is everything in Hanoi. Hanoians value tradition and are often loyal to established brands. Building a "brand story" that connects with the city's heritage can be a powerful marketing tool for your food business.</p>
+      <p>Key areas to start a restaurant in Hanoi:</p>
+      <ul>
+        <li>Hoan Kiem (Old Quarter): offers high foot traffic and massive tourist exposure, but space is limited, buildings are often protected, and rents are at a premium.</li>
+        <li>Tay Ho (West Lake): The popular expat hub. This is the primary market for international cuisines, upscale brunch spots, and sophisticated wine bars.</li>
+        <li>Ba Dinh: The political center, home to embassies and corporate headquarters. This area is ideal for high-end business lunch spots and formal evening dining.</li>
+      </ul>
+      <h3>2. Da Nang</h3>
+      <p>Da Nang is often cited as the most livable city in Vietnam. It offers a unique balance of urban infrastructure and a relaxed beach lifestyle. The foot traffic in Da Nang can be dependent on the fluctuating tourist season between the sunny summer months and the rainy “winter” season.</p>
+      <p>In Da Nang, you will be catering to digital nomads, and domestic tourists from the south. Da Nang’s F&B scene mostly caters to the area’s coffee and cafe culture. It also has a lively craft beer scene with rooftop venues that overlook the Dragon Bridge.</p>
+      <p>Furthermore, Da Nang serves as a primary hub for East Asian fusion. Due to the massive influx of Korean and Japanese expatriates and tourists, there is a market for high-end Korean BBQ and refined Japanese izakayas. These businesses often offer a "home away from home" experience with a Vietnamese twist.</p>
+      <p>Key areas in Da Nang:</p>
+      <ul>
+        <li>My Khe Beach (Son Tra/Ngu Hanh Son): Heavily tourist-focused. Great for seafood, bars, and casual western food.</li>
+        <li>Hai Chau (City Center): Where the locals eat. If you want a restaurant that survives the "off-season," this is where you want to be.</li>
+      </ul>
+      <h3>3. Hoi An</h3>
+      <p>Located just a short drive from Da Nang, Hoi An is a UNESCO World Heritage site that operates as a high-yield boutique market. Hoi An attracts “slow travelers” where the dining environment is as important as the food itself. Hoi An’s culinary identity features a fusion of Chinese, Japanese, and Portuguese influences that you won't find anywhere else in Vietnam.</p>
+      <p>Popular F&B concepts in Hoi An are "Farm-to-Table" dining and Heritage Courtyard concepts. Many successful establishments source their herbs and vegetables directly from the nearby Tra Que Vegetable Village. Others have transformed preserved ancient houses.</p>
+      <p>Regulations in the Ancient Town are strict. You cannot simply change the facade of a building or put up neon signs. Your restaurant needs to blend into the historical aesthetic. However, the "Hoi An brand" allows for significantly higher price points if the quality and atmosphere are consistently delivered.</p>
+      <h3>4. Mui Ne & Phan Thiet</h3>
+      <p>Phan Thiet, and specifically Mui Ne, has seen a massive boost in accessibility thanks to the new expressway from Ho Chi Minh City. What used to be a 5-hour drive is now just over 2 hours. The area primarily plays host to weekend travelers from Saigon, kite-surfers, and Russian/European long-stay tourists.</p>
+      <p>Seafood is the primary commodity in Phan Thiet/Mui Ne. "Bờ Kè" Seafood Centers are iconic, open-air seafood plazas along the coastline. While traditionally casual, there is a significant move toward "Modern Bờ Kè" concepts: restaurants that maintain the theatre of live seafood tanks but offer better hygiene and seating. There are even Seafood Centers with  a professional wine list to cater to the new weekend crowd.</p>
+      <h2>Legal Framework for Starting an F&B Business as a Foreigner</h2>
+      <p>As part of Vietnam’s commitment to the World Trade Organization (WTO) in 2007, foreigners are allowed to own 100% equity of their business in the country. This includes Sector 9.C: Food and Beverages Services which allows foreigners to own restaurants and catering businesses.</p>
+      <p>If you want to start an F&B company as a foreigner, you are not legally required to have a local Vietnamese partner. There are two key paths to gain market access in Vietnam:</p>
+      <ul>
+        <li>The Wholly Foreign-Owned Enterprise (WFOE): This is the most common path for professional investors. You establish a new 100% foreign-owned LLC.</li>
+        <li>Capital Contribution/Share Purchase: You can also buy shares in an existing Vietnamese restaurant. If the foreign ownership exceeds 50%, you will still need to go through a "Foreign Investor Approval" process before the transfer is finalized.</li>
+      </ul>
+      <p>A Note on Nationality: While WTO members enjoy clear access, investors from member countries of newer agreements like the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) or the European Union-Vietnam Free Trade Agreement (EVFTA) may have slightly different procedural advantages (such as expedited licensing and clearer rules on capital transfer).</p>
+      <h3>Defining Your Investment Capital</h3>
+      <p>Unlike local startups, foreign-invested F&B businesses are scrutinized on their "Charter Capital" (the amount you commit to the project). While there is no statutory minimum for a restaurant, the Department of Planning and Investment (DPI) expects your capital to be "feasible" based on your business plan.</p>
+      <p>For a mid-sized restaurant in a hot spot like Da Nang or Hanoi, an investment capital of USD $50,000 to $100,000 is generally seen as the threshold for approval. You must prove you have these funds via a personal or corporate bank statement before you can begin.</p>
+      <h3>Securing the Enterprise Registration Certificate (ERC)</h3>
+      <p>To fast-track foreign investment in Vietnam, foreign entrepreneurs are no longer required to obtain an Investment Registration Certificate (IRC) from the DPI. Under the Investment Law 2025 (Law No. 143/2025/QH15), you can instantly obtain an ERC to officially incorporate your business.</p>
+      <p>To obtain an ERC, you typically need the following:</p>
+      <ul>
+        <li>Application Form for Business Registration: Following the standard template provided by the Ministry of Planning and Investment.</li>
+        <li>Company Charter: This is your company's "constitution," outlining its rules, internal governance, and shareholder rights.</li>
+        <li>List of Members/Shareholders: Specifying the ownership structure of the entity.</li>
+        <li>Legal Documents of the Owners:</li>
+      </ul>
+      <p>For Individuals: Notarized and legalized copy of your passport.</p>
+      <ul>
+        <li>For Corporate Entities: Notarized and legalized copies of the Business License/Certificate of Incorporation, along with the passport of the authorized representative.</li>
+      </ul>
+      <ul>
+        <li>For Individuals: Notarized and legalized copy of your passport.</li>
+        <li>For Corporate Entities: Notarized and legalized copies of the Business License/Certificate of Incorporation, along with the passport of the authorized representative.</li>
+        <li>Power of Attorney: If you are using a professional service like TTH Business to handle the filing on your behalf.</li>
+      </ul>
+      <p>Note for Foreigners: All investment capital must be transferred from an overseas account into your specialized "Investment Capital Account" in Vietnam within 90 days of receiving your ERC. Failing to do this can lead to heavy fines or the revocation of your license.</p>
+      <h2>Required Sub-licenses for Establishing a Restaurant</h2>
+      <p>While the new Investment Law in Vietnam states that foreign inventors are exempt from sub-licenses, restaurants remain a conditional sector.  The law streamlines FDI entry and approvals but does not eliminate sector-specific operational permits, especially when it comes to sectors concerning public health and safety. Furthermore, the new Investment Law is primarily focused on projects or businesses located in High-tech Zones or Free Trade Zones (FTZs).</p>
+      <p>To run an F&B business in Vietnam, you are required to obtain the following sub-licenses:</p>
+      <ul>
+        <li>Food Safety Certificate (Certificate of Eligibility for Food Safety): This is non-negotiable and usually the most time-consuming to obtain. Authorities will inspect your kitchen layout, food storage systems, and staff health certificates to ensure you meet Vietnam’s strict hygiene standards.</li>
+        <li>Fire Safety & Prevention: Depending on the size, capacity, and location of your restaurant, you may need a fire safety certificate or a simple commitment to fire prevention. This is particularly strict for restaurants located in malls, high-rise buildings, or the historic wooden structures of Hoi An.</li>
+        <li>Liquor License: If you plan to serve alcohol, you need a specific license for retail distribution. If you only serve beer and wine, the process is simpler than if you serve hard spirits, but you must ensure your alcohol is sourced from licensed distributors.</li>
+        <li>Environmental Protection Plan: You must demonstrate how you will manage waste, noise levels, and specifically your grease trap systems to prevent clogging the public drainage system.</li>
+      </ul>
+      <p>We can make sure your food business in key locations in Vietnam are 100% legally compliant with the Department of Planning and Industry (DPI). From business name registration to obtaining sub-licenses for your restaurant, we will handle all the administrative requirements on your behalf.</p>
+      <p>As part of our end-to-end incorporation service, TTH Business can help you obtain these sub-licenses to establish your restaurant in Vietnam.</p>
+      <h2>Frequently asked questions</h2>
+      <p>Can a foreigner own a restaurant 100% in Vietnam?</p>
+      <p>Under WTO commitments, there are no restrictions on foreign ownership for restaurant services in Vietnam. You can set up a Limited Liability Company (LLC) with one or more foreign investors.How much capital do I need to start a restaurant in Vietnam?</p>
+      <p>While there is no "minimum" capital required by law for an F&B business, the authorities will look at your "Expected Investment Capital". Generally, for a small to medium restaurant, an investment of $50,000 to $100,000 is seen as realistic for the business to be viable.Is it better to rent or buy property for a restaurant?</p>
+      <p>In Vietnam, foreigners cannot own land; you can only lease it or own the "right to use" it through a company. For 99% of restaurant owners, renting a commercial space is the standard and most cost-effective path.Do I need a Vietnamese partner to get a liquor license?</p>
+      <p>A 100% foreign-owned company can apply for a retail liquor license. However, the requirements for the storage area and the origin of the alcohol are quite strict.How long does the entire setup process take?</p>
+      <p>Usually, it takes about 1-2 months to get your company and another 1-2 months to secure all necessary sub-licenses (Food Safety, Fire, etc.). We recommend planning for a 4-month lead time before your grand opening.Are there specific restrictions for restaurants in Hoi An&#x27;s Ancient Town?</p>
+      <p>Because it is a UNESCO site, any renovations must be approved by the Hoi An Center for Cultural Heritage Management and Preservation. You must maintain the original architecture and follow specific guidelines regarding signage and lighting.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
+      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
+      <p>Colin Young→Vietnam</p>
+      <h3>How to Start a Business in Vietnam as a Foreigner</h3>
+      <p>Marjorie Mendoza→Vietnam</p>
+      <h3>5 Ways to Take Money Out of Vietnam</h3>
+      <p>Grace Patel→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `craft-beer-business-in-vietnam`,
+  cat: `sector-guides`,
+  cardT: `Craft Beer Business In Vietnam`,
+  cardD: `Vietnam’s craft beer industry has been growing rapidly since 2010.`,
+  title: `Craft Beer Business In Vietnam — TTH Business`,
+  h1: `Craft Beer Business In Vietnam`,
+  lead: `Vietnam’s craft beer industry has been growing rapidly since 2010.`,
+  body: `
+      <p>Vietnam’s craft beer industry has been growing rapidly since 2010. According to Statista, this growth is attributed to the demand for premium and high-quality craft beer in the country from traditional lagers to India Pale Ale (IPA) and stouts.</p>
+      <p>If you’re a passionate brewmaster who wants to build your own craft beer brand, you need to navigate the intricate complexities of registering your craft beer company and obtaining special F&B licenses to market your own alcoholic beverages.</p>
+      <p>In this article, we will cover all the legal requirements to set up your own craft beer business, registration, and licenses needed to distribute and import your product.</p>
+      <h2>Legal Considerations for Starting your Own Brand of Craft Beer in Vietnam</h2>
+      <h3>Licensing Requirements for Selling Alcohol in Vietnam</h3>
+      <p>Starting a craft beer business in Vietnam involves navigating a complex regulatory landscape set by the Department of Industry and Trade (DOIT). To sell alcoholic beverages in Vietnam, you would need to obtain the following licenses:</p>
+      <h3>1. Craft Beer Brewing and Trading License</h3>
+      <p>Essential for any business intending to produce or sell craft beer in Vietnam. This license ensures that your brewery adheres to operate within the legal framework established by local authorities. To apply for the craft beer brewing and trading license, your craft beer brewery must meet the following requirements:</p>
+      <ul>
+        <li>Detailed description of the brewing process</li>
+        <li>Information about specific equipment used in the brewing process including machinery and storage tanks.</li>
+        <li>Depending on the scale of the operations, you may be required to conduct an Environmental Impact Assessment (EIA)</li>
+        <li>Proof of financial stability.</li>
+      </ul>
+      <h3>2. Alcohol Retail License</h3>
+      <p>Required for businesses that sell alcohol directly to consumers, including bars, restaurants, or retail shops specializing in craft beer. Here are the requirements for an Alcohol Retail License in Vietnam:</p>
+      <ul>
+        <li>Business locations must comply with zoning laws that permit the sale of alcohol.</li>
+        <li>Must adhere to food safety regulations, ensuring that all areas where alcohol is stored or served meet health standards.</li>
+        <li>Employees may need training on responsible alcohol service practices.</li>
+        <li>Business registration certificate</li>
+      </ul>
+      <h3>Food and Safety Regulations for Craft Beer in Vietnam</h3>
+      <p>According to the Law on Food Safety (2010), your brewery must comply with the safety regulations set by the Ministry of Health (MOH). These regulations are set to ensure that your craft beer meets health standards and is safe for consumption.  To meet food and safety regulations in Vietnam, you must have the following:</p>
+      <ul>
+        <li>Certificate of Food Safety – Ensures that the brewery adheres to hygiene and safety protocols, safeguarding public health. This certificate is Valid for three years from the date of issuance. After this period, breweries must renew the certificate to continue operations legally.</li>
+      </ul>
+      <p>Your brewing facility must be designed and maintained according to food safety regulations, including proper sanitation, ventilation, and waste management systems.</p>
+      <ul>
+        <li>Staff must follow strict hygiene practices during production, including regular training on food safety standards.</li>
+      </ul>
+      <ul>
+        <li>Establish quality control measures to monitor the brewing process and ensure product safety is essential for obtaining this certificate</li>
+      </ul>
+      <ul>
+        <li>Your brewing facility must be designed and maintained according to food safety regulations, including proper sanitation, ventilation, and waste management systems.</li>
+        <li>Staff must follow strict hygiene practices during production, including regular training on food safety standards.</li>
+        <li>Establish quality control measures to monitor the brewing process and ensure product safety is essential for obtaining this certificate</li>
+        <li>Self-Declaration of Product Quality – involves formally declaring that the beer products meet established quality and safety standards before they are sold in the market. This self declaration involves necessary laboratory testing and submission of test results to the authorities.</li>
+      </ul>
+      <h3>Alcohol Tax Regulations in Vietnam</h3>
+      <p>When you start a new craft beer brand in Vietnam, it’s crucial to understand about tax liabilities that can impact your pricing, profits, and overall business strategy. In Vietnam, alcoholic beverages have a Special Consumption Tax (SCT). It’s a specific tax levied on certain goods, including alcoholic beverages.</p>
+      <p>For craft beer, the SCT is typically set at 65% of the retail price but may differ based on the alcohol content and the type of beer produced. Therefore, it is important to factor this tax into your pricing to maintain competitiveness and profitability.</p>
+      <p>Apart from SCT, there are also other relevant taxes you should know about:</p>
+      <ul>
+        <li>Corporate Income Tax (CIT) – Craft breweries are subject to standard corporate tax set at 20%.</li>
+        <li>Value-added Tax (VAT) – Craft breweries must also account for VAT when selling their products. The standard VAT rate in Vietnam is 10%. To mitigate the cost, you may claim input VAT credits for taxes paid on raw materials and services used in production.</li>
+      </ul>
+      <h3>Import and Export Regulations for Craft Beer in Vietnam</h3>
+      <p>If you have plans to go international, either importing raw materials for your brewery or exporting your product, you would need to navigate various customs regulations in Vietnam. When importing ingredients or equipment for craft beer production, breweries must comply with several regulations and obtain the necessary permits:</p>
+      <ul>
+        <li>Import License – Depending on the type of ingredients or equipment being imported, you may need to apply for an import license in Vietnam. This license ensures that the imported goods meet local safety and quality standards.</li>
+        <li>Health and Safety Compliance – Imported ingredients must comply with Vietnam's food safety regulations with an FDA registration. Certain ingredients may be subject to quality testing by local health authorities before they can be used in production.</li>
+        <li>Customs Clearance – All imported goods must go through customs clearance that requires invoices, packing lists, and certificates of origin to verify compliance with local laws.</li>
+      </ul>
+      <p>If you want to expedite the import and export process for your craft beer business in Malaysia, you can utilize TTH Business’s IOR service. As your consignee, we can ensure that all your imported products comply with Vietnam’s FDA and business regulations so you can focus on your core operations: brewing quality craft beer in Vietnam.</p>
+      <h2>How to Start Your Own Craft Beer Business in Vietnam</h2>
+      <p>To start your own brand of craft beer in Vietnam, you must consider the right legal structure in which your business will operate.  This will affect various aspects of the business such as ownership, management, liability, and tax obligations.</p>
+      <p> The best thing about an LLC is it provides liability protection for entrepreneurs concerned about personal risk.</p>
+      <p> Here’s how we can help with the business registration process:</p>
+      <h3>1. Register Your Company with DPI</h3>
+      <p>To start your craft beer business, one of the first steps is to decide on the legal entity and meet necessary requirements such as a business address to register your company with DPI in Vietnam. The most popular entities for your business is a Limited Liability Company (LLC) as it allows foreign ownership and multiple shareholders.</p>
+      <p>TTH Business's local experts will help you identify suitable locations that meet zoning requirements, prepare necessary documents and handle entire process on your behalf.</p>
+      <h3>2. Obtain an ERC and IRC</h3>
+      <p>We can provide support in preparing documentation, filing applications, and ensuring compliance with local regulations to facilitate the smooth acquisition of both Enterprise Registration Certificate (ERC) and Investment Registration Certificate (IRC).</p>
+      <h3>3. Submit Application for Business Specific Licenses</h3>
+      <p>We can guide you through the application processes for all necessary licenses and certificates for your craft brewery business such as:</p>
+      <ul>
+        <li>Craft Beer License</li>
+        <li>Alcohol Retail License</li>
+        <li>Certificate of Food Safety</li>
+        <li>Import Licenses</li>
+      </ul>
+      <h3>4. Self-declaration of product quality</h3>
+      <p>Before releasing your beer products into the market, you must complete the self-declaration process to confirm that your product meets quality standards. TTH Business can coordinate quality testing with accredited laboratories, and manage submissions to ensure compliance with health regulations throughout the self-declaration process.</p>
+      <p>TTH Business’s local experts will handle the necessary submissions for the ERC and IRC and secure necessary licenses and permits from the FDA and the DPI.</p>
+      <p>Looking to set up your craft beer business in Vietnam?. Fill out the form below and our experts will get in touch with you!Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
+      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
+      <p>Marjorie Mendoza→Vietnam</p>
+      <h3>How to Start a Business in Vietnam as a Foreigner</h3>
+      <p>Marjorie Mendoza→Vietnam</p>
+      <h3>How to Start a Wholesale and Retail Business in Vietnam</h3>
+      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `business-process-outsourcing-vietnam`,
+  cat: `sector-guides`,
+  cardT: `Business Process Outsourcing Vietnam`,
+  cardD: `Outsourcing is not only about reducing costs. Outsourcing can allow your company to be more efficient and productive.`,
+  title: `Business Process Outsourcing Vietnam — TTH Business`,
+  h1: `Business Process Outsourcing Vietnam`,
+  lead: `Outsourcing is not only about reducing costs. Outsourcing can allow your company to be more efficient and productive.`,
+  body: `
+      <p>Outsourcing is not only about reducing costs. Outsourcing can allow your company to be more efficient and productive. How can outsourcing to Vietnam optimize your business and increase your company’s performance? This article lists some of the top reasons why you should consider business process outsourcing in Vietnam.</p>
+      <h2>What is business process outsourcing?</h2>
+      <p>Business process outsourcing (BPO) is delegating business activities to a third-party service provider.</p>
+      <p>Some activities a company can outsource:</p>
+      <ul>
+        <li>Accounting and payroll</li>
+        <li>Due diligence</li>
+        <li>Employer of Record</li>
+      </ul>
+      <h3>Types of business process outsourcing</h3>
+      <p>There are three major categories for business process outsourcing:</p>
+      <ul>
+        <li>Onshore outsourcing. When the outsourced service provider is in the same country.</li>
+        <li>Nearshore outsourcing. When the outsourced service provider is in a nearby country. For example, when a business in China outsources activities to Vietnam.</li>
+        <li>Offshore outsourcing. When the outsourced service provider is in a distant country. For example, when a business in the United States outsources services to Vietnam.</li>
+      </ul>
+      <h2>4 ways BPO can improve your business</h2>
+      <h3>#1 Saves money on your overhead expenses</h3>
+      <p>Businesses may cut costs by outsourcing services.</p>
+      <p>For example, instead of hiring a dedicated payroll staff member, they can outsource payroll management which reduces costs on salary. The business will also not need to purchase accounting and payroll software meaning more savings for the company. Same goes for accounting and tax reporting, and with many other non-core operations.</p>
+      <h3>#2 Allows you to be more productive</h3>
+      <p>When you outsource non-core activities, you have more time to focus on improving your business and working on main activities. This is good because being more productive allows your business to be more competitive.</p>
+      <h3>#3 Gives you better results in non-core activities</h3>
+      <p>Many starting businesses cannot afford to hire in-house specialists to complete certain tasks. BPO providers connect you with knowledgeable professionals who will deliver high-quality services. Finding an excellent service provider means getting better results.</p>
+      <h3>#4 Enables you to expand to new markets faster</h3>
+      <p>The timeframe to set up a company can be quite long when entering a new market. This is especially true for emerging markets such as Indonesia, Vietnam, or the Philippines. Getting all the relevant documents, permits, and licenses can take several months, depending on your business classification.</p>
+      <p>But with business process outsourcing, you can start your business activities instantly. A service provider like TTH Business can hire staff on your behalf with the employer of record service. The importer of record service allows you to start importing goods immediately. Accounting and tax reporting services ensure that everything complies with the laws.</p>
+      <p>BPO service providers are also able to assist you in local hiring. Your BPO service provider already knows the local hiring market. Their expert knowledge in this area means businesses will be able to hire employees without having to deeply familiarize themselves with the local market.</p>
+      <h3>#5 Hire full-time employees in remote markets</h3>
+      <p>Through the employer of record service, it is possible to hire full-time employees abroad without setting up an office in their location.</p>
+      <p>As the employer of record, your BPO service provider will handle the following:</p>
+      <ul>
+        <li>Recruitment and background checks</li>
+        <li>Employment contracts</li>
+        <li>Payroll</li>
+        <li>Tax filing for employees</li>
+      </ul>
+      <p>The employer of record service makes it easy to hire and manage staff, no matter where they are in the world. With this arrangement, the employee gets to enjoy local employment benefits. This makes the employee more likely to stay with the company for a long time.</p>
+      <h2>Business process outsourcing in Vietnam</h2>
+      <p>Vietnam is a country that has undergone a remarkable transformation in the past few decades. In addition to the openness of the market and regulatory changes that attract foreign direct investment, Vietnam has become a destination for outsourcing different types of business processes as well.</p>
+      <p>In the 2019 Kearney Global Services Location Index, Vietnam ranked 5th in offshore business services. The country is home to a highly-skilled workforce that continues to grow. The country is also putting a lot of focus on higher education and English proficiency, the research says.</p>
+      <p>Despite placing more importance on English proficiency, the 9th edition of the EF English Proficiency Index ranks Vietnam in the 52nd spot out of 100 countries across the globe. The same index ranks Vietnam 10th out of 25 countries in Asia. For processes highly dependent on communicating in English, outsourcing to the Philippines might be a better idea.</p>
+      <p>However, English proficiency is not essential for many BPO services in Vietnam since TTH Business’s managers handle them.</p>
+      <h3>Low labor costs</h3>
+      <p>Despite the stable economic growth, minimum wages in Vietnam still remain relatively low. The minimum wage in Vietnam ranges from about USD 135 to USD 200 per month, depending on the region in which the company operates. For comparison, this is about half of the minimum wage in China.</p>
+      <p>Besides becoming a lower-cost alternative for manufacturing companies, Vietnam has also emerged as an outsourcing destination for back-office services like accounting and payroll.</p>
+      <h3>Young and growing workforce</h3>
+      <p>The median age in Vietnam is 32.5 years old, according to Worldometers. An overview of Vietnam written by the World Bank states that 70% of the country’s population is under 35 years old. This shows that most of Vietnam’s population is part of the workforce making it a great place to hire employees.</p>
+      <p>Vietnam invests around a fifth of its finances in education. This is more than many other countries at a similar level of development do. This makes Vietnam ripe with educated and skilled workers.</p>
+      <h3>Outsourcing IT and Software Development to Vietnam</h3>
+      <p>The technology sector of Vietnam is growing and the country is a new technological outsourcing hotspot in Asia. Tax incentives for businesses related to technology have attracted a lot of investors, among other reasons.</p>
+      <p>Giants like Samsung, LG, and Google have already moved some of their operations to Vietnam. The 2019 Kearney Global Services Location Index backs this up by listing Intel and Microsoft as some of the country’s investors. It also notes that Japanese IT companies outsource services to Vietnam a lot. This shows how strong the IT sector in Vietnam is.</p>
+      <p>Because of Vietnam’s focus on technology, there are a lot of software developers and IT staff you can hire. TTH Business offers the employer of record service which allows businesses to hire remote staff without setting up operations abroad. Hire a software developer in Vietnam through TTH Business by filling out the form below.</p>
+      <h2>BPO to TTH Business</h2>
+      <p>Outsource your business activities to the reliable and educated workforce of Vietnam. TTH Business offers BPO services like the following:</p>
+      <p>ServiceWhat we do</p>
+      <table class="spec-table">
+        <tr><td>Accounting and tax reporting</td><td>We take care of everything related to accounting and tax reporting, from setting up accounts to submitting your financial statements.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Due diligence</td><td>We collect and review all the relevant information regarding your future business deals.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Payroll management</td><td>We calculate salaries and make payments on your behalf.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Importer of Record</td><td>We import your products to Vietnam using our licenses.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Employer of Record</td><td>As your employer of record in Vietnam, we will find you a person or a team that will work full time for you.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Product Registration and Nominee Registrar</td><td>We register your products under our import company allowing you to use us as your nominee registrar and import your goods to Vietnam</td></tr>
+      </table>
+      <p>Outsource your business activities to Vietnam by emailing us at vietnam@TTH Business.com. You can also fill out the form below to further discuss how we can help to reduce your costs and improve your business.</p>
+      <p>Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process</h3>
+      <p>Sohaib Arshad→Vietnam</p>
+      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
+      <p>Marjorie Mendoza→Vietnam</p>
+      <h3>Business Opportunities in Da Nang: Investment and Company Setup</h3>
+      <p>Grace Patel→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
 ];

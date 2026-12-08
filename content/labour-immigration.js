@@ -647,4 +647,380 @@ module.exports = [
   ctaH2: `Need help with this in Vietnam?`,
   ctaP: `Send us your question — we will point you at the right path.`,
 },
+
+{
+  slug: `visa-options-to-stay-in-vietnam-long-term`,
+  cat: `labour-immigration`,
+  cardT: `Visa Options To Stay In Vietnam Long Term`,
+  cardD: `Are you looking for a way to stay in Vietnam for more than just a few weeks or months? If so, you'll need to apply for a long-term visa. Here's a guide…`,
+  title: `Visa Options To Stay In Vietnam Long Term — TTH Business`,
+  h1: `Visa Options To Stay In Vietnam Long Term`,
+  lead: `Are you looking for a way to stay in Vietnam for more than just a few weeks or months? If so, you'll need to apply for a long-term visa. Here's a guide to help you get a long-term visa for Vietnam.`,
+  body: `
+      <p>Are you looking for a way to stay in Vietnam for more than just a few weeks or months? If so, you'll need to apply for a long-term visa. Here's a guide to help you get a long-term visa for Vietnam.</p>
+      <h2>What is considered a long-term stay in Vietnam?</h2>
+      <p>In recent years, the Vietnamese government has been cracking down on visa overstays. Gone are the days when you can come to Vietnam with a tourist visa and keep extending it.</p>
+      <p>If you're planning on staying in Vietnam for more than a few months, it's best to apply for a long-term visa from your home country before you arrive. This will save you the hassle of having to leave the country every few months to renew your visa.</p>
+      <p>Learn more with our guide to visas in Vietnam.</p>
+      <h3>Types of long-term visas in Vietnam for foreign investors and employees</h3>
+      <p>If you are a foreign national that wishes to do business or work in Vietnam, your options are the following:</p>
+      <ul>
+        <li>Investor visa</li>
+        <li>Investor temporary residence card (TRC)</li>
+        <li>Work visa</li>
+      </ul>
+      <h2>Investor visa in Vietnam</h2>
+      <h3>12-month investor visa</h3>
+      <p>Investor visas are for foreign nationals that own a company in Vietnam. The validity of the visa is decided by the Immigration Officer depending on the “reputation and size” of the company and is for up to 12 months but usually for 3-6 months. Investor visa can be extended.</p>
+      <p>Most foreign investors that wish to stay in Vietnam for longer than a year, convert their investor visa into an Investor Temporary Residence Card (TRC).</p>
+      <h3>Vietnam Temporary Residence Card (TRC)</h3>
+      <p>A Temporary Residence Card is the preferred long-term visa for Vietnam. It is meant for investors that hold significant ownership in a company in Vietnam. This is defined as owning at least 3 billion VND worth of capital in a company.</p>
+      <p>Here is a sample capital table of a company:</p>
+      <p>InvestorOwnership %Ownership value (VND)Visa eligibility</p>
+      <table class="spec-table">
+        <tr><td>Investor A</td><td>20%</td><td>2 billion</td><td>Investor visa</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Investor B</td><td>30%</td><td>3 billion</td><td>Temporary residence card</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Investor C</td><td>50%</td><td>5 billion</td><td>Temporary residence card</td></tr>
+      </table>
+      <p>Note that to get a temporary residence card, you first need to enter Vietnam with an investor visa. Most eligible investors then opt for a temporary residence card because it allows them to sponsor family member visas, open a personal bank account, etc.</p>
+      <h2>Work visa in Vietnam</h2>
+      <p>Officially, any company in Vietnam is allowed to issue work visas to foreign nationals. However, there are certain requirements enforced in practice:</p>
+      <ul>
+        <li>The company must be operational, as demonstrated by confirmation of full capital contribution, financial reports, a signed lease contract, and an image of the company office.</li>
+        <li>The person submitting the visa application must be the legal representative or employee of the company (i.e. the company must have signed a labor contract with the employee and be paying social insurance).</li>
+        <li>For newly incorporated companies, the Immigration Department may ask for a business plan and explanation for the need to recruit an expat.</li>
+      </ul>
+      <h2>Employer of record in Vietnam</h2>
+      <p>The easiest way to hire employees in Vietnam is to use an employer of record service provider such as TTH Business. This frees you from having to incorporate and manage a local company and you can start hiring immediately. It also allows you to close down your operations if you decide to focus on other markets.</p>
+      <p>TTH Business as the employer of record puts your team on our payroll and the employees work for you. You will be billed a monthly service invoice and we take care of the salary disbursements and local HR matters.</p>
+      <h3>Hiring foreign employees with the employer of record</h3>
+      <p>We have helped many companies from all over the world obtain and retain talents across all industries. As we have many business lines, we already hold a range of work permits and understand the requirements for obtaining work visas and TRCs.</p>
+      <p>The Temporary Residence Cards are typically issued for two years, removing the uncertainty of renewing your visa every three months. Whether you need your experts from overseas in Vietnam, or you need experts in Vietnam for your business overseas. We’ve got you covered! Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>How to get a long-term visa and a temporary resident card in Vietnam</h3>
+      <p>Amira Jeffrey→Vietnam</p>
+      <h3>Guide to Vietnam’s Remote Work Visa for Digital Nomads</h3>
+      <p>Sarah Paul→Vietnam</p>
+      <h3>Invest in Vietnam: The Dos and Don&#x27;ts for Foreign Investors</h3>
+      <p>Sarah Paul→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `hiring-guide`,
+  cat: `labour-immigration`,
+  cardT: `Hiring employees in Vietnam`,
+  cardD: `Vietnam is one of Asia&#x27;s most attractive places to build a team: a young, fast-growing workforce, deep engineering talent, and costs well below…`,
+  title: `Hiring employees in Vietnam — TTH Business`,
+  h1: `Hiring employees in Vietnam`,
+  lead: `Vietnam is one of Asia&#x27;s most attractive places to build a team: a young, fast-growing workforce, deep engineering talent, and costs well below the regional average.`,
+  body: `
+      <p>Hiring guide · Vietnam</p>
+      <h2>How to hire employees in Vietnam</h2>
+      <p>Vietnam is one of Asia&#x27;s most attractive places to build a team: a young, fast-growing workforce, deep engineering talent, and costs well below the regional average. The question for a foreign company is rarely whether to hire here, but how to do it legally. There are three routes, and they trade off speed, cost, and risk very differently.</p>
+      <p>Setting up your own entity, a foreign-owned company, gives you full control and makes sense once you have a real local operation, but it runs into months of investment and enterprise registration, charter capital, and an ongoing compliance burden before you can put a single person on payroll. Engaging people as independent contractors is fast, but it carries real misclassification risk: if someone works set hours under your direction, Vietnamese authorities will treat them as an employee, and the back-pay and penalties land on you.</p>
+      <p>The middle route, and the one most companies start with, is an employer of record. A licensed local company employs your team on your behalf and handles the contracts, payroll, insurance, and tax, while you direct the day-to-day work. You hire compliantly in about a week, with no entity of your own.</p>
+      <p>ContractorsYour own entityEmployer of record</p>
+      <table class="spec-table">
+        <tr><td>Setup time</td><td>Immediate</td><td>Months</td><td>About a week</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Compliance risk</td><td>High (misclassification)</td><td>Lower, once running</td><td>Carried by the EOR</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Upfront cost</td><td>Low, with exposure</td><td>High: capital, licensing</td><td>A flat monthly fee</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Best for</td><td>Short, independent projects</td><td>Large or permanent teams</td><td>Hiring now, entity later</td><td>TTH Business is an employer of record in Vietnam. We employ your team under our entity, run payroll and the statutory contributions, and bill you a flat fee, so you can hire without setting up your own company. See how our Vietnam EOR works →02 · The agreement</td></tr>
+      </table>
+      <h2>Employment contracts in Vietnam</h2>
+      <p>Every employee in Vietnam must have a written employment contract, signed before they start, in Vietnamese (a bilingual version is fine alongside it). The Labor Code 2019 recognizes two types, and which one you use shapes how the relationship can end later.</p>
+      <h3>The two contract types</h3>
+      <ul>
+        <li>Indefinite-term contract. No fixed end date. This is the default for ongoing roles and gives the employee the strongest protection.</li>
+        <li>Fixed-term contract. Up to 36 months. You can sign one, then renew it once; if the person keeps working after a second fixed term would expire, the contract automatically becomes indefinite. So a fixed term is a genuine bridge, not a way to keep someone permanently on rolling short contracts.</li>
+      </ul>
+      <h3>Probation</h3>
+      <p>Probation is agreed separately or written into the contract, and the maximum length depends on the role:</p>
+      <p>RoleMaximum probation</p>
+      <table class="spec-table">
+        <tr><td>Enterprise managers</td><td>180 days</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Roles needing a college degree or higher</td><td>60 days</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Roles needing a vocational qualification</td><td>30 days</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Other roles</td><td>6 working days</td></tr>
+      </table>
+      <p>During probation the salary must be at least 85% of the full rate for the job, and either side can end the arrangement without notice or compensation. After it, the full contract terms take over.03 · Time at work</p>
+      <h2>Working hours and overtime in Vietnam</h2>
+      <p>The statutory ceiling is 48 hours a week and 8 hours a day, but most professional and office employers in Vietnam run a 40-hour, five-day week, which is what candidates for skilled roles expect. Employees are entitled to at least one full day of rest per week and a 30-minute paid break on a normal shift.</p>
+      <h3>Overtime limits</h3>
+      <p>Overtime is voluntary and capped. An employee may work no more than 40 overtime hours in a month and 200 in a year, rising to 300 a year only in specific industries and with the right notifications. Going over these limits is a violation, not a gray area, so for a team that regularly runs long, the answer is more headcount, not more overtime.</p>
+      <h3>Overtime pay rates</h3>
+      <p>Overtime is paid as a multiple of the normal hourly wage, and the multiple depends on when the work happens:</p>
+      <p>When the overtime fallsRate</p>
+      <table class="spec-table">
+        <tr><td>A normal working day</td><td>At least 150%</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>A weekly rest day</td><td>At least 200%</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>A public holiday or paid-leave day</td><td>At least 300%, on top of the holiday pay itself</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Night work (10pm–6am)</td><td>An extra 30%, with a further 20% on night overtime</td></tr>
+      </table>
+      <p>So an hour worked on a public holiday can cost close to 400% of the normal rate once the day&#x27;s holiday pay is counted. Night-work and overtime premiums are also exempt from personal income tax, a small detail that the payroll calculation needs to get right.04 · Time off</p>
+      <h2>Annual leave, sick leave and public holidays in Vietnam</h2>
+      <p>Vietnam&#x27;s annual-leave minimum is modest by regional standards, but the public holidays, the long Tet period, and a generous social-insurance-funded sick and maternity system mean the real amount of time off is substantial. Here is how each type works.</p>
+      <h3>Annual leave</h3>
+      <p>An employee who has completed 12 months of service is entitled to paid annual leave of:</p>
+      <ul>
+        <li>12 working days a year in normal conditions;</li>
+        <li>14 working days for minors, employees with disabilities, and people in heavy, hazardous, or dangerous work;</li>
+        <li>16 working days for especially heavy, hazardous, or dangerous work.</li>
+      </ul>
+      <p>Leave grows with tenure: one extra day for every five years of continuous service with the same employer. Someone with under a year of service accrues leave pro rata. Carry-over is possible by agreement, but it is limited, so leave is meant to be taken within the year rather than banked indefinitely.</p>
+      <h3>Public holidays</h3>
+      <p>There are 11 paid public holidays a year under Article 112. The Tet (Lunar New Year) holiday is the centrepiece at five days, and the government often adds bridge days by decree, so the practical Tet shutdown is usually longer than the statutory count.</p>
+      <p>HolidayDays</p>
+      <table class="spec-table">
+        <tr><td>New Year&#x27;s Day (1 January)</td><td>1</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Tet (Lunar New Year)</td><td>5</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Hung Kings&#x27; Commemoration Day</td><td>1</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Reunification Day (30 April)</td><td>1</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>International Labor Day (1 May)</td><td>1</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>National Day (2 September, plus one adjacent day)</td><td>2</td></tr>
+      </table>
+      <p>If a holiday falls on an employee&#x27;s weekly rest day, they get a day off in lieu. An employee who works a public holiday is paid at least 300% for the hours worked, on top of their normal holiday pay.</p>
+      <h3>Sick leave</h3>
+      <p>Sick leave is funded by the Social Insurance fund, not the employer, provided the employee is insured and submits a medical certificate. The annual entitlement depends on how long they have contributed:</p>
+      <p>Social insurance contributionsPaid sick days per year</p>
+      <table class="spec-table">
+        <tr><td>Under 15 years</td><td>30 days</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>15 to under 30 years</td><td>40 days</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>30 years or more</td><td>60 days</td></tr>
+      </table>
+      <p>The benefit is paid at 75% of the salary on which insurance is calculated. Employees with a serious illness on the official list can receive up to 180 days. Parents can also take social-insurance-paid leave to care for a sick child under seven, up to 20 days a year for a child under three and 15 days for a child aged three to seven.</p>
+      <h3>Maternity and paternity</h3>
+      <p>Maternity leave is among the most generous in the region: six months (180 days) at 100% of the average salary of the preceding six months, paid by Social Insurance rather than the employer, with an extra month for each additional child in a multiple birth. Up to two of the six months may be taken before the birth. To qualify, the employee must have contributed to social insurance for at least six of the 12 months before giving birth. Fathers who contribute get 5 to 14 days of paternity leave depending on the circumstances of the birth, taken within 30 days.</p>
+      <h3>Other paid leave</h3>
+      <ul>
+        <li>Marriage: 3 paid days for the employee&#x27;s own marriage, 1 day for a child&#x27;s marriage.</li>
+        <li>Bereavement: 3 paid days on the death of a parent, parent-in-law, spouse, or child.</li>
+        <li>Menstrual leave: female employees may take 30 minutes off a day, for at least three days a month, on full pay.</li>
+        <li>Unpaid leave is available by agreement; the Code sets no maximum, and social-insurance contributions pause during it.Tracking accruals, day-in-lieu, and the split between employer-paid and insurance-paid leave is where Vietnamese payroll gets fiddly. As your employer of record, TTH Business administers all of it. See our Vietnam EOR →05 · Pay</li>
+      </ul>
+      <h2>Salaries, bonuses and 13th-month pay in Vietnam</h2>
+      <p>Salaries are paid monthly, in Vietnamese dong, and must meet the regional minimum wage for where the employee works. Vietnam sets four regional minimums, with the highest in the major cities. The figures below took effect on 1 January 2026 under Decree 293/2025.</p>
+      <p>RegionWhereMonthly minimum</p>
+      <table class="spec-table">
+        <tr><td>Region I</td><td>Hanoi and Ho Chi Minh City urban districts</td><td>VND 5,310,000</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Region II</td><td>Outer city districts and larger provincial cities</td><td>VND 4,730,000</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Region III</td><td>Provincial towns and some districts</td><td>VND 4,140,000</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Region IV</td><td>The rest of the country</td><td>VND 3,700,000</td></tr>
+      </table>
+      <p>For skilled and professional roles the market pays well above the minimum, and the figure that really matters for retention is the bonus.</p>
+      <h3>The 13th month and the Tet bonus</h3>
+      <p>Vietnam has no statutory 13th-month pay, but the Tet bonus, paid before the Lunar New Year, is near-universal practice and typically runs from one to three months of salary. Employees expect it, and skipping it is a real attrition risk just as people are deciding whether to return after the holiday. Treat it as a budgeting reality rather than an optional extra, even though the amount is your decision.06 · The deductions</p>
+      <h2>Employment taxes and social insurance in Vietnam</h2>
+      <p>Two things come out of every payroll in Vietnam: the social-insurance contributions, split between employer and employee, and personal income tax, withheld from the employee. The employer also pays a trade-union contribution.</p>
+      <h3>Social, health, and unemployment insurance</h3>
+      <p>Three compulsory funds, plus the trade-union fee, make up the contribution structure for a Vietnamese employee:</p>
+      <p>ContributionEmployerEmployee</p>
+      <table class="spec-table">
+        <tr><td>Social insurance</td><td>17.5%</td><td>8%</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Health insurance</td><td>3%</td><td>1.5%</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Unemployment insurance</td><td>1%</td><td>1%</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Trade union fee</td><td>2%</td><td>None</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Total</td><td>~23.5%</td><td>10.5%</td></tr>
+      </table>
+      <p>So the employer&#x27;s mandatory on-cost is roughly 23.5% on top of gross salary. Social and health insurance are capped at salary up to 20 times the Region I monthly minimum wage (VND 5,310,000 from 1 Jan 2026, so the ceiling is VND 106.2 million per month), and unemployment insurance is capped on the same wage base. Foreign employees with a work permit and a contract of a year or more contribute to social and health insurance but are exempt from unemployment insurance.</p>
+      <h3>Personal income tax</h3>
+      <p>PIT is progressive, withheld monthly by the employer and reconciled annually. The 2026 reform of the PIT Law cuts the number of brackets from seven to five, raises the personal deduction to VND 15.5 million per month (from VND 11M) and the dependent deduction to VND 6.2 million per month (from VND 4.4M), and keeps the top marginal rate at 35% but applies it only to monthly incomes above VND 100M. The net effect is a meaningful cut at lower and middle incomes. Non-residents are taxed at a flat 20% on Vietnam-sourced income. Through an EOR, the withholding and the annual finalisation are handled for you.07 · The exit</p>
+      <h2>Terminating an employee in Vietnam</h2>
+      <p>Vietnam is not an at-will country. An employer can only end a contract on grounds the Labor Code allows, such as the employee repeatedly failing to perform, a genuine restructuring or redundancy, or the contract reaching its term. Dismiss someone outside those grounds or without the right process, and you are exposed to a reinstatement order and back pay.</p>
+      <h3>Notice periods</h3>
+      <p>When a contract is ended lawfully by either side, statutory notice applies:</p>
+      <p>Contract typeNotice</p>
+      <table class="spec-table">
+        <tr><td>Indefinite-term</td><td>At least 45 days</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Fixed-term (12 to 36 months)</td><td>At least 30 days</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Fixed-term (under 12 months)</td><td>At least 3 working days</td></tr>
+      </table>
+      <h3>Severance and job-loss allowances</h3>
+      <p>An employee who leaves after at least 12 months of regular service is generally entitled to severance pay equal to half a month of salary for each year of service, less any period covered by unemployment insurance. Where the termination is due to a restructuring, technology change, or economic difficulty, a higher "job-loss" allowance applies instead: at least one month of salary per year of service, with a two-month minimum. The salary used is the average of the six months before the end. Severance does not apply on termination for serious misconduct, and the calculation is run through final payroll alongside any outstanding leave.</p>
+      <h3>Final settlement and documents</h3>
+      <p>On the last working day, the employer settles the final salary, accrued and unused leave, any 13th-month or bonus owed, and severance. The employer also returns the social-insurance book, deregisters the employee from the three insurance funds, and issues a labor-contract termination decision. Social insurance entitlements (including any pending unemployment benefit) follow the employee to their next employer.Terminations in Vietnam are where small process errors cause big liabilities. As your employer of record, TTH Business runs the notice, the documentation, and the final calculations, so the separation lands cleanly. See our Vietnam EOR →Common questions</p>
+      <h2>Hiring in Vietnam: FAQs</h2>
+      <p>The questions companies most often ask before putting their first Vietnamese employee on payroll.</p>
+      <h3>Do I need a local company to hire someone in Vietnam?</h3>
+      <p>+</p>
+      <p>Not necessarily. You can either set up your own Vietnamese entity, which gives you full control but takes months to register and capitalise, or you can use an employer of record, which is a licensed local company that employs your team on your behalf for a flat monthly fee. The EOR route is what most foreign companies start with, because someone can be working compliantly in about a week.</p>
+      <h3>What is the minimum wage in Vietnam in 2026?</h3>
+      <p>+</p>
+      <p>The 2026 monthly minimums, set by Decree 293/2025 and effective from 1 January, are VND 5,310,000 in Region I (Hanoi and Ho Chi Minh City urban districts), VND 4,730,000 in Region II, VND 4,140,000 in Region III, and VND 3,700,000 in Region IV. The figure that applies is determined by where the employee works.</p>
+      <h3>How many days of annual leave does a Vietnamese employee get?</h3>
+      <p>+</p>
+      <p>12 working days a year for employees in normal conditions after 12 months of service, 14 days for minors, people with disabilities, and those in heavy or hazardous work, and 16 days for especially heavy or hazardous work. An extra day is added for every five years of continuous service with the same employer. On top of that, there are 11 paid public holidays a year, including five days of Tet.</p>
+      <h3>How much does the employer pay in social insurance contributions?</h3>
+      <p>+</p>
+      <p>Around 23.5% of gross salary in total: 17.5% social insurance, 3% health insurance, 1% unemployment insurance, and a 2% trade-union fee. The social and health insurance bases are capped at 20 times the Region I minimum wage (so VND 106.2M per month from 2026), and foreign employees on a work permit don&#x27;t contribute to unemployment insurance.</p>
+      <h3>Is the 13th-month bonus or Tet bonus mandatory in Vietnam?</h3>
+      <p>+</p>
+      <p>Neither is a statutory requirement, but the Tet bonus, paid before the Lunar New Year, is near-universal practice and typically runs from one to three months of salary. Skipping it is a real attrition risk since employees expect it, and most local employers pay it. We treat it as a real cost in budgeting even though the amount is the employer&#x27;s call.</p>
+      <h3>Can I terminate an employee without cause in Vietnam?</h3>
+      <p>+</p>
+      <p>No. Vietnam is not an at-will country. An employer can only end a contract on grounds the Labor Code allows, with the correct notice (45 days for an indefinite-term contract, 30 days for a fixed-term contract of 12–36 months, and 3 working days for a shorter one). Severance of half a month per year of service applies in most cases, and a higher job-loss allowance applies where the cause is restructuring or redundancy.</p>
+      <h3>What is the difference between hiring through an EOR and using contractors in Vietnam?</h3>
+      <p>+</p>
+      <p>Contractors are paid for outputs and carry their own taxes; employees are paid for time, with the employer covering social insurance, health insurance, unemployment insurance, the trade-union fee, and statutory leave. Authorities are increasingly strict about misclassification, and &#x27;I called them a contractor&#x27; is not a defense when the working pattern looks like employment. An EOR puts the relationship on the right side of that line from day one.</p>
+      <h3>How long does it take to onboard someone in Vietnam through an EOR?</h3>
+      <p>+</p>
+      <p>When you already have your candidate, about a week, covering the contract, social-insurance registration, and start date. If you also want us to recruit the person, add roughly two weeks at the front for sourcing and interviews. Either way, it is far faster than the months a foreign-owned company needs before it can legally employ anyone.Hiring in Vietnam?</p>
+      <h2>Talk to our Ho Chi Minh City team</h2>
+      <p>A free, no-obligation call: thirty minutes with our Ho Chi Minh City team to scope the role, model the cost on real numbers, and map a realistic start date for your first hire.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `managing-and-recruiting-remote-employees-in-vietnam`,
+  cat: `labour-immigration`,
+  cardT: `Managing And Recruiting Remote Employees In Vietnam`,
+  cardD: `Vietnam has one of the largest labor forces in Southeast Asia due to its young population and high labor force participation rate.`,
+  title: `Managing And Recruiting Remote Employees In Vietnam — TTH Business`,
+  h1: `Managing And Recruiting Remote Employees In Vietnam`,
+  lead: `Vietnam has one of the largest labor forces in Southeast Asia due to its young population and high labor force participation rate.`,
+  body: `
+      <p>Vietnam has one of the largest labor forces in Southeast Asia due to its young population and high labor force participation rate. Vietnam also boasts competitive rates for in-demand roles in IT compared to most countries in Southeast Asia. This is why recruiting remote employees in Vietnam continues to be a common practice among foreign employers.</p>
+      <p>In this article, we will share insights on remote working in Vietnam. We will also share tips for managing and recruiting remote employees in Vietnam. On top of that, we will also list other ways to establish a remote team in Vietnam.</p>
+      <h2>Remote Working in Vietnam</h2>
+      <p>There is a steady rise in internet penetration in Vietnam. DataReportal states that there are 68.17 million internet users in Vietnam in 2020. This is 6.2 million more than the number of internet users in 2019.</p>
+      <p>Vietnam also has a high volume of workers for some of the most common remote jobs. Some examples of these include:</p>
+      <ul>
+        <li>Software Engineer</li>
+        <li>Mobile App Developer</li>
+        <li>Web Developer</li>
+        <li>QA Analyst</li>
+        <li>Digital Marketers</li>
+        <li>Accounting</li>
+      </ul>
+      <p>These factors make Vietnam an ideal place to hire remote employees. Additionally, as a result of government measures to control the spread of COVID-19, more workers in Vietnam have adapted to remote working arrangements.</p>
+      <h2>How to Recruit Remote Employees in Vietnam</h2>
+      <h3>Write a Job Description that Stands Out</h3>
+      <p>The labor market in Vietnam is highly competitive, not just for employees but also for employers. To get the attention of top candidates, you must have a well-written job description. The job description must include:</p>
+      <ul>
+        <li>Specific job requirements</li>
+        <li>A clear explanation of the role and responsibilities</li>
+        <li>The benefits of working with your company</li>
+        <li>Your company culture</li>
+      </ul>
+      <p>TTH Business’s recruitment experts can share valuable insights into the business culture of Vietnam. Our team will help you write a job description that will catch the attention of Vietnam’s top candidates.</p>
+      <h3>Find Out How Vietnamese Employees Look for New Opportunities</h3>
+      <p>Most Vietnamese employees use online portals to look for career opportunities. Many portals host a variety of roles. But given the high demand for Vietnamese IT professionals, other portals specialize in this industry. This method will likely yield a large number of applications. However, many of these may come from unqualified applicants.</p>
+      <p>You can also connect with potential employees through Facebook and LinkedIn groups. Finding the right groups can be challenging, but this method offers a direct connection with people in the industry. Members of online groups can also refer friends and colleagues who otherwise might not have seen your post.</p>
+      <p>A simpler way to source candidates is through a professional recruiter. Recruiters have their own database of qualified candidates in different industries. They also use their network to find the best people for the offered role.</p>
+      <h3>Screening and Interviewing for Remote Roles in Vietnam</h3>
+      <p>Given the large workforce in Vietnam, there’s a good chance that you will receive a lot of applications. Interviewing applicants is a time-consuming process. As such, you must carefully screen the candidates and interview only the most qualified ones.</p>
+      <p>Professional recruiters are experts at screening applicants. They will be able to give you a shortlist of candidates in a short period of time. And as mentioned above, recruiters have their own database of candidates. You can skip this whole process altogether when you work with a recruiter.</p>
+      <p>With TTH Business as your professional recruiter in Vietnam, you will have access to our selection of pre-screened candidates. We will also schedule and facilitate interviews with your preferred candidates.</p>
+      <h3>Test Candidate’s Skills</h3>
+      <p>It’s not enough to hire someone based only on their profile and interview. Assessing the candidate’s skills through a test is one way to get a better understanding of what a candidate is capable of doing. This is especially common for IT jobs where applicants often take a coding test as part of the application process.</p>
+      <h3>Create a Competitive Job Offer</h3>
+      <h3>Salary Standards and Employee Benefits in Vietnam</h3>
+      <p>You need to offer competitive rates to ensure that the best candidates will want to work with you. Make sure that the salary you are offering meets the market standard.</p>
+      <p>You must also take mandatory contributions into account when coming up with the compensation package. In Vietnam, employers must contribute a percentage of the employee’s basic salary toward the following:</p>
+      <ul>
+        <li>Social insurance</li>
+        <li>Health insurance</li>
+        <li>Unemployment insurance</li>
+      </ul>
+      <p>You can offer other benefits on top of the ones mandated by the government to secure the services of your employee. For example, you can provide private health insurance for your employee and his or her dependents. You can also subsidize their devices or offer additional allowances.</p>
+      <h3>Leaves and Working Hours for Vietnamese Employees</h3>
+      <p>Aside from the mandatory contributions, employees in Vietnam are also entitled to the following leaves:</p>
+      <ul>
+        <li>Annual leave</li>
+        <li>Sick leave</li>
+        <li>Maternity/Paternity leave</li>
+      </ul>
+      <p>Employees in Vietnam can only work for no more than 8 hours a day and not more than 48 hours in total per week. Employees can work overtime, however, their total working hours must not exceed 12 hours in a day.</p>
+      <p>Find top talent in Vietnam.</p>
+      <p>Hire remote employees in Vietnam with TTH Business.</p>
+      <p>TTH Business offers full-service recruitment in Vietnam. Our expert recruiters can source and screen candidates per your requirements. We can also facilitate interviews and skills testing. Our consultants will also help you come up with an attractive job offer to ensure that you will hire the best candidates for the role.</p>
+      <p>And with our employer of record service, we can also act as the local HR for your employee. We will take care of employment contracts, payroll management, and ensuring compliance with labor laws. We can also make arrangements to provide your employees with a workspace and any tools or equipment they might need.</p>
+      <h2>Managing Remote Employees in Vietnam</h2>
+      <p>Management strategies that work on-site will not necessarily work for remote teams. You will have to make adjustments to see what works for you and your remote team.</p>
+      <h3>Onboarding Remote Employees in Vietnam</h3>
+      <p>The onboarding process can impact your remote employees in a big way. It provides you with an opportunity to make them feel welcome in your team. Onboarding can start even before your employee’s first day.</p>
+      <p>Before their start date, you can send a document containing important information about the company. You can also introduce them to other members of your team through email or video call.</p>
+      <h3>Providing Support for Remote Employees</h3>
+      <p>You must also provide your employee with all the tools and equipment he or she will need. Ask your employee about their workspace to get an idea of what they might need to create a productive environment. For example, check the specs of their computer to see if you need to provide a better model.</p>
+      <p>You can also ask about where they will work. In Vietnam, it’s common for people to live with their extended family. As such, there might be a lot of background noise in their home office.</p>
+      <p>Through our employer of record service, TTH Business can provide desks and meeting rooms for your remote teams in Vietnam. We can also facilitate the purchase of necessary tools and equipment for your employees in Vietnam.</p>
+      <p>Start hiring remote workers in Vietnam with TTH Business. Fill out the form below or send us an email at vietnam@TTH Business.com. Our recruitment experts will gladly assist you in finding the best candidates in Vietnam.</p>
+      <p>Source:</p>
+      <p>DataReportalShare thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Guide to Hire Employees in Vietnam</h3>
+      <p>Sarah Paul→Vietnam</p>
+      <h3>Guide to Vietnam’s Remote Work Visa for Digital Nomads</h3>
+      <p>Sarah Paul→Vietnam</p>
+      <h3>Joint-Stock Company In Vietnam: How To Establish</h3>
+      <p>Sarah Paul→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
 ];

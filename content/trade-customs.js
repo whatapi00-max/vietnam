@@ -458,4 +458,422 @@ module.exports = [
   ctaH2: `Need help with this in Vietnam?`,
   ctaP: `Send us your question — we will point you at the right path.`,
 },
+
+{
+  slug: `cosmetic-product-registration-vietnam`,
+  cat: `trade-customs`,
+  cardT: `Cosmetic Product Registration Vietnam`,
+  cardD: `Vietnam’s cosmetic market has seen significant growth in recent years, due in part to the country’s growing middle class.`,
+  title: `Cosmetic Product Registration Vietnam — TTH Business`,
+  h1: `Cosmetic Product Registration Vietnam`,
+  lead: `Vietnam’s cosmetic market has seen significant growth in recent years, due in part to the country’s growing middle class.`,
+  body: `
+      <p>Vietnam’s cosmetic market has seen significant growth in recent years, due in part to the country’s growing middle class. Imported cosmetics grab the lion’s share of the market, giving foreign-owned distributors an edge over the competition. In this guide, we will explain the key things you need to know about cosmetic product registration in Vietnam.</p>
+      <h2>Overview of Vietnam’s cosmetic industry</h2>
+      <h3>What is classified as cosmetic products</h3>
+      <p>Per Vietnamese law, cosmetic products are defined as any substance or preparation meant to be used on external parts of the human body (skin, nails, hair, lips, teeth, etc.). Cosmetic products must be designed with the primary purpose of cleansing, maintaining, deodorizing, protecting, or changing appearance and health. The cosmetic industry consists of the following:</p>
+      <ul>
+        <li>Hair care products</li>
+        <li>Makeup products</li>
+        <li>Skincare/treatment products</li>
+        <li>Face masks and lotions</li>
+        <li>Soaps and fragrances</li>
+        <li>Oral care products</li>
+        <li>Nail care products</li>
+        <li>Shaving products</li>
+        <li>Sun protection products</li>
+      </ul>
+      <p>When classifying the cosmetic product you want to register in Vietnam, it is important to remember that certain goods that have medicinal, pharmacological, or immunological properties are excluded from cosmetic classification and instead must be registered as a pharmaceutical or drug product, which requires more extensive regulatory compliance.</p>
+      <h3>Who can register cosmetic products in Vietnam</h3>
+      <p>Cosmetics product registration in Vietnam can be done by an organization or an individual who is the brand owner or appointed by the brand owner. However, either must have the function of a Vietnamese cosmetics business. Foreign investors therefore must first register a company in Vietnam before being allowed to register and distribute cosmetic products.</p>
+      <p>The most common legal entity for selling cosmetic products is a foreign-owned wholesale trading or retail company in Vietnam. There is no standard minimum capital requirement for registering foreign companies in Vietnam and current regulations allow up to 100% foreign ownership. However, the size of your investment must comply with your planned activities.</p>
+      <p>TTH Business can help you set up a cosmetic retail company in Vietnam as well as establish a trademark in Vietnam to protect your brand. Our local advisors can also help you determine the right amount of capital that you should invest as well as with the process of securing a retail sub-license, which can be handled simultaneously with product registration in Vietnam.</p>
+      <h2>How to import foreign-manufactured cosmetics to Vietnam</h2>
+      <p>If you intend to import cosmetic products to Vietnam, there are several additional factors that you will need to consider. Upon registering your company you will need to secure an import license from the Ministry of Industry and Trade. You will also need to navigate complex logistical channels to ensure that your goods are approved for customs clearance.</p>
+      <p>Alternatively, you can bypass the requirements for setting up a trading company in Vietnam by partnering with TTH Business’s Importer of Record (IOR) service. Our IOR already has a trading license and a logistic network setup, meaning that we will pick up your shipment, manage the entire customs clearance process for you, and deliver your goods at the location of your choice.</p>
+      <p>We can also provide you with storage options in Vietnam. This is an equally efficient way to test out the market before setting up a local company by nominating TTH Business as your product holder in Vietnam who acts as your company’s distribution network and can register your products directly through our local entity.</p>
+      <h2>Cosmetic product registration process in Vietnam</h2>
+      <h3>Requirements for registering your products with local health authorities</h3>
+      <p>Cosmetic product registration in Vietnam is a process called the Cosmetic Product Proclamation and is overseen by the Drug Administration of Vietnam (DAV). All cosmetic products imported to and sold in Vietnam must have a valid cosmetic product proclamation receipt number. Before starting the registration process, you must ensure that you have the following documents:</p>
+      <ul>
+        <li>Notification Dossier (for imported products):</li>
+      </ul>
+      <p>Notification form</p>
+      <ul>
+        <li>Power of Attorney from Manufacturer</li>
+      </ul>
+      <ul>
+        <li>Certificate of Free Sale</li>
+      </ul>
+      <ul>
+        <li>Notification form</li>
+        <li>Power of Attorney from Manufacturer</li>
+        <li>Certificate of Free Sale</li>
+        <li>Business registration certificate</li>
+        <li>Data for each registered product:</li>
+      </ul>
+      <p>Brand and product name</p>
+      <ul>
+        <li>List of variants or shades</li>
+      </ul>
+      <ul>
+        <li>Product Type</li>
+      </ul>
+      <ul>
+        <li>Intended use</li>
+      </ul>
+      <ul>
+        <li>Manufacturer information</li>
+      </ul>
+      <ul>
+        <li>Full list of ingredients (full 100% percentage, International Nomenclature of Cosmetic Ingredients)</li>
+      </ul>
+      <ul>
+        <li>Brand and product name</li>
+        <li>List of variants or shades</li>
+        <li>Product Type</li>
+        <li>Intended use</li>
+        <li>Manufacturer information</li>
+        <li>Full list of ingredients (full 100% percentage, International Nomenclature of Cosmetic Ingredients)</li>
+      </ul>
+      <p>TTH Business can help you prepare your application dossier, as well as manage the application for you. It is important that you remember that for foreign-manufactured products, all documents must be legalized at a Vietnamese embassy in the country of origin. Foreign-language documents may also need to be translated into Vietnamese to be admissible in registration.</p>
+      <h3>How to register cosmetic products in Vietnam as a foreign-owned company</h3>
+      <p>TTH Business can help you navigate cosmetic product registration in Vietnam to ensure that your application is complete and avoid potential delays or rejections. Keep in mind that each product must be registered separately and has a state fee of approximately USD 20.00. Our local FDA registration experts will help you with all the key steps:</p>
+      <ul>
+        <li>Set up a foreign-owned company in Vietnam</li>
+        <li>Secure an import license and retail sub-license or nominate a third-party importer/distributor through TTH Business.</li>
+        <li>TTH Business will help you prepare and review your application dossier.</li>
+        <li>Our team will submit the product registration application along with payment of state fees, and assist with any potential audits.</li>
+        <li>Upon approval, we will provide you with your Cosmetic Product Proclamation Number which allows you to start selling the registered product.</li>
+      </ul>
+      <p>As soon as your cosmetics products are ready to be distributed in Vietnam, you also need to have a Product Information File (PIF) for every product which contains information on administrative data on the product, material and product quality, and safety and efficacy data. The PIF ensures compliance with regulatory requirements and protects you in the event of legal claims.</p>
+      <h3>Ensuring compliance with Vietnam’s cosmetic labeling regulations</h3>
+      <p>The labels of cosmetic products sold in Vietnam must be glued onto the end product as well as included with the packaging of the products. The labels must be written in English or Vietnamese and must provide composition and safety data. You must also be careful not to include misleading or ineligible claims, as these can result in fines and product recalls.</p>
+      <p>Required labeling informationIncorrect labeling information</p>
+      <table class="spec-table">
+        <tr><td>Product</td><td>Claim</td></tr>
+      </table>
+      <p> - Name of the product and its functions</p>
+      <ul>
+        <li>Usage instructionsThe full formula of ingredients</li>
+        <li>Country of origin</li>
+        <li>Name of the distributor</li>
+        <li>Quantification</li>
+        <li>Batch number</li>
+        <li>Manufacturing or expiration date</li>
+        <li>Warnings and precautions | Hair care products | - Eliminates dandruff permanently</li>
+      </ul>
+      <p>Restores hair cells</p>
+      <ul>
+        <li>Reverses or arrests hair loss |</li>
+      </ul>
+      <table class="spec-table">
+        <tr><td>Depilatories</td><td>Stops slows or prevents hair growth</td></tr>
+      </table>
+      <p> Skin products | - Prevents, reduces, or reverses the physiological changes and degeneration conditions brought about by aging</p>
+      <ul>
+        <li>Removes scarsReduces centimeters |</li>
+      </ul>
+      <table class="spec-table">
+        <tr><td>Deodorants and antiperspirants</td><td>Completely prevents sweating/perspiration</td></tr>
+      </table>
+      <p> Perfumes, fragrances, colognes | - Emotional attraction</p>
+      <ul>
+        <li>Hormonal attraction |</li>
+      </ul>
+      <p>TTH Business can help you ensure compliance with FDA regulations for cosmetic product registration in Vietnam. Our team can also help you throughout your product lifecycle, including renewal or reinstatement. We can also help you convert your retail business to help you adapt to Vietnam’s growing E-commerce market.</p>
+      <p>Want to start selling your cosmetic products in Vietnam? Contact TTH Business via the link below for a free consultation with one of our experts!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Drugs and Pharmaceutical Product Registration in Vietnam</h3>
+      <p>Amira Jeffrey→Vietnam</p>
+      <h3>The Complete Guide to Medical Device Registration in Vietnam (Updated)</h3>
+      <p>Marjorie Mendoza→Vietnam</p>
+      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
+      <p>Colin Young→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `guide-to-medical-device-registration-in-vietnam`,
+  cat: `trade-customs`,
+  cardT: `Guide To Medical Device Registration In Vietnam`,
+  cardD: `To import, manufacture, or distribute medical devices in Vietnam, you must register your products with the Infrastructure and Medical Device…`,
+  title: `Guide To Medical Device Registration In Vietnam — TTH Business`,
+  h1: `Guide To Medical Device Registration In Vietnam`,
+  lead: `To import, manufacture, or distribute medical devices in Vietnam, you must register your products with the Infrastructure and Medical Device Administration (IMDA), under the Ministry of Health (MoH).`,
+  body: `
+      <p>To import, manufacture, or distribute medical devices in Vietnam, you must register your products with the Infrastructure and Medical Device Administration (IMDA), under the Ministry of Health (MoH). It is a mandatory legal requirement to ensure the safety and efficacy of medical products in the Vietnamese market.</p>
+      <p>In this guide, we will break down what you need to know about medical device registration in Vietnam. We will give you a roadmap from pre-registration requirements to the review process.</p>
+      <h2>Understanding the Medical Device Regulations in Vietnam</h2>
+      <p>As of January 2025, the MoH has restructured the registration authority from the Department of Medical Equipment and Construction (DMEC) into the Infrastructure and Medical Device Administration (IMDA). The new institution now oversees registration and healthcare infrastructure in Vietnam.</p>
+      <h3>Medical Device Risk Classification</h3>
+      <p>Vietnam follows the ASEAN Medical Device Directive (AMDD). This classifies medical devices into different classes (Class A to D) based on the “risk factor” of each device. Higher classifications will require extensive documentation and a longer review process by their designated local governing units. Classifications also affect the review timeline and registration fees.</p>
+      <p>Here is how medical devices are classified according to the AMDD:</p>
+      <ul>
+        <li>Class A (Low Risk): Basic items like bandages, non-invasive exam lights, hospital beds, or simple surgical instruments. These follow a "Notification" process.</li>
+        <li>Class B (Low to Moderate Risk): Items like surgical gloves, certain catheters, or basic diagnostic tools. These also follow a simplified notification process.</li>
+        <li>Class C (Moderate to High Risk): Contact lenses, hemodialysis machines, ventilators, and many IVD reagents. These require a full technical review.</li>
+        <li>Class D (High Risk): Anything that stays in the body (implants), heart valves, or devices that interact with the central nervous system. These undergo the most rigorous scrutiny.</li>
+      </ul>
+      <p>If a device has multiple uses with different risk levels, it is classified based on the highest risk level.</p>
+      <h3>Choosing Your Local Representative (MAH)</h3>
+      <p>As a foreign company, you must have a legal anchor in Vietnam before you can register a medical device. You can incorporate your own company in Vietnam, allowing you to manage the device registration process directly and obtain all the necessary permits. However, this can be a costly and time-consuming process.</p>
+      <p>Most foreign companies would simply appoint a local representative or a Marketing Authorization Holder (MAH). This is the entity that holds all the necessary licenses and certifications. This way, you don’t need to start a new company just to register your medical device.</p>
+      <p>TTH Business can act as your local agent in Vietnam to facilitate the registration process. We offer local import and distribution services, ensuring full compliance with all regulatory requirements to support your planned expansion in Vietnam.</p>
+      <h3>Quality Management (ISO 13485)</h3>
+      <p>Regardless of the device's class, the manufacturer must have a valid ISO 13485 certificate. Under Decree 98 and Decree 07, ISO 13485 is a strict prerequisite for both the "Notification" of Class A/B devices and the "Marketing Authorization" of Class C/D devices. Without it, the IMDA will not even open your digital application.</p>
+      <p>The ISO certificate should cover the specific device you are trying to register in Vietnam. For example, if you are registering an ultrasound device but your ISO only mentions "surgical tools," the IMDA will reject the application immediately.</p>
+      <p>The IMDA typically requires that the certificate has at least 6 months of validity remaining at the time of submission.</p>
+      <h2>Required Documents for Medical Device Registration in Vietnam</h2>
+      <p>Before any formal submission, you must make sure you have the right documents and a dossier of your medical devices. All key documents (e.g. Power of Attorney ISO 13485, technical descriptions) must be in Vietnamese. Bilingual formats (Vietnamese + English) are often accepted for Instruction for Use (IFU) and labeling samples.</p>
+      <h3>Administrative Documentation</h3>
+      <p>These documents are essential for providing IMDA with verified evidence that your company is a legitimate manufacturer or importer. It also helps certify that your products have already successfully cleared rigorous safety benchmarks in its home market.</p>
+      <ul>
+        <li>Certificate of Free Sale (CFS): Proof the device is sold in its country of origin or a reference country (US, EU, Japan, etc.). It must be current and legalized.</li>
+        <li>Power of Attorney (POA): A specific template authorized by the MOH that gives your local representative the right to submit and manage the registration on your behalf.</li>
+        <li>Warranty Certificate: For any device that isn't single-use, the manufacturer must provide a document outlining how the device will be serviced and warrantied within Vietnam.</li>
+      </ul>
+      <h3>The CSDT Technical File</h3>
+      <p>Since January 2024, Vietnam has fully adopted the CSDT (ASEAN Common Submission Dossier Template) for Class C and D devices. This is a high-level technical file that requires professional preparation. The CSDT is divided into several sections that must be perfectly organized:</p>
+      <ul>
+        <li>Executive Summary: A high-level overview of the device, its intended use, and its history in other markets.</li>
+        <li>Essential Principles: A checklist showing how your device meets the safety and performance requirements of the ASEAN Medical Device Directive.</li>
+        <li>Device Description: A technical breakdown of materials (e.g., biocompatible plastics, electronic components), software versioning, and the mechanism of action.</li>
+        <li>Risk Management: A summary of your ISO 14971 risk files. The regulators want to see that you have identified every possible hazard and implemented controls to mitigate them.</li>
+        <li>Clinical Evaluation: For Class C and D, you must provide summaries of clinical trials or literature reviews that prove the device does what it says it does.</li>
+      </ul>
+      <h3>Language and Labeling Requirements</h3>
+      <p>Proper labeling is crucial in preparing your medical devices for sale and distribution in Vietnam. Remember that labeling regulations can differ from country to country, meaning that foreign manufacturers often need to update labels for the Vietnamese market.</p>
+      <p>The country enforces strict labeling requirements, and compliance is essential to avoid penalties from local authorities. Labels must include:</p>
+      <ul>
+        <li>Name and address of the legal manufacturer (device owner)</li>
+        <li>Name and address of the registration number owner (company or individual who is the registrant)</li>
+        <li>Registration number or import license number (if the registration number is unavailable)</li>
+        <li>Batch or serial number</li>
+        <li>Manufacture date or expiry date</li>
+        <li>Warnings</li>
+        <li>Instructions for use</li>
+        <li>Instructions for storage</li>
+        <li>Origin of goods</li>
+        <li>Product Name</li>
+      </ul>
+      <p>Furthermore, all labels must be in Vietnamese. If your product label is in a foreign language, a supplementary Vietnamese label must be added to the device without altering the original label.</p>
+      <p>If the original box is in English, the importer must affix a Vietnamese sub-label before the product is cleared by customs. This label must include the registration number, name of the importer, and essential safety warnings.</p>
+      <h2>Medical Device Registration Pathways</h2>
+      <p>Medical device registrations are now processed through the unified online portal (dmec.moh.gov.vn). Although it is automated, the technical review is still done by human experts at IMDA.</p>
+      <p>The complexity of the product registration process primarily depends on the classification of your device. Class A and Class B only require a “Notification” meanwhile Class C and D requires a full registration.</p>
+      <h3>Class A & B Notification</h3>
+      <p>For Class A and B devices, the process is a Notification (Declaration of Applicable Standards - DoAs). Within 7-10 working days after TTH Business’s local representative submits the application, the Provincial Department of Health issues a "Receipt of Declaration."</p>
+      <p>As soon as you have that receipt number, you can legally import and sell. There is no "review" period where you wait for a human to read the file. The responsibility for accuracy lies entirely on the MAH.</p>
+      <p>Post-market surveillance: The MOH performs regular post-market audits on medical devices. If they find your "Class A" device is actually a Class C, they will revoke the license and issue a heavy fine.</p>
+      <h3>Class C & D Registration</h3>
+      <p>Unlike a notification for Class A and B devices, Class C and D requires a Circulation Registration Certificate (CRC). It confirms that your devices have undergone thorough regulatory review of technical dossiers. The IMDA sends your CSDT to a committee of experts who review the technical data. They are looking for consistency between your claims and your test data.</p>
+      <p>During this process, it is common to receive a "Request for Information" (RFI) asking for more information about your product. You usually have 60 days to answer their questions. If you fail to answer adequately, the application is cancelled, and you lose your submission fee.</p>
+      <p>Because these products have higher risk levels, IMDA usually reviews Class C and D products for up to 6 to 12 months.</p>
+      <h3>The Fast-Track (Abridged Review)</h3>
+      <p>If your device is already approved in a "Reference Country" (USA, EU, Australia, Canada, Japan, South Korea, or China), you can apply for an Abridged Review.</p>
+      <p>The IMDA will not re-evaluate your raw clinical data. Instead, they will rely on the evaluation already performed by the reference regulator. This significantly reduces the technical questions asked by the reviewers and can shave 3-5 months off the total registration time.</p>
+      <h2>Simplify your Medical Device Registration with TTH Business</h2>
+      <p>As your Independent Marketing Authorization Holder (MAH), TTH Business is your partner while you maintain the flexibility to work with any distributor you choose. We handle the CSDT preparation, and the legalized paperwork to streamline the registration process.</p>
+      <p>After approval, we will ensure continued compliance with the requirements and regulations for your medical devices. This includes adhering to label regulations, conducting post-market surveillance, and maintaining product safety and efficacy.</p>
+      <h2>Frequently asked questions</h2>
+      <p>Does Vietnam recognize the EU MDR?</p>
+      <p>Yes. If your device is approved under the EU MDR, you can use that approval to qualify for an Abridged Review in Vietnam. This significantly simplifies the technical review of your CSDT dossier.Can I register multiple models under one application?</p>
+      <p>Yes, but they must belong to the same "Family" of devices. Generally, this means they must have the same manufacturer, the same intended use, and the same risk classification. If you have a monitor and a separate probe, they might need two separate registrations.How long is a Vietnamese Registration Number (MA) valid?</p>
+      <p>Under Decree 98, the new Registration Numbers for Class A, B, C, and D are valid indefinitely. This is a massive improvement over the old system, which required a full renewal every 5 years.What is the difference between an Importer and a Marketing Authorization Holder (MAH)?</p>
+      <p>The MAH is the legal holder of the registration and is responsible for safety and compliance. The Importer, by contrast, is the entity that physically clears  the goods through customs and handles logistics. A registered  MAH can authorize multiple importers to bring the product into the country, provided those importers comply with the applicable licensing and customs requirements.What happens if my ISO 13485 certificate expires during the application process?</p>
+      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Complete Guide to Cosmetic Product Registration in Vietnam</h3>
+      <p>Colin Young→Vietnam</p>
+      <h3>Drugs and Pharmaceutical Product Registration in Vietnam</h3>
+      <p>Amira Jeffrey→Vietnam</p>
+      <h3>Corporate Income Tax for Vietnam Foreign Branch Office</h3>
+      <p>Sarah Paul→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `importing-aquafeed-into-vietnam`,
+  cat: `trade-customs`,
+  cardT: `Importing Aquafeed Into Vietnam`,
+  cardD: `In this article, we’ll show you two methods for importing aquafeed into Vietnam. Using an importer of record allows you to start importing immediately…`,
+  title: `Importing Aquafeed Into Vietnam — TTH Business`,
+  h1: `Importing Aquafeed Into Vietnam`,
+  lead: `In this article, we’ll show you two methods for importing aquafeed into Vietnam. Using an importer of record allows you to start importing immediately and frees you from any local bureaucracy.`,
+  body: `
+      <p>In this article, we’ll show you two methods for importing aquafeed into Vietnam. Using an importer of record allows you to start importing immediately and frees you from any local bureaucracy. We’ll also show how you can set up a trading company in Vietnam.</p>
+      <h2>The process of importing aquafeed into Vietnam</h2>
+      <p>The following describes the process of importing aquafeed using TTH Business as the consignee in Vietnam. The process allows you to start importing aquafeed immediately.</p>
+      <h3>Documents required for aquafeed import</h3>
+      <p>For exporting aquafeed to Vietnam, you’ll have to provide the following documentation:</p>
+      <p>DocumentDescription</p>
+      <table class="spec-table">
+        <tr><td>Commercial Invoice</td><td>Legal document issued by the seller to the buyer (importer) to serve as proof of sale between the buyer and seller.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Packing List</td><td>It includes net weight, gross weight, dimensions and detailed lists of the goods in each package.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Certificate of Origin</td><td>It verifies where the product was produced, manufactured, or processed.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Certificate of Analysis</td><td>Is defined as a testing report of a lab from the country of origin</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Certificate of Free Sale</td><td>The document is issued by an authorized agency in the country of origin certifying that products were admitted to be sold freely on the territory of the producing country. It must be consul legalized according to provisions of the law</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Health Certificate</td><td>It confirms that the goods are free from disease or pests (insects), and that products have been prepared in such a way that they reach prescribed standards. The document must be valid until the Animal quarantine process is completed.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Bill of Lading/ Airway Bill</td><td>A receipt issued by an international airline/ shipping line or its agent for the shipping of goods</td></tr>
+      </table>
+      <h2>Option 1: Importing aquafeed into Vietnam using importer of record</h2>
+      <p>Since TTH Business has experience in aquafeed importation, the easiest way to get started is to use us as the Importer of Record. Here is the process that your shipment will undergo, handled by TTH Business as the importer of record:</p>
+      <h3>1. Animal quarantine process</h3>
+      <p>It takes around two weeks to get your shipment of aquafeed registered and quarantined when shipping to Vietnam. Animal quarantine registration (online) takes 3-5 working days. You can do this when the shipment is in transit or before it arrives.</p>
+      <p>After the shipment arrives, it needs to declared to the Veterinary Sub-department, which takes 3 working days. Then, a testing sample will be extracted, which takes 1 working day. The animal quarantine result waiting time is 7 working days.</p>
+      <h3>2. Type of Approval and Declaration of Conformity</h3>
+      <p>This phase involves two steps: a testing sample extraction which takes one working day and Type of Approval (ToA) and Declaration of Conformity (DoC) testing and certificate which take 10 working days.</p>
+      <h3>3. Customs clearance in Vietnam</h3>
+      <p>The Customs clearance process typically takes about seven working days but can be prolonged if the shipment is selected for physical inspection by customs (red channel). This is not the case for shipments that are assigned to green or yellow channels which are only subject to document examination.</p>
+      <h3>4. Cargo liquidation and relocation to a warehouse in Vietnam</h3>
+      <p>Once the sample is extracted, the cargo will be sent to a local warehouse in about five days. Note that the steps 1-4 apply for every single aquafeed shipment.</p>
+      <h3>5. Circulation registration in Vietnam</h3>
+      <p>Before you are allowed to sell your aquafeed in Vietnam, each SKU needs to be registered. This is a one-time process per SKU and takes about 15 working days.</p>
+      <h2>Option 2: Setting up a trading company for aquafeed import into Vietnam</h2>
+      <p>If you want to import aquafeed to Vietnam, you'll need to have a legal entity established in the country.</p>
+      <p>Setting up a trading company that can import/export and wholesale aquafeed products can be very beneficial in the long run. All the aquafeed products imported into Vietnam can be registered under your own company, which gives you total control and branding over your own products in the market.</p>
+      <p>Having a company registered in Vietnam also allows you to connect and do business easily with local partners and clients.</p>
+      <h3>Requirements for a trading company in Vietnam</h3>
+      <p>The trading company is allowed to be 100% foreign-owned and has no minimum capital requirement. However, the government expects sufficient paid-up capital amount to support your business in the long run.</p>
+      <p>A trading company in Vietnam has two key requirements:</p>
+      <ul>
+        <li>A Resident Director (Local Representative): can either be a local Vietnamese, or a foreigner who has a residential address in Vietnam.</li>
+        <li>A qualified business address: a corporate office or commercial address. A virtual office address is allowed for trading company registration.</li>
+      </ul>
+      <h3>Conducting retail activities in Vietnam</h3>
+      <p>To engage in retail activity to sell your products to end-users, Retail Licenses will be required:</p>
+      <ul>
+        <li>Retail License: required to sell your products to end-users</li>
+        <li>Outlet Registration: required to sell your products via an outlet store</li>
+        <li>Website Notification: required to sell your products on your website</li>
+      </ul>
+      <p>Wholesale company setup takes about 4-6 weeks. Both individual and corporate owners are allowed.</p>
+      <h2>Ready to start importing into Vietnam?</h2>
+      <p>Feel free to leave your details in the form below for a complimentary consultation. We are happy to assist you in importing your products into Vietnam.Share thisX / TwitterLinkedInLink copiedAbout the authorMarlissa DessyCo-founder, TTH Business GroupMore from Marlissa→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Importing Civil Cryptography Products into Vietnam</h3>
+      <p>Grace Patel→Vietnam</p>
+      <h3>5 in-demand products that are difficult to import into Vietnam</h3>
+      <p>Grace Patel→Vietnam</p>
+      <h3>Business License in Vietnam: Types, Requirements, and Process</h3>
+      <p>Sarah Paul→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
+
+{
+  slug: `importing-civil-cryptography-products-into-vietnam`,
+  cat: `trade-customs`,
+  cardT: `Importing Civil Cryptography Products Into Vietnam`,
+  cardD: `We live in a world that runs on an array of apps and digital services.`,
+  title: `Importing Civil Cryptography Products Into Vietnam — TTH Business`,
+  h1: `Importing Civil Cryptography Products Into Vietnam`,
+  lead: `We live in a world that runs on an array of apps and digital services.`,
+  body: `
+      <p>We live in a world that runs on an array of apps and digital services. The expansion of telecommunications and the internet into every aspect of our lives brings new demand for data storage systems, devices, and software. Importing civil cryptography products into Vietnam to meet this need can be challenging, but it is a legal necessity for protecting customers’ data.</p>
+      <p>TTH Business can help you overcome these challenges with our Importer of Record (IOR) service, acting on your behalf to ensure compliance, clear customs, and process payment for taxes and duties, all in a few short weeks.</p>
+      <h2>What are civil cryptography products?</h2>
+      <p>Civil cryptography products (encrypted products) are systems, devices, integrated modules and circuits, and software explicitly designed to protect information via cryptographic techniques.</p>
+      <p>According to Appendix I of Decree No. 58/2016/ND-CP, the list of civil cryptographic products includes the following:</p>
+      <ul>
+        <li>Biometric cryptography products, cryptographic key management or storage items</li>
+        <li>Cryptographic components of a PKI system</li>
+        <li>Stored data security products</li>
+        <li>Online data security products</li>
+        <li>IP and channel security products</li>
+        <li>Analog and digital voice security products</li>
+        <li>Wireless security products</li>
+        <li>Facsimile and telegraph security products</li>
+      </ul>
+      <h3>Using civil cryptography products in Vietnam</h3>
+      <p>Brands such as Cisco, Hewlett Packard Enterprise, Dell, and Palo Alto Networks are some of the world’s largest IT manufacturers offering encrypted software, hardware, and other devices.</p>
+      <p>Their products, among others, are used in the development of new technology in Vietnam and are common within banks, telecommunications companies, and data centers, where routers, switches, firewalls, storage systems, servers, and application delivery controllers, are all vital security components.</p>
+      <p>Vietnam is an ideal location for building data centers, due to its low costs and fast-growing market. Since January 1st, 2019, Vietnam’s cyber security laws have required local and foreign investors to store their data locally in Vietnam. There are currently 27 locations in the country and we can expect this number to continue to grow in the future in line with the demand for data storage rental.</p>
+      <h2>Popular products containing cryptographic elements which are imported into vietnam</h2>
+      <h3>Cisco</h3>
+      <p>Cisco provides solutions for everything from networking and data centers, to collaboration and security. Their products contain cryptographic elements such as switches (Cisco Nexus Series ) and routers (Cisco 4000, 1000, 2900 Family Integrated Services Routers).</p>
+      <h3>Hewlett Packard Enterprise</h3>
+      <p>HP servers deliver the right balance of performance, storage, reliability, manageability and efficiency in a dense and compact chassis (ie: HPE ProLiant DL160, DL360, DX380  Gen9 or Gen 10 Server).</p>
+      <h3>Juniper:</h3>
+      <p>Switches (ie. EX2300, EX4300, QFX5100, QFX5200); Routers (ie. PTX3000, PTX5000); Gateway (SRX1500 Services)</p>
+      <h3>Amazon</h3>
+      <p>Custom-built server racks (AWS Outpost Server Racks, AWS Edge Server Racks, AWS Edge Network Racks, AWS Outpost Ace Racks)</p>
+      <p>Related article: 5 in-demand products that are difficult to import into Vietnam.</p>
+      <h2>Impact of Covid-19 on demand for importing cryptography products in Vietnam</h2>
+      <p>The pandemic has changed how many businesses operate. The current trend towards employee outsourcing and remote working will have a lasting impact, driving investment in new technology. Cloud services and digital communication systems such as Zoom, Skype, and Slack are integral parts of most businesses today.</p>
+      <p>The digital banking and e-commerce explosion picked up even more momentum during the pandemic.  There is now a need for data storage in just about every area of our online activity. Data loss and customer information leakage threaten customers’ privacy and your business’ reputation and prestige as a whole.</p>
+      <p>According to the MIC Report, budget allocations for information security will double in the coming years. Companies will seek to protect themselves and ensure the swell in amounts of customer data does not lead to a breach in security. This demand creates enormous potential for IT manufacturers in the Vietnamese market..</p>
+      <h2>Why is it difficult to import civil cryptography products into Vietnam?</h2>
+      <p>An enterprise that wishes to import civil cryptographic products into Vietnam shall obtain a trading license (stage 1) and import license (stage 2) from a competent state agency - Government Cipher Committee for doing so.</p>
+      <p>However, the regulations remain highly strict in Vietnam due to the complicated and underdeveloped information security system.</p>
+      <p>Conditions to meet to obtain a trading license:</p>
+      <p>AreaConditions</p>
+      <table class="spec-table">
+        <tr><td>Managerial, Administration, and Technical Staff</td><td>Must meet professional requirements on information confidentiality and security</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Equipment and Physical foundations</td><td>Suitable to the scale and provision of civil cryptographic products and services</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Technical Plans</td><td>Conformable with standards and technical regulations</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Cyber Information Confidentiality and Security</td><td>A plan must be in place within the management and provision of civil cryptography products and services.</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Business Plan</td><td>Must be appropriate to the business</td></tr>
+      </table>
+      <p>It requires a great deal of patience to understand and meet these requirements. Without a significant local presence and a knowledge of Vietnam’s laws and regulations, it is easy to see your application rejected. You may find certain parts of the law unclear and the application process can become a costly and time-consuming distraction.</p>
+      <p>The application process and its appraisal take 3-6 months, depending on the preparation of detailed and complete dossiers.</p>
+      <p>The above requirements are quite challenging to fulfill if your customer is not an IT company or specializes in trading these products in Vietnam. TTH Business can help you overcome these obstacles with our IOR service, which removes the need to complete the stage one process.</p>
+      <h2>How TTH Business’s IOR Service simplifies the importation of civil cryptographic products</h2>
+      <p>TTH Business can be your Importer of Record (IOR), taking on responsibility for completing compliance requirements. These requirements include customs clearance, licensing compliance, and payment of taxes and duties.</p>
+      <p>We also bear all risks associated with clearing the goods and delivering them to your destination address in Vietnam.</p>
+      <p>It might take the Ministry 10-14 working days (counting from the date we apply) to appraise and release the import license and then we can ship your products to Vietnam.</p>
+      <h3>Why choose TTH Business to import cryptography products into Vietnam?</h3>
+      <p>We have been actively importing civil cryptography products into Vietnam for over two years. Realizing the great potential for these products, we have focused our efforts on finding the most efficient method of fulfilling our clients' importation and trading license requirements.</p>
+      <p>We have experience with encrypted items and have successfully satisfied stage one for a long list of products. This means we already hold the trading license for a host of encryption products in Vietnam. All that remains with these products is to submit for stage two, which takes less time and costs less than stage one.</p>
+      <p>With our IOR service, you can ensure that you meet the customs and licensing requirements and the encryption systems or components reach their destinations.</p>
+      <p>We are one of the only companies to hold licenses to import cryptography products into the country. Book a call today to learn more about our IOR service and how it can help your business import encrypted products into Vietnam.Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
+      <h2>More from our Vietnam coverage.</h2>
+      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
+      <h3>Getting started with importing aquafeed into Vietnam</h3>
+      <p>Marlissa Dessy→Vietnam</p>
+      <h3>5 in-demand products that are difficult to import into Vietnam</h3>
+      <p>Grace Patel→Vietnam</p>
+      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
+      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <h2>Setting up in Vietnam?</h2>
+      <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
+      `,
+  ctaH2: `Need help with this in Vietnam?`,
+  ctaP: `Send us your question — we will point you at the right path.`,
+},
 ];
