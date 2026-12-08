@@ -164,6 +164,11 @@ const ctaBand = (root, h2, p) => `
   </div>
 </section>`;
 
+const imgBlock = (root, img, alt) => `
+<section class="section" style="padding-top:48px;padding-bottom:8px">
+  <div class="wrap"><div class="img-frame" style="max-width:980px;margin:0 auto"><img src="${root}assets/img/${img}" alt="${alt}"></div></div>
+</section>`;
+
 const proseSection = (inner) => `
 <section class="section alt">
   <div class="wrap">
@@ -2003,7 +2008,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'HR &amp; Immigration Support',
     lead: 'Work permits, TRCs and employment paperwork for your foreign staff — handled before they become a problem.',
-    body: svcPermits + svcExtra('work-permits-immigration', '../../') + ctaBand('../../', 'Hiring foreign staff in Vietnam?', 'Send us the role and nationality — we will confirm the right permit path.') },
+    body: imgBlock('../../','em-office.jpeg','TTH Business advisor in Ho Chi Minh City office') + svcPermits + svcExtra('work-permits-immigration', '../../') + ctaBand('../../', 'Hiring foreign staff in Vietnam?', 'Send us the role and nationality — we will confirm the right permit path.') },
 
   { file: 'services/project-transaction-support/index.html', root: '../../', active: 'services',
     title: 'Project & Transaction Support in Vietnam — TTH Business',
@@ -2019,7 +2024,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Employer of Record &amp; HR Outsourcing',
     lead: 'Put people on the ground in Vietnam before — or instead of — setting up your own entity.',
-    body: svcEOR + svcExtra('employer-of-record-vietnam', '../../') + ctaBand('../../', 'Need staff in Vietnam without an entity?', 'Tell us the roles and headcount — we will map the arrangement.') },
+    body: imgBlock('../../','em-consult.jpeg','TTH Business consultation with client') + svcEOR + svcExtra('employer-of-record-vietnam', '../../') + ctaBand('../../', 'Need staff in Vietnam without an entity?', 'Tell us the roles and headcount — we will map the arrangement.') },
 
   { file: 'services/importer-of-record-vietnam/index.html', root: '../../', active: 'services',
     title: 'Importer of Record & Trade Support in Vietnam — TTH Business',
@@ -2043,7 +2048,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Trademark &amp; IP Protection',
     lead: 'Vietnam is first-to-file — register your brand before someone else does.',
-    body: svcTrademark + svcExtra('trademark-ip-vietnam', '../../') + ctaBand('../../', 'Need to protect your brand in Vietnam?', 'Send us the mark and product classes — we will run the search.') },
+    body: imgBlock('../../','em-hallway.jpeg','TTH Business office in Ho Chi Minh City') + svcTrademark + svcExtra('trademark-ip-vietnam', '../../') + ctaBand('../../', 'Need to protect your brand in Vietnam?', 'Send us the mark and product classes — we will run the search.') },
 
   { file: 'insights/index.html', root: '../', active: 'insights', heroBg: true,
     title: 'Insights — TTH Business',
