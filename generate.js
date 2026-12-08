@@ -27,6 +27,7 @@ const NAV = [
   ]],
   ['Insights', 'insights/', 'insights'],
   ['About', 'about/', 'about'],
+  ['FAQ', 'faq/', 'faq'],
   ['Contact', 'contact/', 'contact'],
 ];
 
@@ -123,6 +124,7 @@ ${body}
         <ul>
           <li><a href="${root}about/">About us</a></li>
           <li><a href="${root}insights/">Insights</a></li>
+          <li><a href="${root}faq/">FAQ</a></li>
           <li><a href="${root}contact/">Contact</a></li>
           <li><a href="${root}privacy/">Privacy</a></li>
         </ul>
@@ -1732,6 +1734,63 @@ const PAGES = [
     h1: 'Get in touch',
     lead: 'Tell us briefly what you are working on. We reply within one business day.',
     body: contactBody },
+
+  { file: 'faq/index.html', root: '../', active: 'faq',
+    title: 'FAQ — Setting Up a Company in Vietnam — TTH Business',
+    desc: 'Common questions foreign founders ask before setting up a company in Vietnam — ownership, entity types, IRC and ERC, capital, taxes.',
+    eyebrow: 'Common questions',
+    h1: 'Company formation in Vietnam',
+    lead: 'What foreign founders ask before they set up.',
+    body: `
+<section class="section alt">
+  <div class="wrap">
+    <div class="prose faq-list">
+      <details class="faq-item">
+        <summary>Can foreigners own 100% of a company in Vietnam?</summary>
+        <p>Yes — full foreign ownership is allowed in most sectors. Some conditional business lines on the restricted list, such as logistics, advertising, education and real estate, carry ownership caps, need a Vietnamese partner, or require extra licensing. The answer depends on your specific business lines, and we confirm it before you commit.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What types of company can a foreigner set up in Vietnam?</summary>
+        <p>Most foreign investors set up a limited liability company (LLC), with one member or several. A joint-stock company (JSC) suits larger ventures that want to issue shares or list later, and needs at least three shareholders. A representative office works for market research and liaison only — it cannot earn revenue.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What is the difference between the IRC and the ERC?</summary>
+        <p>A foreign-owned company needs two documents. The Investment Registration Certificate (IRC) approves the foreign investment project. The Enterprise Registration Certificate (ERC) then creates the company itself and issues its tax code. We prepare and file both and handle the steps in between.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need a resident legal representative in Vietnam?</summary>
+        <p>Yes. Every company must have a legal representative who lives in Vietnam, and the digital ID that runs tax filing and e-invoicing is tied to that person. Foreign founders without residency appoint a local legal representative for the setup period, then can transfer the role once a residence permit is in place.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How much charter capital do I need to set up a company in Vietnam?</summary>
+        <p>Most sectors have no fixed legal minimum, but the figure you propose must credibly fund your planned operations — authorities judge it. Conditional sectors do set minimums. Charter capital is contributed into a capital account within 90 days of the ERC. We advise on a realistic amount for your activity.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How long does it take to register a company in Vietnam?</summary>
+        <p>For a foreign-invested company, plan on a few weeks to a couple of months once documents are ready. The ERC itself takes a few working days, but the IRC, document legalisation and post-licensing steps add time, and conditional sectors take longer. We give you the realistic timeline for your case up front.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What are the main taxes a company pays in Vietnam?</summary>
+        <p>Corporate income tax is 20%, with preferential rates for encouraged sectors and locations. VAT is 10%, currently reduced to 8% on many goods and services under the ongoing relief. Payments to offshore suppliers can attract foreign contractor tax, and employers handle personal income tax and social insurance for staff.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Which sectors are restricted for foreign investment in Vietnam?</summary>
+        <p>Sectors on the restricted list — including logistics, advertising, education, real estate, parts of e-commerce and some financial services — can limit foreign ownership, require a local partner or need prior approval. Most manufacturing, trading, technology and general services are open to full foreign ownership.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I set up a company without travelling to Vietnam?</summary>
+        <p>Largely yes. The preparation, filings and most steps can be handled under a power of attorney. Some banks still want the account signatory present for account opening, and certain steps go faster if someone can attend in person — but a fully remote setup is workable for most projects.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What happens after the company is registered?</summary>
+        <p>The ERC is the start, not the finish: company seal, capital and corporate bank accounts, tax registrations, e-invoicing and digital signature setup, then charter capital contribution within 90 days. After that the recurring obligations begin — monthly or quarterly filings, annual audited statements and licence renewals. We can carry all of it.</p>
+      </details>
+      <div class="note">
+        Have a question not covered here? <a href="../contact/">Ask us directly</a> — a short call usually answers what takes days of searching.
+      </div>
+    </div>
+  </div>
+</section>` },
 
   { file: 'thank-you/index.html', root: '../', active: 'contact',
     title: 'Thank you — TTH Business',
