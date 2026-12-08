@@ -17,6 +17,10 @@ const NAV = [
     ['Compliance Support', 'services/compliance-support-vietnam/'],
     ['Tax & Accounting Coordination', 'services/tax-accounting-coordination/'],
     ['HR & Immigration Support', 'services/work-permits-immigration/'],
+    ['Employer of Record & HR', 'services/employer-of-record-vietnam/'],
+    ['Importer of Record', 'services/importer-of-record-vietnam/'],
+    ['Product Registration', 'services/product-registration-vietnam/'],
+    ['Trademark & IP Protection', 'services/trademark-ip-vietnam/'],
     ['Project & Transaction Support', 'services/project-transaction-support/'],
   ]],
   ['Industries', 'industries/', 'industries', [
@@ -108,6 +112,10 @@ ${body}
           <li><a href="${root}services/tax-accounting-coordination/">Tax &amp; Accounting</a></li>
           <li><a href="${root}services/work-permits-immigration/">HR &amp; Immigration</a></li>
           <li><a href="${root}services/project-transaction-support/">Transactions</a></li>
+          <li><a href="${root}services/employer-of-record-vietnam/">Employer of Record</a></li>
+          <li><a href="${root}services/importer-of-record-vietnam/">Importer of Record</a></li>
+          <li><a href="${root}services/product-registration-vietnam/">Product Registration</a></li>
+          <li><a href="${root}services/trademark-ip-vietnam/">Trademark &amp; IP</a></li>
         </ul>
       </div>
       <div>
@@ -217,6 +225,30 @@ const homeBody = `
         <h3><a href="services/project-transaction-support/">Project &amp; Transaction Support</a></h3>
         <p>Local coordination for investments, acquisitions and expansions — from document gathering through to completion.</p>
         <a class="more" href="services/project-transaction-support/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20v-1a6 6 0 0 1 12 0v1"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a6 6 0 0 1 5.5 4.5v1"/></svg></div>
+        <h3><a href="services/employer-of-record-vietnam/">Employer of Record &amp; HR</a></h3>
+        <p>Put staff on the ground in Vietnam without your own entity — contracts, payroll, tax and insurance carried for you.</p>
+        <a class="more" href="services/employer-of-record-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="1"/><path d="M2 11h20M2 15h20M7 7v12"/><circle cx="17" cy="4" r="2"/></svg></div>
+        <h3><a href="services/importer-of-record-vietnam/">Importer of Record</a></h3>
+        <p>Import goods into Vietnam under a licensed local importer — customs, duties and VAT handled while you keep commercial control.</p>
+        <a class="more" href="services/importer-of-record-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/><path d="M9 10.5l2 2 4-4" transform="translate(0 1)"/></svg></div>
+        <h3><a href="services/product-registration-vietnam/">Product Registration</a></h3>
+        <p>Registration and notification for cosmetics, food, medical devices and other regulated goods before they reach the market.</p>
+        <a class="more" href="services/product-registration-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 15.5v-7h3a2 2 0 0 1 0 4h-3l4.5 3"/></svg></div>
+        <h3><a href="services/trademark-ip-vietnam/">Trademark &amp; IP Protection</a></h3>
+        <p>Vietnam is first-to-file — we run the search, file your mark and keep it protected as you grow.</p>
+        <a class="more" href="services/trademark-ip-vietnam/">Learn more →</a>
       </div>
     </div>
   </div>
@@ -497,6 +529,30 @@ const servicesBody = `
         <h3><a href="project-transaction-support/">Project &amp; Transaction Support</a></h3>
         <p>Local coordination for investments, acquisitions and expansions — documents through completion.</p>
         <a class="more" href="project-transaction-support/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20v-1a6 6 0 0 1 12 0v1"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a6 6 0 0 1 5.5 4.5v1"/></svg></div>
+        <h3><a href="employer-of-record-vietnam/">Employer of Record &amp; HR</a></h3>
+        <p>Hire in Vietnam without a local entity — contracts, payroll, PIT and insurance carried for you.</p>
+        <a class="more" href="employer-of-record-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="1"/><path d="M2 11h20M2 15h20M7 7v12"/><circle cx="17" cy="4" r="2"/></svg></div>
+        <h3><a href="importer-of-record-vietnam/">Importer of Record</a></h3>
+        <p>Import under a licensed local importer — customs, duties and VAT handled while you keep commercial control.</p>
+        <a class="more" href="importer-of-record-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/><path d="M9 10.5l2 2 4-4" transform="translate(0 1)"/></svg></div>
+        <h3><a href="product-registration-vietnam/">Product Registration</a></h3>
+        <p>Registration and notification for cosmetics, food, medical devices and other regulated goods.</p>
+        <a class="more" href="product-registration-vietnam/">Learn more →</a>
+      </div>
+      <div class="card-light">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 15.5v-7h3a2 2 0 0 1 0 4h-3l4.5 3"/></svg></div>
+        <h3><a href="trademark-ip-vietnam/">Trademark &amp; IP Protection</a></h3>
+        <p>First-to-file country — we run the search, file your mark and keep it protected.</p>
+        <a class="more" href="trademark-ip-vietnam/">Learn more →</a>
       </div>
     </div>
   </div>
@@ -828,6 +884,112 @@ const svcPermits = proseSection(`
         <li>Work permit, exemption and TRC applications</li>
         <li>Renewals before expiry — lapses interrupt legal employment</li>
       </ul>`);
+
+const svcEOR = proseSection(`
+      <h2>Hiring in Vietnam without a local entity</h2>
+      <p>You do not always need a company on day one. An employer-of-record arrangement lets you put staff on the ground in Vietnam while a local entity — arranged through us — acts as the legal employer: it signs the labour contracts, runs payroll, withholds personal income tax and pays social, health and unemployment insurance.</p>
+      <p>You direct the person's work. The employment obligations sit with the local employer of record, and you pay a predictable monthly fee instead of carrying a full compliance function for a small team.</p>
+
+      <h2>When this route makes sense</h2>
+      <ul>
+        <li><strong>Testing the market</strong> — one or two people on the ground before committing to an entity</li>
+        <li><strong>Bridging the setup period</strong> — staff start working while your company registration is still in progress</li>
+        <li><strong>Small permanent teams</strong> — where running your own entity would cost more than it returns</li>
+        <li><strong>Project-based presence</strong> — fixed-term teams for installations, rollouts or market studies</li>
+      </ul>
+
+      <h2>What the arrangement covers</h2>
+      <ul>
+        <li>Labour contracts compliant with the Labour Code — Vietnamese and bilingual versions</li>
+        <li>Monthly payroll, PIT withholding and statutory insurance contributions</li>
+        <li>Employee registration and reporting to the labour authority</li>
+        <li>Leave, benefits and termination handled to local rules</li>
+        <li>A clean transition path: staff can transfer to your own entity once it is established</li>
+      </ul>
+
+      <div class="note">
+        Employer-of-record services are delivered through licensed local partners we coordinate on your behalf — you deal with one team, we manage the arrangements behind it.
+      </div>`);
+
+const svcIOR = proseSection(`
+      <h2>Importing into Vietnam without your own import licence</h2>
+      <p>To clear goods through Vietnamese customs you need a registered importer — an entity holding the right business lines and, for many products, additional permits. An importer-of-record arrangement lets your goods move while a local partner carries that responsibility.</p>
+      <p>The importer of record is the party customs sees: it files the declarations, pays the duties and VAT, and answers for the shipment's compliance. You keep commercial control of the goods and the sale.</p>
+
+      <h2>Where it is used</h2>
+      <ul>
+        <li><strong>Before your entity exists</strong> — machinery, samples or stock arriving while registration is still underway</li>
+        <li><strong>Testing a product line</strong> — shipping commercial volumes without building your own import function</li>
+        <li><strong>Regulated goods</strong> — where import licensing sits with the local party in any case</li>
+        <li><strong>Delivered-duty-paid sales</strong> — quoting Vietnamese customers a landed price rather than asking them to import</li>
+      </ul>
+
+      <h2>What we coordinate</h2>
+      <ul>
+        <li>HS classification and duty / VAT assessment before you ship</li>
+        <li>Importer-of-record arrangements through established local partners</li>
+        <li>Customs declarations, duty payment and clearance</li>
+        <li>Conditional-goods licensing where the product requires it</li>
+        <li>Planning the handover: moving imports onto your own entity once it holds the right licences</li>
+      </ul>
+
+      <div class="note">
+        Importer-of-record is a commercial arrangement, not a shortcut around product rules — goods still need the registrations and standards compliance that apply to them. We flag those requirements before cargo is booked.
+      </div>`);
+
+const svcProductReg = proseSection(`
+      <h2>Regulated products need registration before they can be sold</h2>
+      <p>Vietnam does not let regulated goods onto the market on trust. Depending on the product, it must first be notified to or registered with a ministry — and only a locally established entity can hold the registration. Selling without it risks seizure at the border or delisting after market entry.</p>
+
+      <h2>Main product categories</h2>
+      <ul>
+        <li><strong>Cosmetics</strong> — product notification to the Ministry of Health; claims and ingredients checked against ASEAN cosmetic rules</li>
+        <li><strong>Food and health supplements</strong> — self-declaration for ordinary foods; registration for supplements, functional and medical foods</li>
+        <li><strong>Medical devices</strong> — classification, then a registration number from the Ministry of Health; higher classes need fuller dossiers</li>
+        <li><strong>Pharmaceuticals</strong> — drug registration through the Drug Administration; the longest timeline of the group</li>
+        <li><strong>Chemicals and industrial goods</strong> — Ministry of Industry and Trade requirements, chemical declaration rules</li>
+      </ul>
+
+      <h2>What a registration file involves</h2>
+      <ul>
+        <li>Product classification — which regime applies, and whether the product is registrable at all</li>
+        <li>Dossier preparation: specifications, certificates of analysis, free-sale certificates, labelling</li>
+        <li>A Vietnamese registration holder — your entity, or an arrangement we set up for you</li>
+        <li>Label compliance in Vietnamese before goods reach the shelf</li>
+        <li>Renewals and variations when formulations or ownership change</li>
+      </ul>
+
+      <div class="note">
+        Timelines vary widely — weeks for a cosmetic notification, a year or more for pharmaceuticals. We confirm the real pathway for your specific product before you commit stock or launch budget.
+      </div>`);
+
+const svcTrademark = proseSection(`
+      <h2>Vietnam is a first-to-file country</h2>
+      <p>Whoever files the trademark first generally owns it — not whoever used it first. Foreign brands that wait until after launch regularly find their own mark already registered by someone else. Filing early, before market entry, is the only reliable protection.</p>
+
+      <h2>What registration involves</h2>
+      <ul>
+        <li><strong>Availability search</strong> — checking the mark and its classes against existing registrations and prior applications</li>
+        <li><strong>Application to IP Vietnam</strong> — the national IP office examines formally, then substantively</li>
+        <li><strong>Class strategy</strong> — one filing can cover several classes; coverage should match what you sell now and plan to sell</li>
+        <li><strong>Examination and publication</strong> — opposition is possible during examination</li>
+        <li><strong>Registration certificate</strong> — protection for ten years, renewable indefinitely</li>
+      </ul>
+
+      <p>Expect roughly a year to eighteen months from filing to certificate for an uncontested mark — protection dates from filing, so an early application already puts you ahead of later filers.</p>
+
+      <h2>What we handle</h2>
+      <ul>
+        <li>Trademark searches and honest advice on registrability</li>
+        <li>Application preparation and filing for foreign and local applicants</li>
+        <li>Multi-class strategy for brands with several product lines</li>
+        <li>Responses to examiner objections and opposition handling</li>
+        <li>Renewals, assignment and licence recordals, and watching for conflicting applications</li>
+      </ul>
+
+      <div class="note">
+        Trademark filings are made with qualified local IP agents — we coordinate the engagement, track deadlines and keep the registration aligned with your business as it grows.
+      </div>`);
 
 const svcProject = proseSection(`
       <h2>Local coordination for bigger moves</h2>
@@ -1662,6 +1824,38 @@ const PAGES = [
     h1: 'Project &amp; Transaction Support',
     lead: 'One coordination point on the ground for your acquisition, joint venture or expansion.',
     body: svcProject + ctaBand('../../', 'Have a transaction or project in Vietnam?', 'Outline it briefly — we will tell you how we would run the coordination.') },
+
+  { file: 'services/employer-of-record-vietnam/index.html', root: '../../', active: 'services',
+    title: 'Employer of Record & HR Outsourcing in Vietnam — TTH Business',
+    desc: 'Hire staff in Vietnam without a local entity — employer of record arrangements covering contracts, payroll, PIT and insurance.',
+    eyebrow: 'Services',
+    h1: 'Employer of Record &amp; HR Outsourcing',
+    lead: 'Put people on the ground in Vietnam before — or instead of — setting up your own entity.',
+    body: svcEOR + ctaBand('../../', 'Need staff in Vietnam without an entity?', 'Tell us the roles and headcount — we will map the arrangement.') },
+
+  { file: 'services/importer-of-record-vietnam/index.html', root: '../../', active: 'services',
+    title: 'Importer of Record & Trade Support in Vietnam — TTH Business',
+    desc: 'Import goods into Vietnam without your own import licence — importer of record arrangements, customs clearance and duty handling.',
+    eyebrow: 'Services',
+    h1: 'Importer of Record &amp; Trade Support',
+    lead: 'Move goods into Vietnam under a licensed importer — while you keep commercial control.',
+    body: svcIOR + ctaBand('../../', 'Need to import into Vietnam?', 'Describe the goods and volumes — we will confirm the import route.') },
+
+  { file: 'services/product-registration-vietnam/index.html', root: '../../', active: 'services',
+    title: 'Product Registration & Market Access in Vietnam — TTH Business',
+    desc: 'Registration and notification for cosmetics, food, medical devices and other regulated products before they can be sold in Vietnam.',
+    eyebrow: 'Services',
+    h1: 'Product Registration &amp; Market Access',
+    lead: 'Get regulated products legally onto the Vietnamese market — registered correctly the first time.',
+    body: svcProductReg + ctaBand('../../', 'Have a product to register in Vietnam?', 'Tell us the product type — we will confirm which regime applies.') },
+
+  { file: 'services/trademark-ip-vietnam/index.html', root: '../../', active: 'services',
+    title: 'Trademark & IP Protection in Vietnam — TTH Business',
+    desc: 'Trademark search, filing and protection in Vietnam — a first-to-file country where early registration is essential.',
+    eyebrow: 'Services',
+    h1: 'Trademark &amp; IP Protection',
+    lead: 'Vietnam is first-to-file — register your brand before someone else does.',
+    body: svcTrademark + ctaBand('../../', 'Need to protect your brand in Vietnam?', 'Send us the mark and product classes — we will run the search.') },
 
   { file: 'insights/index.html', root: '../', active: 'insights', heroBg: true,
     title: 'Insights — TTH Business',
