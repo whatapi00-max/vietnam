@@ -1184,6 +1184,52 @@ ${others}
 </section>`;
 };
 
+/* ---- per-industry extras: FAQ + related reading ---- */
+const IND_EXTRA = {
+  'manufacturing-investors': {
+    faqs: [
+      ['Can a foreigner own 100% of a factory in Vietnam?', 'Yes — most manufacturing business lines are open to full foreign ownership. Conditional production categories may cap it or need ministry comment on the IRC; we check your specific product lines first.'],
+      ['Industrial zone or standalone site?', 'Zones offer ready infrastructure and the SIP fast-track (IRC in ~15 working days with several appraisals waived); standalone gives flexibility at the cost of extra months of pre-approvals. Most foreign manufacturers choose a zone.'],
+      ['What is the Special Investment Procedure?', 'Under the Law on Investment 2025, projects inside industrial/hi-tech/economic zones can skip investment-policy approval, technology appraisal, EIA, construction-permit and fire-safety appraisals — replaced by a compliance commitment with post-inspection.'],
+      ['How much charter capital does a factory need?', 'No fixed statutory minimum for most manufacturing, but the amount must credibly fund the facility — authorities assess it. We advise on a defensible figure for your capacity plan.'],
+      ['What environmental approvals does a factory need?', 'Depending on scale and zone status: environmental impact assessment, registration, or none under SIP. It is a critical-path item — we sequence it correctly.'],
+      ['Can I export duty-free from Vietnam?', 'If your goods meet FTA rules of origin (e.g., EVFTA) or you hold EPE status, yes — but eligibility depends on your supply chain, not just the certificate. We verify before you commit.'],
+    ],
+    related: [
+      ['industrial-zone-selection-vietnam', 'How to choose an industrial zone in Vietnam'],
+      ['epe-status-vietnam-export-processing', 'EPE status and export processing enterprises'],
+      ['environmental-approval-factory-vietnam', 'Environmental approval for factories (EIA)'],
+      ['fire-safety-approval-factory-vietnam', 'Fire safety approval for factories'],
+      ['machinery-import-tax-exemption-vietnam', 'Machinery import tax exemptions'],
+      ['move-manufacturing-china-vietnam', 'Moving manufacturing from China to Vietnam'],
+    ],
+  },
+};
+
+const indExtra = (slug, root) => {
+  const x = IND_EXTRA[slug]; if (!x) return '';
+  const faqs = x.faqs.map(([q, a]) => `      <details class="faq-item"><summary>${q}</summary><p>${a}</p></details>`).join('\n');
+  const rel = x.related.map(([s, t]) => `        <li><a href="${root}insights/${s}/">${t}</a></li>`).join('\n');
+  return `
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Frequently asked questions</h2></div>
+    <div class="prose faq-list">
+${faqs}
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="prose"><h2>Related insights</h2>
+      <ul>
+${rel}
+      </ul>
+    </div>
+  </div>
+</section>`;
+};
+
 const svcProject = proseSection(`
       <h2>Local coordination for bigger moves</h2>
       <p>Acquisitions, joint ventures, relocations and major expansions in Vietnam touch multiple authorities, counterparties and document chains at once. Our role is to be the single coordination point on the ground.</p>
@@ -1405,32 +1451,71 @@ const industriesIndex = `
 </section>`;
 
 const indManufacturing = proseSection(`
-      <h2>Setting up manufacturing in Vietnam</h2>
-      <p>Manufacturing is one of the most involved entry types in Vietnam — it combines the normal FDI approvals with land, construction and environmental layers. Done in the right order, it is predictable. Done out of order, it stalls for months.</p>
+      <h2>Why foreign manufacturers set up in Vietnam</h2>
+      <p>Vietnam ranks among the top manufacturing destinations in Asia — the case rests on three structural factors that directly affect plant economics.</p>
 
-      <h2>The decision chain</h2>
+      <h3>Free trade agreements that benefit manufacturers</h3>
+      <p>Vietnam holds more than a dozen active free trade agreements, making it one of the most trade-connected manufacturing bases in the region. FTAs reduce or eliminate tariffs on goods traded with partner countries — lowering both the cost of exporting finished goods and importing raw materials. The three most relevant for foreign manufacturers:</p>
       <ul>
-        <li><strong>Location first.</strong> Industrial zones and parks offer ready infrastructure and simplified land procedures; standalone sites offer flexibility. The choice shapes your approval path, utilities and incentives.</li>
-        <li><strong>Business lines.</strong> Manufacturing lines register the products made. Conditional production categories may need ministry-level comment on the IRC.</li>
-        <li><strong>Environment.</strong> Most factories need environmental approval or registration before construction or operation.</li>
-        <li><strong>Construction.</strong> Factory building triggers construction permits unless exempted; fire prevention design approval is a separate track.</li>
+        <li><strong>EU-Vietnam Free Trade Agreement (EVFTA)</strong> — preferential access to one of the world's largest consumer markets; most industrial goods now enter the EU duty-free</li>
+        <li><strong>UK-Vietnam Free Trade Agreement (UKVFTA)</strong> — carries the EU-framework benefits to the British market</li>
+        <li><strong>CPTPP</strong> — connects Vietnam to Japan, Canada, Australia and other major economies</li>
+      </ul>
+      <p>One condition before counting on these benefits: your goods must meet the agreement's rules of origin. Under the EVFTA, for example, garments must use fabric woven in Vietnam or a qualifying partner country to claim zero duty. Your supply chain — not the certificate alone — determines eligibility. We check this before you commit to a sourcing model.</p>
+
+      <h3>A streamlined investment framework</h3>
+      <p>The Law on Investment 2025, effective from March 2026, brought two changes that matter to manufacturers:</p>
+      <ul>
+        <li><strong>ERC-first sequencing.</strong> You can now establish the company (Enterprise Registration Certificate) before the Investment Registration Certificate — incorporating, signing leases and opening bank accounts while the IRC runs in parallel, provided it is obtained within 12 months of the ERC.</li>
+        <li><strong>Special Investment Procedure (SIP) for zone projects.</strong> Projects inside industrial parks, export processing zones, hi-tech zones and economic-zone functional areas can use a simplified route: the zone Management Board issues the IRC within about 15 working days, and the project is exempt from investment-policy approval, technology appraisal, environmental impact assessment, detailed planning, construction-permit and fire-safety appraisals — replaced by a compliance commitment subject to post-inspection.</li>
+      </ul>
+      <p>The SIP is the single biggest practical argument for locating inside a designated zone: outside one, the equivalent pre-approvals typically add months to the project.</p>
+
+      <h3>Labour costs and workforce</h3>
+      <p>Vietnamese manufacturing labour runs at roughly half of China's cost per hour, with wages growing at high single digits annually — still a durable advantage. Where you locate within Vietnam matters as much as the headline rate:</p>
+      <ul>
+        <li><strong>The North</strong> — Hanoi, Hai Phong and Bac Ninh form the electronics and high-tech heartland; decades of anchor investors have produced a workforce suited to precision assembly and component production</li>
+        <li><strong>The South</strong> — Ho Chi Minh City, Binh Duong and Dong Nai hold the country's largest concentration of industrial zones and the most diverse base: garments, footwear, furniture, food processing and consumer goods, supported by mature supplier networks and port connectivity</li>
+        <li><strong>Central Vietnam</strong> — Da Nang and Quang Nam offer lower costs and improving infrastructure for lighter manufacturing and processing</li>
       </ul>
 
-      <h2>Typical sequence</h2>
+      <h2>Choosing the structure: LLC or JSC</h2>
+      <p>Foreign manufacturers use one of two entity types — both allow 100% foreign ownership in most manufacturing sectors.</p>
+      <table class="spec-table">
+        <tr><td>Feature</td><td>LLC</td><td>JSC</td></tr>
+        <tr><td>Members</td><td>1 (single-member) or 2–50</td><td>Minimum 3 founding shareholders</td></tr>
+        <tr><td>Foreign ownership</td><td>Up to 100% in most sectors</td><td>Up to 100% in most sectors</td></tr>
+        <tr><td>Shares</td><td>No formal shares — capital contributions</td><td>Formal shares, multiple classes possible</td></tr>
+        <tr><td>Public listing</td><td>Not eligible</td><td>Eligible</td></tr>
+        <tr><td>Typical use</td><td>Most foreign factories</td><td>Large multi-investor facilities, listing plans</td></tr>
+      </table>
+      <p>The LLC is the standard choice — most foreign manufacturing in Vietnam, from electronics to garments, runs on it. A JSC suits large facilities with several investors or a public-listing horizon. Whichever you choose, register charter capital that credibly funds a manufacturing operation — authorities assess it.</p>
+
+      <h2>The approval chain, in order</h2>
+      <p>Manufacturing combines the normal FDI approvals with land, construction and environmental layers. Done in the right order it is predictable; out of order it stalls for months:</p>
       <ul>
-        <li>Site selection and lease/MOU with an industrial zone</li>
-        <li>IRC, then ERC for the manufacturing entity</li>
-        <li>Environmental procedures (report or registration depending on scale)</li>
-        <li>Construction and fire-safety approvals, then build-out</li>
-        <li>Equipment import, customs registration, utilities connection</li>
-        <li>Operational permits and first compliance filings</li>
+        <li><strong>Site selection</strong> — industrial zone or standalone plot; this choice shapes your whole approval path, utilities and incentives</li>
+        <li><strong>Company setup</strong> — ERC, then IRC (or the SIP route inside a zone), with manufacturing business lines drafted correctly</li>
+        <li><strong>Environmental procedures</strong> — impact assessment or registration depending on scale and zone status</li>
+        <li><strong>Construction and fire safety</strong> — building permits and fire-prevention design approval run on separate tracks</li>
+        <li><strong>Equipment and customs</strong> — machinery import (often duty-exempt for encouraged projects), customs registration, utilities</li>
+        <li><strong>Operation</strong> — sector licences, first compliance filings, labour registrations</li>
+      </ul>
+
+      <h2>What shapes your cost and timeline</h2>
+      <ul>
+        <li><strong>Zone vs standalone.</strong> Zones offer ready infrastructure and the SIP shortcut; standalone sites offer flexibility at the cost of longer approvals.</li>
+        <li><strong>EPE status.</strong> Export processing enterprises inside a zone get customs and VAT advantages on inputs — worth structuring for if most output is exported.</li>
+        <li><strong>Environmental track.</strong> The EIA/registration requirement depends on production type and scale — it sets part of the critical path.</li>
+        <li><strong>Incentives.</strong> Hi-tech and encouraged manufacturing can attract CIT holidays and reduced rates, import-duty relief on machinery, and land-rent reductions — incentives attach to what you make and where.</li>
+        <li><strong>Labour catchment.</strong> Zone dormitory capacity, commuting radius and competing employers determine how fast you can staff the line.</li>
       </ul>
 
       <h2>Where we help</h2>
       <ul>
         <li>Zone and site comparison — incentives, logistics, labour catchment</li>
         <li>IRC/ERC applications with manufacturing business lines drafted correctly</li>
-        <li>Coordination of environmental, construction and customs steps with the responsible local parties</li>
+        <li>Coordination of environmental, construction, fire-safety and customs steps with the responsible local parties</li>
         <li>Ongoing compliance once the plant is running</li>
       </ul>`);
 
@@ -2073,7 +2158,7 @@ const PAGES = [
     eyebrow: 'Industries',
     h1: 'Manufacturing Investors',
     lead: 'The most involved entry type in Vietnam — and predictable when done in the right order.',
-    body: indManufacturing + ctaBand('../../', 'Planning production in Vietnam?', 'Send the product and region — we will map the approval chain.') },
+    body: indManufacturing + indExtra('manufacturing-investors', '../../') + ctaBand('../../', 'Planning production in Vietnam?', 'Send the product and region — we will map the approval chain.') },
 
   { file: 'industries/technology-companies/index.html', root: '../../', active: 'industries',
     title: 'Advisory for Technology Companies in Vietnam — TTH Business',
