@@ -991,6 +991,194 @@ const svcTrademark = proseSection(`
         Trademark filings are made with qualified local IP agents — we coordinate the engagement, track deadlines and keep the registration aligned with your business as it grows.
       </div>`);
 
+/* ---- per-service extras: process steps + service FAQ + related links ---- */
+const SVC_EXTRA = {
+  'company-formation-vietnam': {
+    steps: [
+      ['Scope & structure', 'Confirm business lines, ownership caps, entity type, charter capital and registered address.'],
+      ['Document legalisation', 'Passport / corporate documents notarised, consular-legalised or apostilled for use in Vietnam.'],
+      ['IRC application', 'Investment Registration Certificate filed with the licensing authority — typically 15 working days.'],
+      ['ERC application', 'Enterprise Registration Certificate issued in about 3 working days once the IRC is granted.'],
+      ['Post-licensing setup', 'Seal, capital account, corporate bank account, tax registrations, e-invoice and digital signature.'],
+      ['Operate', 'Charter capital contributed within 90 days; compliance calendar starts — we can run it for you.'],
+    ],
+    faqs: [
+      ['How long does company formation take?', 'Unconditional sectors: typically 4–8 weeks end to end once documents are ready. Conditional sectors add licensing time behind the ERC.'],
+      ['What documents do foreign investors need?', 'Passport or corporate certificate, bank/financial standing proof, office lease or address arrangement, and a legalised translation set — we provide the full checklist for your case.'],
+      ['Can the company be 100% foreign owned?', 'Yes in most sectors. Conditional business lines can cap ownership or require a Vietnamese partner — we verify your specific business lines first.'],
+      ['What is the minimum charter capital?', 'Most sectors have no statutory minimum, but the amount must credibly fund the plan. Conditional sectors set fixed minimums.'],
+      ['Who can be the legal representative?', 'At least one legal representative must reside in Vietnam. We can arrange a local representative during setup until your own residence is in place.'],
+    ],
+  },
+  'market-entry-vietnam': {
+    steps: [
+      ['Assessment', 'Map your product/service to Vietnam business lines; confirm openness to foreign ownership.'],
+      ['Route selection', 'Compare cross-border sales, distributor, rep office, FDI company and M&A against your timeline and budget.'],
+      ['Licensing plan', 'Identify every licence behind your activity and the realistic sequence to obtain them.'],
+      ['Partner screening', 'If a local partner is needed, run integrity and capability checks before you sign.'],
+      ['Execution plan', 'A phased roadmap: what to do now, what to defer, what to avoid entirely.'],
+    ],
+    faqs: [
+      ['What is the fastest way to start selling in Vietnam?', 'Cross-border sales or a distributor are fastest; a foreign-invested company takes weeks but gives full capability — invoicing, hiring, local contracts.'],
+      ['Do I need a Vietnamese partner?', 'Only for conditional business lines with ownership caps. Most sectors allow 100% foreign ownership.'],
+      ['How do I check if my sector is restricted?', 'We map your activity to the official business-line codes and the conditional list, then confirm the exact market-access conditions.'],
+      ['Rep office or company first?', 'A rep office is cheap and quick but cannot trade — it suits research and liaison. If you will invoice within a year, go straight to a company.'],
+    ],
+  },
+  'compliance-support-vietnam': {
+    steps: [
+      ['Obligation map', 'List every filing your entity owes across investment, tax, labour and statistics authorities.'],
+      ['Calendar setup', 'A compliance calendar with owners, deadlines and document requirements for each filing.'],
+      ['Execution', 'We prepare or coordinate each filing and keep evidence organised for inspections.'],
+      ['Change handling', 'UBO updates, charter changes, licence renewals and address/legal-rep changes filed on time.'],
+    ],
+    faqs: [
+      ['What filings does a foreign-invested company owe each year?', 'Monthly/quarterly VAT and PIT, quarterly CIT advances and investment reports, annual audited statements, CIT/PIT finalisation, statistical returns and UBO updates.'],
+      ['What happens if we miss a deadline?', 'Late filing triggers administrative fines and, for tax, interest. Repeated misses raise audit risk — our calendar exists to prevent that.'],
+      ['Do we need to report UBOs?', 'Yes — beneficial-owner reporting is now mandatory and must be kept current when ownership changes.'],
+      ['Can you handle a backlog of missed filings?', 'Yes — we triage overdue items, negotiate penalties where possible and restore a clean compliance baseline.'],
+    ],
+  },
+  'tax-accounting-coordination': {
+    steps: [
+      ['Obligation review', 'Map your taxes: CIT 20%, VAT 8–10%, FCT on offshore payments, PIT on staff, transfer-pricing duties.'],
+      ['System setup', 'E-invoicing, digital signature, chart of accounts and filing calendar configured.'],
+      ['Recurring operation', 'Monthly/quarterly filings coordinated with licensed local accountants.'],
+      ['Annual close', 'Audited statements, CIT/PIT finalisation and investment-report reconciliation.'],
+    ],
+    faqs: [
+      ['What is the corporate income tax rate?', 'Standard 20%. Preferential rates and holidays exist for encouraged sectors and locations — including hi-tech and industrial zones.'],
+      ['Is e-invoicing mandatory?', 'Yes — e-invoices with digital signatures are mandatory nationwide under Decree 70/2025; paper invoices are no longer valid.'],
+      ['What is foreign contractor tax?', 'FCT applies to payments to offshore suppliers for services used in Vietnam — a mix of VAT and CIT withheld at source.'],
+      ['Do we owe transfer-pricing documentation?', 'If you transact with related parties, TP documentation and disclosure forms apply from defined thresholds.'],
+      ['What changed for 2025–2026?', 'New CIT Law, VAT Law changes, the abolished business licence fee, and global minimum tax (QDMTT) for large groups — see our Insights for details.'],
+    ],
+  },
+  'work-permits-immigration': {
+    steps: [
+      ['Eligibility check', 'Role, qualifications and experience mapped against Decree 219/2025 categories.'],
+      ['Foreign-labour demand approval', 'Employer files the demand explanation before applying for the permit.'],
+      ['Document set', 'Degree, experience letters, criminal record and health check — legalised and translated.'],
+      ['Permit application', 'Work permit issued; then TRC for stays over the visa duration.'],
+      ['Renewals & changes', 'Track expiry, employer changes and exemption cases.'],
+    ],
+    faqs: [
+      ['Who needs a work permit?', 'Foreign nationals working in Vietnam for a Vietnamese entity — unless an exemption category applies (e.g., short business trips, certain intra-company cases).'],
+      ['What changed under Decree 219/2025?', 'Experience and documentation rules were revised; some categories were simplified and new exemption cases added — see our Insights article for detail.'],
+      ['How long is a work permit valid?', 'Up to 2 years, renewable. The TRC for residence follows the permit.'],
+      ['Is a business visa enough to work?', 'No — a business visa or e-visa allows entry and meetings, not employment. Working without a permit risks fines and deportation.'],
+    ],
+  },
+  'project-transaction-support': {
+    steps: [
+      ['Scope', 'Define the transaction: share purchase, asset deal, JV, merger filing or expansion project.'],
+      ['Approvals', 'Map required approvals — share-purchase approval, competition notification, sector licences.'],
+      ['Documents', 'Gather and legalise the document set from all parties.'],
+      ['Execution', 'File, follow up with authorities and keep the transaction timetable on track.'],
+      ['Close', 'Post-completion updates: ERC amendments, UBO changes, integration reporting.'],
+    ],
+    faqs: [
+      ['Does buying shares in a Vietnamese company need approval?', 'For FDI into conditional sectors or where foreign ownership thresholds are crossed, a share-purchase approval from the investment authority is required before closing.'],
+      ['When is a merger filing required?', 'When combined turnover, assets or market share cross the competition-law thresholds — we assess notification duty early.'],
+      ['How long does an M&A approval take?', 'Share-purchase approvals run in weeks; merger filings can run longer depending on the phase. We build the approval lead time into the deal timetable.'],
+      ['Can you support post-deal integration?', 'Yes — licence amendments, UBO updates, contract novation and compliance onboarding for the acquired entity.'],
+    ],
+  },
+  'employer-of-record-vietnam': {
+    steps: [
+      ['Scope the team', 'Roles, headcount, duration and work locations.'],
+      ['Engagement setup', 'Service agreement plus per-employee employment terms.'],
+      ['Onboarding', 'Labour contracts, payroll registration, insurance enrolment.'],
+      ['Monthly operation', 'Payroll runs, filings and a single consolidated invoice to you.'],
+      ['Transfer or exit', 'Move staff to your entity later, or terminate per labour law.'],
+    ],
+    faqs: [
+      ['Is employer of record legal in Vietnam?', 'The structure is delivered through licensed local employment partners — the arrangement keeps contracts, payroll and insurance compliant under Vietnamese law.'],
+      ['How fast can someone start?', 'Once terms are agreed, onboarding typically takes days — contracts, registration and payroll enrolment are quick when documents are ready.'],
+      ['Who manages the employee?', 'You direct day-to-day work; the employer of record carries the legal employer obligations.'],
+      ['Can staff move to our own entity later?', 'Yes — a designed transition path transfers employment to your company when it is established.'],
+    ],
+  },
+  'importer-of-record-vietnam': {
+    steps: [
+      ['Goods check', 'HS classification, duty and VAT estimate, and any conditional-goods licensing flagged before shipment.'],
+      ['Arrangement', 'Importer-of-record terms agreed with the licensed local partner.'],
+      ['Shipment & clearance', 'Declarations filed, duties and import VAT paid, goods released.'],
+      ['Settlement', 'One consolidated settlement covering duties, taxes and service fees.'],
+    ],
+    faqs: [
+      ['Can we import before our company is registered?', 'Yes — that is the main use case: goods move while incorporation is still in progress.'],
+      ['Who owns the goods during import?', 'Commercial ownership stays with you under the arrangement; the importer of record is the customs-facing party.'],
+      ['What about regulated or conditional goods?', 'They still need their product registrations — IOR does not bypass product rules. We flag these before shipment.'],
+      ['Can we switch to our own import rights later?', 'Yes — once your entity holds the right business lines and licences, imports transfer to it.'],
+    ],
+  },
+  'product-registration-vietnam': {
+    steps: [
+      ['Classification', 'Identify the governing ministry and regime for your product.'],
+      ['Registrability check', 'Ingredients, claims and specs reviewed against the rules — some products are not registrable as-is.'],
+      ['Dossier', 'Compile specifications, certificates, free-sale documents and Vietnamese labelling.'],
+      ['Submission', 'Filed by the local registration holder; ministry review follows.'],
+      ['Approval & maintenance', 'Certificate/notification issued; renewals and variations tracked.'],
+    ],
+    faqs: [
+      ['Which ministry handles my product?', 'Cosmetics, food, supplements, medical devices and drugs sit with the Ministry of Health; chemicals and many industrial goods with the Ministry of Industry and Trade; others (telecoms, toys, etc.) have their own regimes.'],
+      ['Can we register without a Vietnam entity?', 'The registration holder must be a locally established entity — we arrange a holder structure where you do not have one yet.'],
+      ['How long does cosmetic notification take?', 'Typically weeks for a compliant dossier — far faster than drug or device registration.'],
+      ['Do labels have to be in Vietnamese?', 'Yes — Vietnamese labelling is mandatory before regulated goods are sold, and we check it as part of the dossier.'],
+    ],
+  },
+  'trademark-ip-vietnam': {
+    steps: [
+      ['Search', 'Availability check across classes for identical and similar marks.'],
+      ['Strategy', 'Pick classes covering current and planned products/services.'],
+      ['Filing', 'Application submitted to IP Vietnam — protection dates from filing.'],
+      ['Examination', 'Formal then substantive examination; we respond to objections.'],
+      ['Certificate & watch', '10-year protection on grant; ongoing watch for conflicting filings.'],
+    ],
+    faqs: [
+      ['Why file before entering the market?', 'First-to-file means a later applicant — even a squatter — beats an earlier user. Filing before launch is the only safe order.'],
+      ['How long does registration take?', 'Roughly 12–18 months for an uncontested application; rights are anchored to the filing date.'],
+      ['Can a foreign company file directly?', 'Yes — through local agents. We coordinate the whole filing with qualified agents on your behalf.'],
+      ['What if our mark is already taken in Vietnam?', 'Options include negotiation, invalidation for bad-faith registrations, or filing a modified mark — we assess which is realistic.'],
+    ],
+  },
+};
+
+const svcExtra = (slug, root) => {
+  const x = SVC_EXTRA[slug]; if (!x) return '';
+  const steps = x.steps.map(([t, d], i) => `      <div class="card-light"><div class="num">0${i + 1}</div><h3>${t}</h3><p>${d}</p></div>`).join('\n');
+  const faqs = x.faqs.map(([q, a]) => `      <details class="faq-item"><summary>${q}</summary><p>${a}</p></details>`).join('\n');
+  const others = Object.keys(SVC_EXTRA).filter(s => s !== slug).slice(0, 3)
+    .map(s => `        <li><a href="${root}services/${s}/">${s.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' ')}</a></li>`).join('\n');
+  return `
+<section class="section light">
+  <div class="wrap">
+    <div class="section-head"><h2>How it works</h2></div>
+    <div class="grid">
+${steps}
+    </div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Frequently asked questions</h2></div>
+    <div class="prose faq-list">
+${faqs}
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="prose"><h2>Related services</h2>
+      <ul>
+${others}
+      </ul>
+    </div>
+  </div>
+</section>`;
+};
+
 const svcProject = proseSection(`
       <h2>Local coordination for bigger moves</h2>
       <p>Acquisitions, joint ventures, relocations and major expansions in Vietnam touch multiple authorities, counterparties and document chains at once. Our role is to be the single coordination point on the ground.</p>
@@ -1783,7 +1971,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Company Formation &amp; Licensing',
     lead: 'From entity choice to an operating company — we manage the registration sequence so you can plan around a real date.',
-    body: svcFormation + ctaBand('../../', 'Ready to set up your Vietnam company?', 'Send us your intended activity and timeline — we will map the approval path.') },
+    body: svcFormation + svcExtra('company-formation-vietnam', '../../') + ctaBand('../../', 'Ready to set up your Vietnam company?', 'Send us your intended activity and timeline — we will map the approval path.') },
 
   { file: 'services/market-entry-vietnam/index.html', root: '../../', active: 'services',
     title: 'Market Entry Advisory for Vietnam — TTH Business',
@@ -1791,7 +1979,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Market Entry Advisory',
     lead: 'Straight answers on how your model works in Vietnam — before you commit capital.',
-    body: svcMarketEntry + ctaBand('../../', 'Evaluating Vietnam entry?', 'A short call usually answers the questions that take weeks of desk research.') },
+    body: svcMarketEntry + svcExtra('market-entry-vietnam', '../../') + ctaBand('../../', 'Evaluating Vietnam entry?', 'A short call usually answers the questions that take weeks of desk research.') },
 
   { file: 'services/compliance-support-vietnam/index.html', root: '../../', active: 'services',
     title: 'Compliance Support in Vietnam — TTH Business',
@@ -1799,7 +1987,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Compliance Support',
     lead: 'Every filing tracked, every deadline owned — so your Vietnamese entity stays in good standing.',
-    body: svcCompliance + ctaBand('../../', 'Want a compliance calendar built for your entity?', 'We will list every obligation and take ownership of the deadlines.') },
+    body: svcCompliance + svcExtra('compliance-support-vietnam', '../../') + ctaBand('../../', 'Want a compliance calendar built for your entity?', 'We will list every obligation and take ownership of the deadlines.') },
 
   { file: 'services/tax-accounting-coordination/index.html', root: '../../', active: 'services',
     title: 'Tax & Accounting Coordination in Vietnam — TTH Business',
@@ -1807,7 +1995,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Tax &amp; Accounting Coordination',
     lead: 'Your taxes filed by licensed professionals — and actually explained to you.',
-    body: svcTax + ctaBand('../../', 'Need accounting coordination in Vietnam?', 'We will match you with a suitable firm and keep the filings on track.') },
+    body: svcTax + svcExtra('tax-accounting-coordination', '../../') + ctaBand('../../', 'Need accounting coordination in Vietnam?', 'We will match you with a suitable firm and keep the filings on track.') },
 
   { file: 'services/work-permits-immigration/index.html', root: '../../', active: 'services',
     title: 'Work Permits & Immigration Support in Vietnam — TTH Business',
@@ -1815,7 +2003,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'HR &amp; Immigration Support',
     lead: 'Work permits, TRCs and employment paperwork for your foreign staff — handled before they become a problem.',
-    body: svcPermits + ctaBand('../../', 'Hiring foreign staff in Vietnam?', 'Send us the role and nationality — we will confirm the right permit path.') },
+    body: svcPermits + svcExtra('work-permits-immigration', '../../') + ctaBand('../../', 'Hiring foreign staff in Vietnam?', 'Send us the role and nationality — we will confirm the right permit path.') },
 
   { file: 'services/project-transaction-support/index.html', root: '../../', active: 'services',
     title: 'Project & Transaction Support in Vietnam — TTH Business',
@@ -1823,7 +2011,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Project &amp; Transaction Support',
     lead: 'One coordination point on the ground for your acquisition, joint venture or expansion.',
-    body: svcProject + ctaBand('../../', 'Have a transaction or project in Vietnam?', 'Outline it briefly — we will tell you how we would run the coordination.') },
+    body: svcProject + svcExtra('project-transaction-support', '../../') + ctaBand('../../', 'Have a transaction or project in Vietnam?', 'Outline it briefly — we will tell you how we would run the coordination.') },
 
   { file: 'services/employer-of-record-vietnam/index.html', root: '../../', active: 'services',
     title: 'Employer of Record & HR Outsourcing in Vietnam — TTH Business',
@@ -1831,7 +2019,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Employer of Record &amp; HR Outsourcing',
     lead: 'Put people on the ground in Vietnam before — or instead of — setting up your own entity.',
-    body: svcEOR + ctaBand('../../', 'Need staff in Vietnam without an entity?', 'Tell us the roles and headcount — we will map the arrangement.') },
+    body: svcEOR + svcExtra('employer-of-record-vietnam', '../../') + ctaBand('../../', 'Need staff in Vietnam without an entity?', 'Tell us the roles and headcount — we will map the arrangement.') },
 
   { file: 'services/importer-of-record-vietnam/index.html', root: '../../', active: 'services',
     title: 'Importer of Record & Trade Support in Vietnam — TTH Business',
@@ -1839,7 +2027,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Importer of Record &amp; Trade Support',
     lead: 'Move goods into Vietnam under a licensed importer — while you keep commercial control.',
-    body: svcIOR + ctaBand('../../', 'Need to import into Vietnam?', 'Describe the goods and volumes — we will confirm the import route.') },
+    body: svcIOR + svcExtra('importer-of-record-vietnam', '../../') + ctaBand('../../', 'Need to import into Vietnam?', 'Describe the goods and volumes — we will confirm the import route.') },
 
   { file: 'services/product-registration-vietnam/index.html', root: '../../', active: 'services',
     title: 'Product Registration & Market Access in Vietnam — TTH Business',
@@ -1847,7 +2035,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Product Registration &amp; Market Access',
     lead: 'Get regulated products legally onto the Vietnamese market — registered correctly the first time.',
-    body: svcProductReg + ctaBand('../../', 'Have a product to register in Vietnam?', 'Tell us the product type — we will confirm which regime applies.') },
+    body: svcProductReg + svcExtra('product-registration-vietnam', '../../') + ctaBand('../../', 'Have a product to register in Vietnam?', 'Tell us the product type — we will confirm which regime applies.') },
 
   { file: 'services/trademark-ip-vietnam/index.html', root: '../../', active: 'services',
     title: 'Trademark & IP Protection in Vietnam — TTH Business',
@@ -1855,7 +2043,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Trademark &amp; IP Protection',
     lead: 'Vietnam is first-to-file — register your brand before someone else does.',
-    body: svcTrademark + ctaBand('../../', 'Need to protect your brand in Vietnam?', 'Send us the mark and product classes — we will run the search.') },
+    body: svcTrademark + svcExtra('trademark-ip-vietnam', '../../') + ctaBand('../../', 'Need to protect your brand in Vietnam?', 'Send us the mark and product classes — we will run the search.') },
 
   { file: 'insights/index.html', root: '../', active: 'insights', heroBg: true,
     title: 'Insights — TTH Business',
