@@ -295,7 +295,7 @@ module.exports = [
   h1: `Common Mistakes To Avoid When Setting Up A Company In Vietnam`,
   lead: `Setting up a company in Vietnam? Understand the key steps and common mistakes to ensure a smooth and successful investment experience.`,
   body: `
-      <p>Setting up a company in Vietnam? Understand the key steps and common mistakes to ensure a smooth and successful investment experience.Sarah Paul</p>
+      <p>Setting up a company in Vietnam? Understand the key steps and common mistakes to ensure a smooth and successful investment experience.</p>
       <p>Setting up a company in Vietnam presents significant potential for foreign investors drawn to its growing market. However, the process involves navigating strict legal and regulatory requirements unique to the country.</p>
       <p>Errors in choosing the right business structure, meeting compliance deadlines, or managing capital requirements can lead to costly delays, fines, or even jeopardize your entire investment.</p>
       <p>This article highlights critical pitfalls foreign investors frequently encounter to help you navigate the setup process smoothly and avoid costly setbacks.</p>
@@ -335,18 +335,13 @@ module.exports = [
       <p>Ready to launch your business in Vietnam? Fill out the contact form below and let our local experts handle the rest.</p>
       <h2>Frequently asked questions</h2>
       <p>How long does it take to register a company in Vietnam?</p>
-      <p>Typically, 1 to 3 months for straightforward cases. The timeline depends heavily on the specific business lines (especially if conditional), the completeness of documentation, and potential delays in obtaining necessary sub-licenses or approvals.Can a foreigner own 100% of a business in Vietnam?</p>
-      <p>Yes, 100% foreign ownership is permitted in many business sectors according to Vietnam&#x27;s laws and international commitments (like the WTO). However, certain sectors (ex: aspects of logistics, advertising, tourism, and education) have specific restrictions or require joint ventures. Always verify based on your intended activities.Do I need a local director for my company?</p>
-      <p>No, a local director is not mandatory. However, every Vietnamese company must appoint a Legal Representative. This individual acts on behalf of the company legally. The Legal Representative must reside in Vietnam. This person can be a foreigner (provided they have the necessary work permit and residency status) or a Vietnamese national.Can I change my business structure after registration?</p>
-      <p>Yes, changes are possible but require formal amendment procedures with the licensing authorities. This involves submitting applications to update the Investment Registration Certificate (IRC) and/or Enterprise Registration Certificate (ERC), notifying tax authorities, and potentially amending the company charter. The process takes time and requires careful documentation.Share thisX / TwitterLinkedInLink copiedAbout the authorSarah PaulContent WriterMore from Sarah→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>7 Mistakes to Avoid When Hiring Software Developers in Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>When to Set Up a Local Company in Vietnam Instead of a Foreign Company</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Calculating Tax and Import Duties in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Typically, 1 to 3 months for straightforward cases. The timeline depends heavily on the specific business lines (especially if conditional), the completeness of documentation, and potential delays in obtaining necessary sub-licenses or approvals.</p>
+      <p><strong>Can a foreigner own 100% of a business in Vietnam?</strong></p>
+      <p>Yes, 100% foreign ownership is permitted in many business sectors according to Vietnam&#x27;s laws and international commitments (like the WTO). However, certain sectors (ex: aspects of logistics, advertising, tourism, and education) have specific restrictions or require joint ventures.</p>
+      <p><strong>Always verify based on your intended activities. Do I need a local director for my company?</strong></p>
+      <p>No, a local director is not mandatory. However, every Vietnamese company must appoint a Legal Representative. This individual acts on behalf of the company legally. The Legal Representative must reside in Vietnam. This person can be a foreigner (provided they have the necessary work permit and residency status) or a Vietnamese national.</p>
+      <p><strong>Can I change my business structure after registration?</strong></p>
+      <p>Yes, changes are possible but require formal amendment procedures with the licensing authorities. This involves submitting applications to update the Investment Registration Certificate (IRC) and/or Enterprise Registration Certificate (ERC), notifying tax authorities, and potentially amending the company charter. The process takes time and requires careful documentation.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -363,8 +358,9 @@ module.exports = [
   h1: `The Real Cost of Setting Up a Company in Vietnam (Updated Guide)`,
   lead: `Learn about the cost of company registration in Vietnam. Understand the requirements and navigate the fees for foreign investors.`,
   body: `
-      <p>Learn about the cost of company registration in Vietnam. Understand the requirements and navigate the fees for foreign investors.Updated March 1, 2026</p>
-      <p>For many foreign investors, the primary question when establishing a company in Vietnam is the initial investment. Besides the minimum paid-up capital required for incorporation, what other expenses should you prepare for when starting a business in Vietnam?</p>
+      <p>Learn about the cost of company registration in Vietnam. Understand the requirements and navigate the fees for foreign investors.</p>
+      <p>For many foreign investors, the primary question when establishing a company in Vietnam is the initial investment.</p>
+      <p><strong>Besides the minimum paid-up capital required for incorporation, what other expenses should you prepare for when starting a business in Vietnam?</strong></p>
       <p>In this guide, we break down the costs of setting up a company in Vietnam. We will take into consideration regulatory updates in 2025 and 2026 (e.g. abolition of the Business License Tax in 2026, etc.). We will also cover expenses during the setup phase, infrastructure, and ongoing compliance costs.</p>
       <h2>The Setup Phase (Direct Incorporation Costs)</h2>
       <p>When you first decide to establish a company in Vietnam, you need to comply with the incorporation requirements. This phase includes mandatory fees paid to the government and the essential tools required to activate your company’s legal status.</p>
@@ -446,8 +442,7 @@ module.exports = [
       <p>To help you visualize how your first year would look in terms of expenses, here are some case studies comparing the cost of a small IT startup and a manufacturing company.</p>
       <h3>Case Study 1: Small IT Services Firm (Ho Chi Minh City)</h3>
       <p>Profile: A single-founder software development startup using a virtual office in District 1.</p>
-      <p>Expense CategoryEstimated Cost (USD)Details</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Expense Category</th><th>Estimated Cost (USD)</th><th>Details</th></tr>">
         <tr><td>Initial Setup</td><td>~$3,500</td><td>Standard service-package incorporation (IRC & ERC)</td></tr>
       </table>
       <table class="spec-table">
@@ -467,8 +462,7 @@ module.exports = [
       </table>
       <h3>Case Study 2: Medium Manufacturing Enterprise (Bac Ninh)</h3>
       <p>Profile: A foreign-owned electronics assembly plant leasing a 1,000sqm Ready-Built Factory (RBF) in an Industrial Park.</p>
-      <p>Expense CategoryEstimated Cost (USD)Details</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Expense Category</th><th>Estimated Cost (USD)</th><th>Details</th></tr>">
         <tr><td>Initial Setup</td><td>~$8,000+</td><td>High complexity (IRC, Fire Safety, Environmental Impact)</td></tr>
       </table>
       <table class="spec-table">
@@ -490,23 +484,21 @@ module.exports = [
       <p>Tell us about your plans to start a business in Vietnam! Talk to our local experts for a free consultation.</p>
       <h2>Frequently asked questions</h2>
       <p>Is there a difference in cost between registering in Hanoi, Ho Chi Minh City, and other provinces?</p>
-      <p>Yes, costs can vary due to regional administrative fees, office rental prices, and service provider fees.Do I need to pay the full capital upfront?</p>
-      <p>No, but the declared capital must be fully paid within 90 days of obtaining the Business Registration Certificate (BRC).How long does the entire registration process actually take?</p>
-      <p>For a standard 100% foreign-owned LLC, expect the process to take between 2 to 4 months. This includes about 4–6 weeks for the legal licenses and another 4–8 weeks for post-licensing tasks like opening bank accounts, transferring capital, and setting up tax systems. Effective March 1, 2026, you can obtain an ERC and start your business without an IRC.Can I withdraw my Charter Capital after the company is set up?</p>
-      <p>Charter Capital is not a fee paid to the government – it is your company&#x27;s working capital. Once the funds are deposited into your Direct Investment Capital Account (DICA) and verified, you can transfer them to your company&#x27;s daily transaction account to pay for rent, salaries, and equipment.Do I really need a physical office, or can I use a virtual one?</p>
-      <p>For most service and IT businesses, a virtual office is perfectly legal and widely accepted by the Department of Planning and Investment. However, if your business requires a "sub-license" (e.g., a retail store, a manufacturing plant, or a language center), you will be required to have a physical space that meets specific fire safety and square-footage standards.What happens if I don&#x27;t deposit the Charter Capital within 90 days?</p>
+      <p>Yes, costs can vary due to regional administrative fees, office rental prices, and service provider fees.</p>
+      <p><strong>Do I need to pay the full capital upfront?</strong></p>
+      <p>No, but the declared capital must be fully paid within 90 days of obtaining the Business Registration Certificate (BRC).</p>
+      <p><strong>How long does the entire registration process actually take?</strong></p>
+      <p>For a standard 100% foreign-owned LLC, expect the process to take between 2 to 4 months. This includes about 4–6 weeks for the legal licenses and another 4–8 weeks for post-licensing tasks like opening bank accounts, transferring capital, and setting up tax systems.</p>
+      <p><strong>Effective March 1, 2026, you can obtain an ERC and start your business without an IRC.Can I withdraw my Charter Capital after the company is set up?</strong></p>
+      <p>Charter Capital is not a fee paid to the government – it is your company&#x27;s working capital. Once the funds are deposited into your Direct Investment Capital Account (DICA) and verified, you can transfer them to your company&#x27;s daily transaction account to pay for rent, salaries, and equipment.</p>
+      <p><strong>Do I really need a physical office, or can I use a virtual one?</strong></p>
+      <p>For most service and IT businesses, a virtual office is perfectly legal and widely accepted by the Department of Planning and Investment. However, if your business requires a "sub-license" (e.g., a retail store, a manufacturing plant, or a language center), you will be required to have a physical space that meets specific fire safety and square-footage standards.</p>
+      <p><strong>What happens if I don&#x27;t deposit the Charter Capital within 90 days?</strong></p>
       <p>Strictly speaking, the authorities can fine you between VND 20 million and 30 million and potentially revoke your business license. In 2026, enforcement has become more digitalized.</p>
-      <p>The tax department can easily track whether the DICA account has received the registered amount. If you cannot meet the deadline, it is better to file an amendment to reduce your capital before the 90 days are up.Why is the Annual Audit mandatory for me but not for local firms?</p>
-      <p>The Vietnamese government requires all Foreign-Invested Enterprises (FIEs) to undergo an annual audit to ensure transparency in foreign exchange and prevent "transfer pricing" (shifting profits to lower-tax jurisdictions). This is a non-negotiable compliance cost that adds roughly $2,000+ to your yearly overhead.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Complete Guide to Medical Device Registration in Vietnam (Updated)</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Guide to Payroll in Vietnam</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>The tax department can easily track whether the DICA account has received the registered amount. If you cannot meet the deadline, it is better to file an amendment to reduce your capital before the 90 days are up.</p>
+      <p><strong>Why is the Annual Audit mandatory for me but not for local firms?</strong></p>
+      <p>The Vietnamese government requires all Foreign-Invested Enterprises (FIEs) to undergo an annual audit to ensure transparency in foreign exchange and prevent "transfer pricing" (shifting profits to lower-tax jurisdictions). This is a non-negotiable compliance cost that adds roughly $2,000+ to your yearly overhead.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -523,7 +515,7 @@ module.exports = [
   h1: `Direct Investment Capital Account (DICA) Vietnam`,
   lead: `Learn about the requirements and process for opening a Direct Investment Capital Account for foreign investment in Vietnam.`,
   body: `
-      <p>Learn about the requirements and process for opening a Direct Investment Capital Account for foreign investment in Vietnam.Sarah PaulUpdated June 22, 2026</p>
+      <p>Learn about the requirements and process for opening a Direct Investment Capital Account for foreign investment in Vietnam.</p>
       <p>Vietnam continues to be a major draw for foreign direct investment, attracting significant capital year after year. If you plan to invest or set up a business here, one of the first and most crucial financial steps you'll encounter is opening a Direct Investment Capital Account (DICA).</p>
       <p>It's mandatory for most foreign-invested projects and serves as the official channel for transferring capital into and out of Vietnam. Understanding the DICA requirements and process is vital for ensuring your financial transactions are compliant and your operations run smoothly.</p>
       <h2>What is a DICA and Why is it Required?</h2>
@@ -578,18 +570,13 @@ module.exports = [
       <p>Need help opening your DICA in Vietnam? Contact TTH Business today, and our experts will guide you through every step.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a company operate in Vietnam without a DICA?</p>
-      <p>A company with only local, domestic capital can operate without a DICA. However, if it&#x27;s a foreign-invested company, a DICA is mandatory for managing foreign capital and related transactions.Can I open a DICA at any bank in Vietnam?</p>
-      <p>No. You must use a bank that is specifically licensed by the State Bank of Vietnam to handle foreign exchange transactions. Your DICA must also be held in the same currency as your investment capital.Can my company have more than one DICA?</p>
-      <p>Yes, but with restrictions. You can have multiple DICAs if they are for separate projects (like different BCCs or PPPs) or if they are in different currencies. However, you can only have one DICA per currency at any one time at your chosen bank.Is it possible to open a DICA remotely?</p>
-      <p>Yes, it is possible to open a DICA remotely. However, it requires careful coordination, submission of all necessary documents, and often working through an authorized representative in Vietnam to meet the bank&#x27;s requirements. TTH Business can assist with this process.Share thisX / TwitterLinkedInLink copiedAbout the authorSarah PaulContent WriterMore from Sarah→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Understanding Vietnam’s Negative Investment List</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>The Rise of Green Investments: Opportunities for Sustainable Investment in Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Setting up a Small Business in Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>A company with only local, domestic capital can operate without a DICA. However, if it&#x27;s a foreign-invested company, a DICA is mandatory for managing foreign capital and related transactions.</p>
+      <p><strong>Can I open a DICA at any bank in Vietnam?</strong></p>
+      <p>No. You must use a bank that is specifically licensed by the State Bank of Vietnam to handle foreign exchange transactions.</p>
+      <p><strong>Your DICA must also be held in the same currency as your investment capital. Can my company have more than one DICA?</strong></p>
+      <p>Yes, but with restrictions. You can have multiple DICAs if they are for separate projects (like different BCCs or PPPs) or if they are in different currencies.</p>
+      <p><strong>However, you can only have one DICA per currency at any one time at your chosen bank. Is it possible to open a DICA remotely?</strong></p>
+      <p>Yes, it is possible to open a DICA remotely. However, it requires careful coordination, submission of all necessary documents, and often working through an authorized representative in Vietnam to meet the bank&#x27;s requirements. TTH Business can assist with this process.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -606,7 +593,7 @@ module.exports = [
   h1: `Minimum Capital Requirement in Vietnam For Foreign Companies`,
   lead: `Find out what the minimum capital requirements are for the different industries in Vietnam.`,
   body: `
-      <p>Find out what the minimum capital requirements are for the different industries in Vietnam.Updated July 15, 2025</p>
+      <p>Find out what the minimum capital requirements are for the different industries in Vietnam.</p>
       <p>A question that often comes up when discussing starting a business in Vietnam is “What is the minimum capital requirement for my business and how much of that is paid-up capital?” This article will explain the minimum capital requirements for different industries in Vietnam and some key steps for setting up a foreign-owned company.</p>
       <h2>Setting up a company in Vietnam</h2>
       <p>Foreign investors in Vietnam commonly choose between Limited Liability Company (LLC) or Joint-Stock Company (JSC) business entity types. Either business type can be a 100% foreign-owned entity or a joint venture with a local partner.</p>
@@ -682,15 +669,7 @@ module.exports = [
         <li>Management Consulting</li>
         <li>Market Research</li>
       </ul>
-      <p>You can also consider operating an e-commerce trading business, but the starting capital for this can be higher than the businesses listed above. We recommend a capital investment of at least USD 10,000 for this kind of business. Are you ready to open a business in Vietnam? Fill out the form below and one of our consultants will be happy to assist you. Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Audited Financial Statements in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Types of Companies in Vietnam for Foreign Investors</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Why You Should Set Up an IT Company in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>You can also consider operating an e-commerce trading business, but the starting capital for this can be higher than the businesses listed above. We recommend a capital investment of at least USD 10,000 for this kind of business. Are you ready to open a business in Vietnam? Fill out the form below and one of our consultants will be happy to assist you. </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -742,15 +721,7 @@ module.exports = [
       <h2>How does company search work in Vietnam?</h2>
       <p>The Companies House Vietnam registry search tool is easy to use and you will receive requested profiles within 3 business days. All you need to do is enter the registered business name in the search bar and select the specific type of report that you would like to download.</p>
       <p>It is also possible to request custom due diligence reports based on your specific criteria comprised of the data points you need. Examples of this include criminal record check history, media analysis, and additional research within specific industries.</p>
-      <p>If you have additional questions regarding setting up a company in Vietnam and navigating local compliance, contact TTH Business via the form below and one of our local experts will get in touch!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Start a Foreign-Owned Travel Company in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>If you have additional questions regarding setting up a company in Vietnam and navigating local compliance, contact TTH Business via the form below and one of our local experts will get in touch!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -791,8 +762,7 @@ module.exports = [
       <p>One key limit: Under Article 3 of the Decree, you can only register one branch with the same name within a single province or centrally-run city. Opening branches across multiple provinces is permitted, but each requires its own application.</p>
       <h2>Branch Office vs. Subsidiary vs. Representative Office</h2>
       <p>A branch office is one of three common structures foreign companies use to establish a presence in Vietnam. Each is regulated by a different authority and suited to a different set of objectives. Below is an overview of how they compare:</p>
-      <p>FeatureBranch OfficeSubsidiary (LLC/JSC)Representative Office</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Feature</th><th>Branch Office</th><th>Subsidiary (LLC/JSC)</th><th>Representative Office</th></tr>">
         <tr><td>Licensing Authority</td><td>MOIT, or relevant sector regulator (SBV for banking, MoF for insurance)</td><td>Provincial Department of Planning and Investment (DPI)</td><td>Provincial DPI</td></tr>
       </table>
       <table class="spec-table">
@@ -869,8 +839,7 @@ module.exports = [
         <li>Social insurance registration: Register with the district-level Social Insurance agency within 30 days of signing your first employment contract. This covers social, health, and unemployment insurance for all eligible employees.</li>
       </ul>
       <p>Current contribution rates (effective 1 July 2025 under the Social Insurance Law 2024 and Decree 158/2025/ND-CP):</p>
-      <p>ContributionVietnamese EmployeesForeign Employees</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Contribution</th><th>Vietnamese Employees</th><th>Foreign Employees</th></tr>">
         <tr><td>Employer total</td><td>21.5%</td><td>30%</td></tr>
       </table>
       <table class="spec-table">
@@ -892,20 +861,16 @@ module.exports = [
       <p>TTH Business's local team in Vietnam supports foreign companies through every stage. We can confirm your eligibility, prepare your documents, and manage your MOIT submission. We can also handle your tax registration and post-licensing compliance.</p>
       <p>Ready to set up a branch office in Vietnam? Fill out the form below, and our local advisors will be in touch.</p>
       <h2>Frequently asked questions</h2>
-      <p>1. How long does it take to register a branch office in Vietnam?</p>
-      <p>The typical timeline is eight to twelve weeks. MOIT takes seven to ten working days to review a completed dossier, but document legalisation at the Vietnamese embassy is what drives most of the wait. Post-licensing steps like tax registration and opening corporate bank accounts may also add a few more weeks before the branch is fully operational.2. What is the minimum capital requirement to open a branch office in Vietnam?</p>
-      <p>Vietnamese law does not specify a fixed minimum capital amount for most branch offices. However, your parent company&#x27;s audited financial statements must demonstrate sufficient financial capacity to fund the branch&#x27;s operations.3. Can I convert my branch office into a Limited Liability Company (LLC) later?</p>
-      <p>There is no direct conversion mechanism under Vietnamese law. Moving from a branch to a subsidiary means registering the new entity from scratch and going through a formal liquidation process to close the branch. If long-term growth or sector expansion is already part of your roadmap, it is worth thinking carefully about which structure serves you better from the start.4. Can I expand my branch’s business scope later?</p>
-      <p>A branch&#x27;s scope is tied directly to what the parent company is licensed to do at home. Any expansion requires a formal license amendment, which is significantly extensive. If your plans evolve beyond that scope, transitioning to a subsidiary is likely the more practical path.5. Can I register a branch office in Vietnam if my parent company is not from a WTO member country?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Set Up an Office in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Corporate Income Tax for Vietnam Foreign Branch Office</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process</h3>
-      <p>Sohaib Arshad→Local team in Vietnam</p>
+      <p><strong>1. How long does it take to register a branch office in Vietnam?</strong></p>
+      <p>The typical timeline is eight to twelve weeks. MOIT takes seven to ten working days to review a completed dossier, but document legalisation at the Vietnamese embassy is what drives most of the wait. Post-licensing steps like tax registration and opening corporate bank accounts may also add a few more weeks before the branch is fully operational.</p>
+      <p><strong>2. What is the minimum capital requirement to open a branch office in Vietnam?</strong></p>
+      <p>Vietnamese law does not specify a fixed minimum capital amount for most branch offices. However, your parent company&#x27;s audited financial statements must demonstrate sufficient financial capacity to fund the branch&#x27;s operations.</p>
+      <p><strong>3. Can I convert my branch office into a Limited Liability Company (LLC) later?</strong></p>
+      <p>There is no direct conversion mechanism under Vietnamese law. Moving from a branch to a subsidiary means registering the new entity from scratch and going through a formal liquidation process to close the branch. If long-term growth or sector expansion is already part of your roadmap, it is worth thinking carefully about which structure serves you better from the start.</p>
+      <p><strong>4. Can I expand my branch’s business scope later?</strong></p>
+      <p>A branch&#x27;s scope is tied directly to what the parent company is licensed to do at home. Any expansion requires a formal license amendment, which is significantly extensive. If your plans evolve beyond that scope, transitioning to a subsidiary is likely the more practical path.</p>
+      <p><strong>5. Can I register a branch office in Vietnam if my parent company is not from a WTO member country?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -936,7 +901,7 @@ module.exports = [
       </ul>
       <h3>Differences Between A Joint Stock Company (JSC) vs a Limited Liability Company (LLC)</h3>
       <p>A Joint Stock Company and a Limited Liability Company are two distinct business entities with different characteristics that cater to different business needs. While both legal entities are common for foreign companies, it is important to consider the key differences when determining the best legal structure for your business:</p>
-      <p>DifferencesJoint Stock Company (JSC)Limited Liability Company (LLC)</p>
+      <p>Differences | Joint Stock Company (JSC)Limited Liability Company (LLC)</p>
       <p> Legal Structure and Ownership | Defined by its share capital</p>
       <p>Shares are owned by at least 3 shareholders</p>
       <p>No upper limit on shareholders | Can be established with one or more members, but cannot exceed 50 members</p>
@@ -985,14 +950,6 @@ module.exports = [
         <li>Obtain A Company Seal: A traditional mark of authority used to stamp documents for legal confirmation and approval. The company seal can be created at a licensed engraving facility.</li>
         <li>Hold A Board Meeting: Essential to streamline your company’s processes, elect executives, and enact company bylaws for all to follow. Annual meetings are required to be held each year to update everyone on the company’s progress.</li>
       </ul>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Joint Venture in Vietnam: How to Establish and Key Requirements</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>5 in-demand products that are difficult to import into Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1015,8 +972,7 @@ module.exports = [
       <h3>Key Differences Between Local and Foreign-Owned Companies</h3>
       <p>In Vietnam, both local and foreign-owned companies follow the same corporate structures, typically as a Limited Liability Company (LLC) or a Joint Stock Company (JSC). However, ownership percentage determines the regulatory framework they must comply with.</p>
       <p>A company is considered foreign-owned if foreign investors hold at least  51% of its shares, subjecting it to additional licensing and restrictions. A locally owned company, on the other hand, limits foreign shares at 49%, generally resulting in a more simplified compliance process. Here’s a side-by-side comparison of each structure:</p>
-      <p>CriteriaLocal CompanyForeign-Owned Company</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Criteria</th><th>Local Company</th><th>Foreign-Owned Company</th></tr>">
         <tr><td>Ownership Restrictions</td><td>Must be at least 51% Vietnamese-owned.</td><td>Up to 100% foreign ownership in many sectors; excluding regulated industries under the Law on Investment 2020.</td></tr>
       </table>
       <table class="spec-table">
@@ -1086,24 +1042,19 @@ module.exports = [
       <p>Looking to establish a local company in Vietnam? Fill out the form below and we’ll put you in touch with one of our experts in the country!</p>
       <p>##</p>
       <h2>Frequently asked questions</h2>
-      <p>1. What are the minimum capital requirements for local and foreign companies in Vietnam?</p>
+      <p><strong>1. What are the minimum capital requirements for local and foreign companies in Vietnam?</strong></p>
       <p>Foreign-owned companies (FOCs) must demonstrate sufficient financial capacity, especially in sectors like trading, consulting, and services. Additionally, regulated industries such as real estate and finance have specific capital thresholds.</p>
-      <p>TTH Business experts in Vietnam can help you determine the appropriate capital structure for your business based on industry requirements and operational needs.2. Which company structure is best for my business in Vietnam?</p>
+      <p>TTH Business experts in Vietnam can help you determine the appropriate capital structure for your business based on industry requirements and operational needs.</p>
+      <p><strong>2. Which company structure is best for my business in Vietnam?</strong></p>
       <p>A local company is ideal if you want faster market entry, access to restricted sectors, and simpler tax compliance. It allows you to operate in industries where foreign ownership is limited and benefits from fewer legal hurdles.</p>
       <p>On the other hand, a foreign-owned company (FOC) is better if you need full ownership control and the ability to repatriate profits internationally. However, it requires additional licensing, longer approval times, and is restricted from certain industries.</p>
-      <p>If you’re unsure which structure suits your business best, TTH Business can assess your business goals and recommend the best option.3. Are there specific industries where foreign ownership is more common in Vietnam?</p>
+      <p>If you’re unsure which structure suits your business best, TTH Business can assess your business goals and recommend the best option.</p>
+      <p><strong>3. Are there specific industries where foreign ownership is more common in Vietnam?</strong></p>
       <p>Foreign ownership is common in:</p>
-      <p>However, industries like retail, logistics, and real estate have foreign ownership restrictions or require additional permits. Reach out to TTH Business experts for more detailed insights into these regulations.4. How is setting up a foreign-owned company different from setting up a local company in Vietnam?</p>
+      <p>However, industries like retail, logistics, and real estate have foreign ownership restrictions or require additional permits. Reach out to TTH Business experts for more detailed insights into these regulations.</p>
+      <p><strong>4. How is setting up a foreign-owned company different from setting up a local company in Vietnam?</strong></p>
       <p>A foreign-owned company (FOC) requires an Investment Registration Certificate (IRC) and, in some cases, a Trading License or special permits. It is completely restricted from certain industries unless structured as a local company or through special arrangements. The setup process is also more complex and can take several months, depending on the industry.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Audited Financial Statements in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1126,8 +1077,7 @@ module.exports = [
       <h2>Types of Companies in Vietnam</h2>
       <p>Foreign investors primarily use limited liability companies and joint stock companies under the Law on Enterprises 2020, as amended. Both create a separate Vietnamese company and can support full foreign ownership where market access rules permit.</p>
       <p>An overseas business can also enter through a branch, representative office or business cooperation contract. These offer different rights and do not all create a separate legal entity.</p>
-      <p>Company or entry structureOwnershipLiabilityRevenue-generating activitiesBest suited to</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Company or entry structure</th><th>Ownership</th><th>Liability</th><th>Revenue-generating activities</th><th>Best suited to</th></tr>">
         <tr><td>Single-member LLC</td><td>One individual or organization</td><td>Limited liability, subject to capital contribution obligations</td><td>Yes</td><td>A subsidiary with one parent or an individually owned company</td></tr>
       </table>
       <table class="spec-table">
@@ -1194,8 +1144,7 @@ module.exports = [
       <h2>How Foreign Investors Register a Company in Vietnam</h2>
       <p>A newly established foreign-owned company carrying out an investment project typically needs an enterprise registration certificate, which establishes the company, and an investment registration certificate, which records the project.</p>
       <p>The Law on Investment 2025 took effect on 1 March 2026. Decree 96/2026 took effect on 31 March 2026 under Article 111(1), with specified exceptions taking effect later. It provides for two registration sequences:</p>
-      <p>RouteSequenceMain consequence</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Route</th><th>Sequence</th><th>Main consequence</th></tr>">
         <tr><td>Investment registration first</td><td>Obtain the investment certificate, then register the company</td><td>The project approval is in place before incorporation</td></tr>
       </table>
       <table class="spec-table">
@@ -1242,22 +1191,20 @@ module.exports = [
       <p>Contact our Vietnam team to discuss your plans. Fill out the form below, and we will help you identify the structure and registration requirements for your business.</p>
       <h2>Frequently asked questions</h2>
       <p>What Types of Companies Can Foreigners Set Up in Vietnam?</p>
-      <p>Foreign investors commonly establish an LLC or JSC. An overseas company can also open a representative office or a branch where permitted, while investors can cooperate through a business cooperation contract.Can foreigners own 100% of a company in Vietnam?</p>
-      <p>Yes, where the planned activities permit full foreign ownership. Certain sectors impose ownership limits, partner requirements or other market access conditions, so each activity needs to be assessed before registration.Which Structure Suits a Single Foreign Owner?</p>
-      <p>A single-member LLC allows one individual or organization to own the company. It is a common choice for an individually owned business or a subsidiary wholly owned by an overseas parent.Is There a Minimum Capital Requirement in Vietnam?</p>
-      <p>There is no general minimum for an ordinary LLC or JSC. Regulated sectors can impose specific requirements, and the funding must support the proposed business.Do I Need an Investment Certificate Before Registering the Company?</p>
-      <p>Not always. The company-first route allows qualifying foreign investors to incorporate before obtaining the investment certificate, which must then be obtained within 12 months. The company cannot implement its investment project before receiving that certificate. It must also wait until then to add other business lines.Can an LLC Bring in New Investors?</p>
-      <p>Yes. An LLC can admit investors through additional capital contributions or transfers, subject to the relevant procedures. A JSC may be more suitable where the business needs ownership divided into shares, repeated share issues or a future listing.Can I Register a Company Without Visiting Vietnam?</p>
-      <p>Registration can be handled through an authorized representative using properly prepared documents. Banks may still require in-person verification, and the company must maintain at least one legal representative residing in Vietnam.Share thisX / TwitterLinkedInLink copiedAbout the authorSohaib ArshadHead of Marketing</p>
-      <p>Sohaib leads marketing at TTH Business. He writes about the regulatory work our country partners handle across our markets, working closely with the local teams to keep the writing grounded in current practice.More from Sohaib→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Audited Financial Statements in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Financial Statement in Vietnam: What You Need to Know</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>Foreign investors commonly establish an LLC or JSC. An overseas company can also open a representative office or a branch where permitted, while investors can cooperate through a business cooperation contract.</p>
+      <p><strong>Can foreigners own 100% of a company in Vietnam?</strong></p>
+      <p>Yes, where the planned activities permit full foreign ownership. Certain sectors impose ownership limits, partner requirements or other market access conditions, so each activity needs to be assessed before registration.</p>
+      <p><strong>Which Structure Suits a Single Foreign Owner?</strong></p>
+      <p>A single-member LLC allows one individual or organization to own the company.</p>
+      <p><strong>It is a common choice for an individually owned business or a subsidiary wholly owned by an overseas parent. Is There a Minimum Capital Requirement in Vietnam?</strong></p>
+      <p>There is no general minimum for an ordinary LLC or JSC. Regulated sectors can impose specific requirements, and the funding must support the proposed business.</p>
+      <p><strong>Do I Need an Investment Certificate Before Registering the Company?</strong></p>
+      <p>Not always. The company-first route allows qualifying foreign investors to incorporate before obtaining the investment certificate, which must then be obtained within 12 months. The company cannot implement its investment project before receiving that certificate.</p>
+      <p><strong>It must also wait until then to add other business lines. Can an LLC Bring in New Investors?</strong></p>
+      <p>Yes. An LLC can admit investors through additional capital contributions or transfers, subject to the relevant procedures. A JSC may be more suitable where the business needs ownership divided into shares, repeated share issues or a future listing.</p>
+      <p><strong>Can I Register a Company Without Visiting Vietnam?</strong></p>
+      <p>Registration can be handled through an authorized representative using properly prepared documents. Banks may still require in-person verification, and the company must maintain at least one legal representative residing in Vietnam.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1290,8 +1237,7 @@ module.exports = [
       <p>TTH Business helps you determine whether your planned operations allow for full foreign ownership. We’ll also help you navigate key compliance requirements, such as naming a director who is a resident of Vietnam to represent you (if you do not have Vietnamese residency).</p>
       <h3>What is classified as a small business in Vietnam?</h3>
       <p>Small businesses in Vietnam must meet the specific criteria that have been established by the government through Decree 80/2021/ND-CP relating to Small and Medium Enterprises (SMEs). The requirements vary depending on whether your small business is in the primary sector (Agriculture, industry, construction, forestry, fishery) or tertiary sector (services and trade) :</p>
-      <p>Business sectorsPrimaryTertiary</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Business sectors</th><th>Primary</th><th>Tertiary</th></tr>">
         <tr><td>Total employee count</td><td>11 - 100</td><td>11 - 50</td></tr>
       </table>
       <table class="spec-table">
@@ -1367,15 +1313,7 @@ module.exports = [
         <li>We will register your small business and physical or virtual address with the Vietnamese government.</li>
         <li>We will inform you once your company is registered and we can assist you in hiring local talent, as well as with securing local partners, if necessary.</li>
       </ul>
-      <p>If you want to start a small business in Vietnam, contact us today via the form below. One of our local experts will get in touch with you to get you on your way!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Setting Up a Small Business in Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Start Your Accommodation Business in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>If you want to start a small business in Vietnam, contact us today via the form below. One of our local experts will get in touch with you to get you on your way!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1460,18 +1398,14 @@ module.exports = [
       <h2>FAQs on Setting Up A Foreign Company in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign company open multiple branches in different provinces?</p>
-      <p>Yes, a foreign company can establish multiple branches, but each branch requires separate registration with the DPI in its respective province. Each branch must have a local legal representative and comply with local tax and labor requirements.Are there limits on repatriating profits abroad?</p>
-      <p>Foreign companies can freely repatriate profits, dividends, and capital after fulfilling tax obligations. The repatriation process requires documentation such as audited financial statements, tax finalization reports, and proof that all tax liabilities have been paid. Funds are transferred via a designated foreign-invested capital account.Can losses be carried forward for tax purposes?</p>
-      <p>Yes, Vietnam allows companies to carry forward CIT losses for up to 5 consecutive years. These losses can be offset against future taxable profits, but carryback is not permitted.Are licenses transferable between provinces?</p>
-      <p>No, licenses are issued for the specific province where each business or branch is registered, and they are not transferable between provinces. Opening in a new province requires a separate registration and license for that location.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>When to Set Up a Local Company in Vietnam Instead of a Foreign Company</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>Yes, a foreign company can establish multiple branches, but each branch requires separate registration with the DPI in its respective province.</p>
+      <p><strong>Each branch must have a local legal representative and comply with local tax and labor requirements. Are there limits on repatriating profits abroad?</strong></p>
+      <p>Foreign companies can freely repatriate profits, dividends, and capital after fulfilling tax obligations. The repatriation process requires documentation such as audited financial statements, tax finalization reports, and proof that all tax liabilities have been paid.</p>
+      <p><strong>Funds are transferred via a designated foreign-invested capital account. Can losses be carried forward for tax purposes?</strong></p>
+      <p>Yes, Vietnam allows companies to carry forward CIT losses for up to 5 consecutive years.</p>
+      <p><strong>These losses can be offset against future taxable profits, but carryback is not permitted. Are licenses transferable between provinces?</strong></p>
+      <p>No, licenses are issued for the specific province where each business or branch is registered, and they are not transferable between provinces. Opening in a new province requires a separate registration and license for that location.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1573,18 +1507,12 @@ module.exports = [
       <p>Want to set up a company in Vietnam? Contact us via the form below and our local company registration experts will be in touch with you as soon as possible!</p>
       <h2>Frequently asked questions</h2>
       <p>How do I choose the right business lines for my company?</p>
-      <p>Vietnam uses a system of industry codes (VSIC codes) to classify business activities. You should register all business lines you intend to conduct. It&#x27;s important to be specific, as any activity not listed on your license is not permitted. TTH Business can help you define and register the correct business lines for your company.What is the difference between Charter Capital and Total Investment Capital?</p>
-      <p>Charter Capital is the amount of capital the owners commit to contribute to the company. Total Investment Capital can include the charter capital plus other sources like loans. Both must be registered with the licensing authority.How do I transfer capital into Vietnam?</p>
-      <p>After your company is established, you must open a specific "Direct Investment Capital Account" (DICA) in a licensed bank in Vietnam. This special account is used to transfer your investment capital into the country and to transfer profits out later.Share thisX / TwitterLinkedInLink copiedAbout the authorSohaib ArshadHead of Marketing</p>
-      <p>Sohaib leads marketing at TTH Business. He writes about the regulatory work our country partners handle across our markets, working closely with the local teams to keep the writing grounded in current practice.More from Sohaib→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Business Opportunities in Da Nang: Investment and Company Setup</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>How to Start Your Craft Beer Business in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>Vietnam uses a system of industry codes (VSIC codes) to classify business activities. You should register all business lines you intend to conduct. It&#x27;s important to be specific, as any activity not listed on your license is not permitted. TTH Business can help you define and register the correct business lines for your company.</p>
+      <p><strong>What is the difference between Charter Capital and Total Investment Capital?</strong></p>
+      <p>Charter Capital is the amount of capital the owners commit to contribute to the company. Total Investment Capital can include the charter capital plus other sources like loans.</p>
+      <p><strong>Both must be registered with the licensing authority. How do I transfer capital into Vietnam?</strong></p>
+      <p>After your company is established, you must open a specific "Direct Investment Capital Account" (DICA) in a licensed bank in Vietnam. This special account is used to transfer your investment capital into the country and to transfer profits out later.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,

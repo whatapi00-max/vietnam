@@ -392,7 +392,8 @@ a:hover { text-decoration: underline; }
 
 /* --- article tables --- */
 .prose table.spec-table { width: 100%; border-collapse: collapse; margin: 18px 0 26px; font-size: 14.5px; }
-.prose table.spec-table td { border: 1px solid rgba(210,160,81,.22); padding: 10px 14px; color: var(--cream-80); }
+.prose table.spec-table td, .prose table.spec-table th { border: 1px solid rgba(210,160,81,.22); padding: 10px 14px; color: var(--cream-80); text-align: left; }
+.prose table.spec-table th { color: var(--gold); font-weight: 700; background: rgba(210,160,81,.12); }
 .prose table.spec-table tr:first-child td { color: var(--cream); font-weight: 600; background: rgba(210,160,81,.08); }
 
 /* --- faq accordion --- */

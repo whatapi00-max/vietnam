@@ -279,7 +279,7 @@ module.exports = [
   h1: `How to get a long-term visa and a temporary resident card in Vietnam`,
   lead: `Explore long-term visa options in Vietnam and how a Temporary Resident Card (TRC) allows you an extended stay in the country without frequent visa renewals.`,
   body: `
-      <p>Explore long-term visa options in Vietnam and how a Temporary Resident Card (TRC) allows you an extended stay in the country without frequent visa renewals. This guide covers all key requirements and essential considerations for securing the right stay permit in Vietnam.Amira JeffreyUpdated May 9, 2025</p>
+      <p>Explore long-term visa options in Vietnam and how a Temporary Resident Card (TRC) allows you an extended stay in the country without frequent visa renewals. This guide covers all key requirements and essential considerations for securing the right stay permit in Vietnam.</p>
       <p>Thinking of moving to Vietnam? The country offers several long-term visa options, as well as the opportunity to obtain a Temporary Resident Card (TRC) which allows you extended stays without frequent renewals. This guide outlines their key requirements and essential considerations for securing the right stay permit in Vietnam.</p>
       <h2>Do you need a work visa in Vietnam?</h2>
       <p>If you plan to work in Vietnam, you’ll need to obtain a work visa (LD visa). This also applies if you set up a company and want to hire foreign nationals. However, this visa alone doesn’t grant you the legal right to work– you will also need a separate work permit. Keep in mind that both the visa and work permit application will have to be sponsored by the employer.</p>
@@ -300,12 +300,11 @@ module.exports = [
       </ul>
       <h3>Most common Visa Options for Long-Term Residence in Vietnam</h3>
       <p>Due to the variety of visa options, it is important that you properly assess whether you meet the requirements for staying under a specific permit, as well as whether it allows you to conduct your intended activities.. Here’s a comparison of the most common options available for long-term residency in Vietnam:</p>
-      <p>Visa TypeValidityPurposeKey Requirements</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Visa Type</th><th>Validity</th><th>Purpose</th><th>Key Requirements</th></tr>">
         <tr><td>Business Visa (DN)</td><td>Up to 12 months,single and multiple entries.</td><td>For business activities but not direct employment.</td><td>Sponsorship by a Vietnamese company.</td></tr>
       </table>
       <table class="spec-table">
-        <tr><td>Investor Visa (DT)</td><td>Up to 5 years, multiple entry.</td><td>For foreign investors based on their capital contribution.Eligible for a Temporary Residence Card (TRC) except for DT4 visa.</td><td>DT visas are issued by tiers of investment capital to a company in Vietnam:</td></tr>
+        <tr><td>Investor Visa (DT)</td><td>Up to 5 years, multiple entry.</td><td>For foreign investors based on their capital contribution. Eligible for a Temporary Residence Card (TRC) except for DT4 visa.</td><td>DT visas are issued by tiers of investment capital to a company in Vietnam:</td></tr>
       </table>
       <ul>
         <li>DT1 visa: more than VND 100 billion</li>
@@ -314,7 +313,7 @@ module.exports = [
         <li>DT4 visa: Less than VND 3 billion |</li>
       </ul>
       <table class="spec-table">
-        <tr><td>Work Visa (LD)</td><td>Up to 2 years,single and multiple entries.</td><td>For foreigners employed in Vietnam with a valid work permit.Eligible for a TRC.</td><td>Must be sponsored by an employer and requires a work permit.</td></tr>
+        <tr><td>Work Visa (LD)</td><td>Up to 2 years,single and multiple entries.</td><td>For foreigners employed in Vietnam with a valid work permit. Eligible for a TRC.</td><td>Must be sponsored by an employer and requires a work permit.</td></tr>
       </table>
       <table class="spec-table">
         <tr><td>Delegation (NN) Visa</td><td>Up to 3 years,multiple entry.</td><td>For representatives, managers, and employees of foreign NGOs, branches, or representative offices in Vietnam.</td><td>- NN1: For heads of foreign NGOs, representative offices, or branches (investment proof required).- NN2: For heads of commercial branches or rep offices (proof of leadership role required).- NN3: For employees of the above organizations (sponsoring organization’s invitation required).</td></tr>
@@ -345,8 +344,7 @@ module.exports = [
         <li>Are a dependent of a foreign worker or investor (spouses and children).</li>
       </ul>
       <p>The table below outlines the visa types and minimum investment amounts that qualify for a TRC and their corresponding validity periods:</p>
-      <p>Maximum ValidityVisa TypeEligibility Criteria</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Maximum Validity</th><th>Visa Type</th><th>Eligibility Criteria</th></tr>">
         <tr><td>Same duration as the sponsor’s TRC Validity</td><td>Dependent Visa (TT)</td><td>Spouses and children of foreign workers or investors.</td></tr>
       </table>
       <table class="spec-table">
@@ -365,20 +363,15 @@ module.exports = [
       <p>Need to secure a long-term visa or residence card in Vietnam? Reach out via the form below and we’ll connect you with one of our local experts!</p>
       <p>##</p>
       <h2>Frequently asked questions</h2>
-      <p>1. Do foreigners need a work visa in Vietnam?</p>
-      <p>Yes, foreign nationals working in Vietnam must obtain a work visa (LD visa) and a work permit, unless exempt. The work permit is required for legal employment and is issued through employer sponsorship.2. Does registering a company in Vietnam grant me residency?</p>
-      <p>No, registering a company alone does not automatically grant residency. However, foreign investors holding a DT1, DT2, or DT3 visa are eligible to apply for a temporary residence card (TRC). TRCs are also available to holders of a work visa (LD1 or LD2) or a family/dependent visa (TT), allowing them long-term stays in Vietnam.3. What is the Vietnam business e-visa?</p>
-      <p>The Vietnam business e-visa (DN e-visa) is a 30 to 90-day visa issued electronically for business activities, such as attending meetings or exploring investment opportunities. It does not permit formal employment.4. Can I get a Temporary Resident Card (TRC) without a work permit?</p>
-      <p>Only in certain cases. You can apply for a temporary resident card if you are:Share thisX / TwitterLinkedInLink copiedAbout the authorAmira JeffreyContent Writer</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How can business visa holders stay in Vietnam long-term?</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Guide to Vietnam’s Remote Work Visa for Digital Nomads</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Vietnam Trade Agreements and Increasing Openness to Foreign Investment</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p><strong>1. Do foreigners need a work visa in Vietnam?</strong></p>
+      <p>Yes, foreign nationals working in Vietnam must obtain a work visa (LD visa) and a work permit, unless exempt.</p>
+      <p><strong>The work permit is required for legal employment and is issued through employer sponsorship.2. Does registering a company in Vietnam grant me residency?</strong></p>
+      <p>No, registering a company alone does not automatically grant residency. However, foreign investors holding a DT1, DT2, or DT3 visa are eligible to apply for a temporary residence card (TRC). TRCs are also available to holders of a work visa (LD1 or LD2) or a family/dependent visa (TT), allowing them long-term stays in Vietnam.</p>
+      <p><strong>3. What is the Vietnam business e-visa?</strong></p>
+      <p>The Vietnam business e-visa (DN e-visa) is a 30 to 90-day visa issued electronically for business activities, such as attending meetings or exploring investment opportunities.</p>
+      <p><strong>It does not permit formal employment.4. Can I get a Temporary Resident Card (TRC) without a work permit?</strong></p>
+      <p>Only in certain cases. You can apply for a temporary resident card if you are:</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -400,8 +393,7 @@ module.exports = [
       <h2>How Many Public Holidays are in Vietnam?</h2>
       <p>In Vietnam, there are 11 statutory public holidays per year, as mandated by the Labor Code of 2019. These 11 days are fully paid holidays for employees. Please note that for the Lunar New Year and National Day, the Prime Minister typically approves specific "bridge days" or weekend swaps to create longer consecutive breaks for civil servants, which most private companies also follow.</p>
       <p>The breakdown of these 11 days is as follows:</p>
-      <p>Holiday NameDate (Solar Calendar)Duration</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Holiday Name</th><th>Date (Solar Calendar)</th><th>Duration</th></tr>">
         <tr><td>New Year’s Day</td><td>January 1 (Thursday)</td><td>1 Day</td></tr>
       </table>
       <table class="spec-table">
@@ -442,15 +434,7 @@ module.exports = [
         <li>Compliance Assurance: Staying up-to-date with the latest Vietnamese Labor Code changes so you don't have to.</li>
         <li>Onboarding & HR: Handling the entire employment lifecycle of your Vietnamese team, from contract signing to benefits administration.</li>
       </ul>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Types of Companies in Vietnam for Foreign Investors</h3>
-      <p>Sohaib Arshad→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -467,13 +451,12 @@ module.exports = [
   h1: `Vietnam Salary Guide and Average Salary Insights for Employers`,
   lead: `Explore our comprehensive Vietnam salary guide to understand minimum wages, payroll laws, and fair compensation for your employees.`,
   body: `
-      <p>Explore our comprehensive Vietnam salary guide to understand minimum wages, payroll laws, and fair compensation for your employees.Sarah PaulUpdated July 1, 2026</p>
+      <p>Explore our comprehensive Vietnam salary guide to understand minimum wages, payroll laws, and fair compensation for your employees.</p>
       <p>Understanding the average salary in Vietnam allows you to stay competitive when it comes to attracting talent. At the same time, complying with payroll laws and reporting requirements protects your business from penalties and ensures smooth operations.</p>
       <p>In this Vietnam salary guide, we’ll give you a clear overview of the minimum wage, statutory contributions, and compliance essentials for you to understand your responsibilities as an employer in Vietnam.</p>
       <h2>Understanding Vietnam’s Labor and Salary Framework</h2>
       <p>Vietnam applies a region-based minimum wage system, which means that salary requirements vary depending on the location of employment. As an employer planning to hire employees in Vietnam, you must ensure that salaries meet or exceed the applicable minimum wage as stipulated below:</p>
-      <p>RegionCoverageMonthly Minimum Wage (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Coverage</th><th>Monthly Minimum Wage (VND)</th></tr>">
         <tr><td>Region I</td><td>Urban districts of Hanoi and Ho Chi Minh City.</td><td>VND 4,680,000</td></tr>
       </table>
       <table class="spec-table">
@@ -496,8 +479,7 @@ module.exports = [
       <p>It is essential to have a clear understanding of average salary rates when planning to hire in Vietnam. This enables you to remain competitive in attracting and retaining talent, ensuring your compensation packages align with market expectations across industries, regions, and experience levels.</p>
       <p>The following tables provide insight into how salaries in Vietnam vary by industry, region, experience level, and roles, giving you a practical reference point for structuring your salary packages when hiring in Vietnam:</p>
       <h3>A. Average Salary in Vietnam by Industry</h3>
-      <p>IndustryAverage Salary Range (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Industry</th><th>Average Salary Range (VND)</th></tr>">
         <tr><td>Technology and IT</td><td>VND 15,000,000 to VND 30,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -519,8 +501,7 @@ module.exports = [
         <tr><td>Engineering and Construction</td><td>VND 18,000,000 to VND 30,000,000</td></tr>
       </table>
       <h3>B. Average Salary in Vietnam by Region</h3>
-      <p>RegionAverage Salary Range (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Average Salary Range (VND)</th></tr>">
         <tr><td>Ho Chi Minh City</td><td>VND 12,000,000 to VND 25,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -533,8 +514,7 @@ module.exports = [
         <tr><td>Rural Areas</td><td>VND 5,000,000 to VND 8,000,000</td></tr>
       </table>
       <h3>C. Average Salary in Vietnam by Experience Level</h3>
-      <p>Experience LevelAverage Salary Range (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Experience Level</th><th>Average Salary Range (VND)</th></tr>">
         <tr><td>Entry-Level</td><td>VND 7,000,000 to VND 15,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -547,8 +527,7 @@ module.exports = [
         <tr><td>Manager or Executive</td><td>VND 50,000,000 to VND 80,000,000</td></tr>
       </table>
       <h3>D. Average Salary in Vietnam by Role</h3>
-      <p>RoleAverage Salary (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Role</th><th>Average Salary (VND)</th></tr>">
         <tr><td>Software Engineer</td><td>VND 22,700,000</td></tr>
       </table>
       <table class="spec-table">
@@ -628,19 +607,15 @@ module.exports = [
       <h2>FAQs on Average Salary in  Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>Who is considered a tax resident in Vietnam?</p>
-      <p>An individual is a tax resident if they have stayed in Vietnam for 183 days or more within 12 months, or have a permanent residence in Vietnam.What payroll records must employers keep in Vietnam?</p>
-      <p>Employers must maintain detailed payroll records, including contracts, payslips, tax withholdings, and insurance contributions for at least 10 years. These may be inspected during labor or tax audits.Can employers offer stock options or equity to employees in Vietnam?</p>
-      <p>Yes, but stock options and equity-based compensation are less common and more complex. They are generally taxed as personal income at the time of exercise or sale. Employers should seek legal and tax advice before structuring any equity schemes.How is severance pay calculated in Vietnam?</p>
-      <p>Employees with at least 12 months of service who resign or are terminated (not for misconduct) will receive severance pay equal to half a month’s salary for each year of service, based on average earnings from the last six months.How is payroll handled for part-time employees?</p>
-      <p>Part-time employees are entitled to the same benefits and protections as full-time staff, but on a pro-rated basis. Their salary, leave, and contributions are calculated proportionally to their working hours.Share thisX / TwitterLinkedInLink copiedAbout the authorSarah PaulContent WriterMore from Sarah→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Hire Employees in Vietnam</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>An individual is a tax resident if they have stayed in Vietnam for 183 days or more within 12 months, or have a permanent residence in Vietnam.</p>
+      <p><strong>What payroll records must employers keep in Vietnam?</strong></p>
+      <p>Employers must maintain detailed payroll records, including contracts, payslips, tax withholdings, and insurance contributions for at least 10 years.</p>
+      <p><strong>These may be inspected during labor or tax audits. Can employers offer stock options or equity to employees in Vietnam?</strong></p>
+      <p>Yes, but stock options and equity-based compensation are less common and more complex. They are generally taxed as personal income at the time of exercise or sale.</p>
+      <p><strong>Employers should seek legal and tax advice before structuring any equity schemes. How is severance pay calculated in Vietnam?</strong></p>
+      <p>Employees with at least 12 months of service who resign or are terminated (not for misconduct) will receive severance pay equal to half a month’s salary for each year of service, based on average earnings from the last six months.</p>
+      <p><strong>How is payroll handled for part-time employees?</strong></p>
+      <p>Part-time employees are entitled to the same benefits and protections as full-time staff, but on a pro-rated basis. Their salary, leave, and contributions are calculated proportionally to their working hours.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -676,8 +651,7 @@ module.exports = [
       <h3>Vietnam Temporary Residence Card (TRC)</h3>
       <p>A Temporary Residence Card is the preferred long-term visa for Vietnam. It is meant for investors that hold significant ownership in a company in Vietnam. This is defined as owning at least 3 billion VND worth of capital in a company.</p>
       <p>Here is a sample capital table of a company:</p>
-      <p>InvestorOwnership %Ownership value (VND)Visa eligibility</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Investor</th><th>Ownership %Ownership value (VND)</th><th>Visa eligibility</th></tr>">
         <tr><td>Investor A</td><td>20%</td><td>2 billion</td><td>Investor visa</td></tr>
       </table>
       <table class="spec-table">
@@ -699,15 +673,7 @@ module.exports = [
       <p>TTH Business as the employer of record puts your team on our payroll and the employees work for you. You will be billed a monthly service invoice and we take care of the salary disbursements and local HR matters.</p>
       <h3>Hiring foreign employees with the employer of record</h3>
       <p>We have helped many companies from all over the world obtain and retain talents across all industries. As we have many business lines, we already hold a range of work permits and understand the requirements for obtaining work visas and TRCs.</p>
-      <p>The Temporary Residence Cards are typically issued for two years, removing the uncertainty of renewing your visa every three months. Whether you need your experts from overseas in Vietnam, or you need experts in Vietnam for your business overseas. We’ve got you covered! Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to get a long-term visa and a temporary resident card in Vietnam</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Vietnam’s Remote Work Visa for Digital Nomads</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Invest in Vietnam: The Dos and Don&#x27;ts for Foreign Investors</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>The Temporary Residence Cards are typically issued for two years, removing the uncertainty of renewing your visa every three months. Whether you need your experts from overseas in Vietnam, or you need experts in Vietnam for your business overseas. We’ve got you covered! </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -729,8 +695,7 @@ module.exports = [
       <p>Vietnam is one of Asia&#x27;s most attractive places to build a team: a young, fast-growing workforce, deep engineering talent, and costs well below the regional average. The question for a foreign company is rarely whether to hire here, but how to do it legally. There are three routes, and they trade off speed, cost, and risk very differently.</p>
       <p>Setting up your own entity, a foreign-owned company, gives you full control and makes sense once you have a real local operation, but it runs into months of investment and enterprise registration, charter capital, and an ongoing compliance burden before you can put a single person on payroll. Engaging people as independent contractors is fast, but it carries real misclassification risk: if someone works set hours under your direction, Vietnamese authorities will treat them as an employee, and the back-pay and penalties land on you.</p>
       <p>The middle route, and the one most companies start with, is an employer of record. A licensed local company employs your team on your behalf and handles the contracts, payroll, insurance, and tax, while you direct the day-to-day work. You hire compliantly in about a week, with no entity of your own.</p>
-      <p>ContractorsYour own entityEmployer of record</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Contractors</th><th>Your own entity</th><th>Employer of record</th></tr>">
         <tr><td>Setup time</td><td>Immediate</td><td>Months</td><td>About a week</td></tr>
       </table>
       <table class="spec-table">
@@ -740,7 +705,7 @@ module.exports = [
         <tr><td>Upfront cost</td><td>Low, with exposure</td><td>High: capital, licensing</td><td>A flat monthly fee</td></tr>
       </table>
       <table class="spec-table">
-        <tr><td>Best for</td><td>Short, independent projects</td><td>Large or permanent teams</td><td>Hiring now, entity later</td><td>TTH Business is an employer of record in Vietnam. We employ your team under our entity, run payroll and the statutory contributions, and bill you a flat fee, so you can hire without setting up your own company. See how our Vietnam EOR works →02 · The agreement</td></tr>
+        <tr><td>Best for</td><td>Short, independent projects</td><td>Large or permanent teams</td><td>Hiring now, entity later</td><td>TTH Business is an employer of record in Vietnam. We employ your team under our entity, run payroll and the statutory contributions, and bill you a flat fee, so you can hire without setting up your own company. 02 · The agreement</td></tr>
       </table>
       <h2>Employment contracts in Vietnam</h2>
       <p>Every employee in Vietnam must have a written employment contract, signed before they start, in Vietnamese (a bilingual version is fine alongside it). The Labor Code 2019 recognizes two types, and which one you use shapes how the relationship can end later.</p>
@@ -751,8 +716,7 @@ module.exports = [
       </ul>
       <h3>Probation</h3>
       <p>Probation is agreed separately or written into the contract, and the maximum length depends on the role:</p>
-      <p>RoleMaximum probation</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Role</th><th>Maximum probation</th></tr>">
         <tr><td>Enterprise managers</td><td>180 days</td></tr>
       </table>
       <table class="spec-table">
@@ -771,8 +735,7 @@ module.exports = [
       <p>Overtime is voluntary and capped. An employee may work no more than 40 overtime hours in a month and 200 in a year, rising to 300 a year only in specific industries and with the right notifications. Going over these limits is a violation, not a gray area, so for a team that regularly runs long, the answer is more headcount, not more overtime.</p>
       <h3>Overtime pay rates</h3>
       <p>Overtime is paid as a multiple of the normal hourly wage, and the multiple depends on when the work happens:</p>
-      <p>When the overtime fallsRate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>When the overtime falls</th><th>Rate</th></tr>">
         <tr><td>A normal working day</td><td>At least 150%</td></tr>
       </table>
       <table class="spec-table">
@@ -797,8 +760,7 @@ module.exports = [
       <p>Leave grows with tenure: one extra day for every five years of continuous service with the same employer. Someone with under a year of service accrues leave pro rata. Carry-over is possible by agreement, but it is limited, so leave is meant to be taken within the year rather than banked indefinitely.</p>
       <h3>Public holidays</h3>
       <p>There are 11 paid public holidays a year under Article 112. The Tet (Lunar New Year) holiday is the centrepiece at five days, and the government often adds bridge days by decree, so the practical Tet shutdown is usually longer than the statutory count.</p>
-      <p>HolidayDays</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Holiday</th><th>Days</th></tr>">
         <tr><td>New Year&#x27;s Day (1 January)</td><td>1</td></tr>
       </table>
       <table class="spec-table">
@@ -819,8 +781,7 @@ module.exports = [
       <p>If a holiday falls on an employee&#x27;s weekly rest day, they get a day off in lieu. An employee who works a public holiday is paid at least 300% for the hours worked, on top of their normal holiday pay.</p>
       <h3>Sick leave</h3>
       <p>Sick leave is funded by the Social Insurance fund, not the employer, provided the employee is insured and submits a medical certificate. The annual entitlement depends on how long they have contributed:</p>
-      <p>Social insurance contributionsPaid sick days per year</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Social insurance contributions</th><th>Paid sick days per year</th></tr>">
         <tr><td>Under 15 years</td><td>30 days</td></tr>
       </table>
       <table class="spec-table">
@@ -837,12 +798,11 @@ module.exports = [
         <li>Marriage: 3 paid days for the employee&#x27;s own marriage, 1 day for a child&#x27;s marriage.</li>
         <li>Bereavement: 3 paid days on the death of a parent, parent-in-law, spouse, or child.</li>
         <li>Menstrual leave: female employees may take 30 minutes off a day, for at least three days a month, on full pay.</li>
-        <li>Unpaid leave is available by agreement; the Code sets no maximum, and social-insurance contributions pause during it.Tracking accruals, day-in-lieu, and the split between employer-paid and insurance-paid leave is where Vietnamese payroll gets fiddly. As your employer of record, TTH Business administers all of it. See our Vietnam EOR →05 · Pay</li>
+        <li>Unpaid leave is available by agreement; the Code sets no maximum, and social-insurance contributions pause during it. Tracking accruals, day-in-lieu, and the split between employer-paid and insurance-paid leave is where Vietnamese payroll gets fiddly. As your employer of record, TTH Business administers all of it. 05 · Pay</li>
       </ul>
       <h2>Salaries, bonuses and 13th-month pay in Vietnam</h2>
       <p>Salaries are paid monthly, in Vietnamese dong, and must meet the regional minimum wage for where the employee works. Vietnam sets four regional minimums, with the highest in the major cities. The figures below took effect on 1 January 2026 under Decree 293/2025.</p>
-      <p>RegionWhereMonthly minimum</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Where</th><th>Monthly minimum</th></tr>">
         <tr><td>Region I</td><td>Hanoi and Ho Chi Minh City urban districts</td><td>VND 5,310,000</td></tr>
       </table>
       <table class="spec-table">
@@ -861,8 +821,7 @@ module.exports = [
       <p>Two things come out of every payroll in Vietnam: the social-insurance contributions, split between employer and employee, and personal income tax, withheld from the employee. The employer also pays a trade-union contribution.</p>
       <h3>Social, health, and unemployment insurance</h3>
       <p>Three compulsory funds, plus the trade-union fee, make up the contribution structure for a Vietnamese employee:</p>
-      <p>ContributionEmployerEmployee</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Contribution</th><th>Employer</th><th>Employee</th></tr>">
         <tr><td>Social insurance</td><td>17.5%</td><td>8%</td></tr>
       </table>
       <table class="spec-table">
@@ -884,8 +843,7 @@ module.exports = [
       <p>Vietnam is not an at-will country. An employer can only end a contract on grounds the Labor Code allows, such as the employee repeatedly failing to perform, a genuine restructuring or redundancy, or the contract reaching its term. Dismiss someone outside those grounds or without the right process, and you are exposed to a reinstatement order and back pay.</p>
       <h3>Notice periods</h3>
       <p>When a contract is ended lawfully by either side, statutory notice applies:</p>
-      <p>Contract typeNotice</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Contract type</th><th>Notice</th></tr>">
         <tr><td>Indefinite-term</td><td>At least 45 days</td></tr>
       </table>
       <table class="spec-table">
@@ -897,7 +855,7 @@ module.exports = [
       <h3>Severance and job-loss allowances</h3>
       <p>An employee who leaves after at least 12 months of regular service is generally entitled to severance pay equal to half a month of salary for each year of service, less any period covered by unemployment insurance. Where the termination is due to a restructuring, technology change, or economic difficulty, a higher "job-loss" allowance applies instead: at least one month of salary per year of service, with a two-month minimum. The salary used is the average of the six months before the end. Severance does not apply on termination for serious misconduct, and the calculation is run through final payroll alongside any outstanding leave.</p>
       <h3>Final settlement and documents</h3>
-      <p>On the last working day, the employer settles the final salary, accrued and unused leave, any 13th-month or bonus owed, and severance. The employer also returns the social-insurance book, deregisters the employee from the three insurance funds, and issues a labor-contract termination decision. Social insurance entitlements (including any pending unemployment benefit) follow the employee to their next employer.Terminations in Vietnam are where small process errors cause big liabilities. As your employer of record, TTH Business runs the notice, the documentation, and the final calculations, so the separation lands cleanly. See our Vietnam EOR →Common questions</p>
+      <p>On the last working day, the employer settles the final salary, accrued and unused leave, any 13th-month or bonus owed, and severance. The employer also returns the social-insurance book, deregisters the employee from the three insurance funds, and issues a labor-contract termination decision. Social insurance entitlements (including any pending unemployment benefit) follow the employee to their next employer. Terminations in Vietnam are where small process errors cause big liabilities. As your employer of record, TTH Business runs the notice, the documentation, and the final calculations, so the separation lands cleanly.</p>
       <h2>Hiring in Vietnam: FAQs</h2>
       <p>The questions companies most often ask before putting their first Vietnamese employee on payroll.</p>
       <h3>Do I need a local company to hire someone in Vietnam?</h3>
@@ -923,9 +881,10 @@ module.exports = [
       <p>Contractors are paid for outputs and carry their own taxes; employees are paid for time, with the employer covering social insurance, health insurance, unemployment insurance, the trade-union fee, and statutory leave. Authorities are increasingly strict about misclassification, and &#x27;I called them a contractor&#x27; is not a defense when the working pattern looks like employment. An EOR puts the relationship on the right side of that line from day one.</p>
       <h3>How long does it take to onboard someone in Vietnam through an EOR?</h3>
       <p>+</p>
-      <p>When you already have your candidate, about a week, covering the contract, social-insurance registration, and start date. If you also want us to recruit the person, add roughly two weeks at the front for sourcing and interviews. Either way, it is far faster than the months a foreign-owned company needs before it can legally employ anyone.Hiring in Vietnam?</p>
+      <p>When you already have your candidate, about a week, covering the contract, social-insurance registration, and start date. If you also want us to recruit the person, add roughly two weeks at the front for sourcing and interviews.</p>
+      <p><strong>Either way, it is far faster than the months a foreign-owned company needs before it can legally employ anyone. Hiring in Vietnam?</strong></p>
       <h2>Talk to our Ho Chi Minh City team</h2>
-      <p>A free, no-obligation call: thirty minutes with our Ho Chi Minh City team to scope the role, model the cost on real numbers, and map a realistic start date for your first hire.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>A free, no-obligation call: thirty minutes with our Ho Chi Minh City team to scope the role, model the cost on real numbers, and map a realistic start date for your first hire. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
       `,
   ctaH2: `Need help with this in Vietnam?`,
@@ -1008,15 +967,7 @@ module.exports = [
       <p>Through our employer of record service, TTH Business can provide desks and meeting rooms for your remote teams in Vietnam. We can also facilitate the purchase of necessary tools and equipment for your employees in Vietnam.</p>
       <p>Start hiring remote workers in Vietnam with TTH Business. Fill out the form below or send us an email at vietnam@TTH Business.com. Our recruitment experts will gladly assist you in finding the best candidates in Vietnam.</p>
       <p>Source:</p>
-      <p>DataReportalShare thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Hire Employees in Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Guide to Vietnam’s Remote Work Visa for Digital Nomads</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Joint-Stock Company In Vietnam: How To Establish</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>DataReportal</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,

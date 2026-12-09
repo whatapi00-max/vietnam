@@ -1,17 +1,17 @@
 // Detailed licensed sections injected into pages/articles. Regenerate with node expand-all.js
 module.exports = {
   "company-formation-vietnam": `<section class="section"><div class="wrap"><div class="prose">
-      <p>We’ve helped 11,700+ companies set up and operate across emerging markets, including:Linköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsLinköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsBefore you start</p>
+      
       <h2>What to decide before anything is filed</h2>
-      <p>The choices made before the first dossier is filed determine how smoothly the rest goes. Make them deliberately.Decision 01</p>
+      <p>The choices made before the first dossier is filed determine how smoothly the rest goes. Make them deliberately.</p>
       <h3>Your sector and market access</h3>
-      <p>Vietnam runs a negative-list regime: most activities are fully open to foreign ownership, while the conditional list carries ownership caps, joint-venture requirements, or extra approvals. Where your exact business lines sit on that list shapes the entire setup, including whether sub-licenses follow.How market access gets checked →Decision 02</p>
+      <p>Vietnam runs a negative-list regime: most activities are fully open to foreign ownership, while the conditional list carries ownership caps, joint-venture requirements, or extra approvals. Where your exact business lines sit on that list shapes the entire setup, including whether sub-licenses follow. How market access gets checked </p>
       <h3>The charter capital figure</h3>
-      <p>There is no statutory minimum, but the licensing authority assesses whether the capital is sufficient for the registered project, and the full amount must arrive within 90 days of incorporation. Too low invites rejection and weak credibility; too high locks in money. The number is a judgment call.How the figure gets set →Decision 03</p>
+      <p>There is no statutory minimum, but the licensing authority assesses whether the capital is sufficient for the registered project, and the full amount must arrive within 90 days of incorporation. Too low invites rejection and weak credibility; too high locks in money. The number is a judgment call.</p>
       <h3>The legal representative</h3>
-      <p>At least one legal representative must reside in Vietnam, holding broad authority to bind the company. Who takes the role, a relocating founder, a trusted hire, or an arranged appointment, and how their authority is scoped in the charter, is a control decision as much as a compliance one.How the role gets scoped →Decision 04</p>
+      <p>At least one legal representative must reside in Vietnam, holding broad authority to bind the company. Who takes the role, a relocating founder, a trusted hire, or an arranged appointment, and how their authority is scoped in the charter, is a control decision as much as a compliance one.</p>
       <h3>Location and address</h3>
-      <p>The province determines your licensing authority, and the address type follows the activity: a serviced office works for services and consulting, while manufacturing, retail, and F&B need real premises with proper documents. Vietnam&#x27;s 2025 provincial mergers also redrew the administrative map, so older address guidance may be stale.How the address gets settled →</p>
+      <p>The province determines your licensing authority, and the address type follows the activity: a serviced office works for services and consulting, while manufacturing, retail, and F&B need real premises with proper documents. Vietnam&#x27;s 2025 provincial mergers also redrew the administrative map, so older address guidance may be stale. How the address gets settled</p>
       <h2>Key requirements when setting up a company in Vietnam</h2>
       <p>What the law requires of a foreign-invested company. If you can tick these six, you can incorporate.</p>
       <ul>
@@ -20,37 +20,37 @@ module.exports = {
         <li>A registered address in Vietnam. A serviced office works for service businesses; manufacturing, retail, and F&B need real premises with lease documents the authorities will verify.</li>
         <li>Charter capital sufficient for the project. No statutory minimum in most sectors, but the licensing authority assesses adequacy, and the full amount must be contributed within 90 days of the ERC.</li>
         <li>An activity that clears market access. Most sectors are fully open; conditional sectors carry ownership caps or conditions that must be met at registration.</li>
-        <li>Legalized investor documents. Corporate investors need their certificate of incorporation and financials notarized and legalized in the home country; individuals need passports and proof of funds.The process</li>
+        <li>Legalized investor documents. Corporate investors need their certificate of incorporation and financials notarized and legalized in the home country; individuals need passports and proof of funds. The process</li>
       </ul>
       <h2>Steps to register a company in Vietnam</h2>
-      <p>Below are the steps to set up a company in Vietnam as a foreign investor, in the order they happen. For each one you will find what to prepare, what it costs, how long it takes, and the mistakes we see most often, so you can plan the whole project before you start it.1</p>
+      <p>Below are the steps to set up a company in Vietnam as a foreign investor, in the order they happen. For each one you will find what to prepare, what it costs, how long it takes, and the mistakes we see most often, so you can plan the whole project before you start it.</p>
       <h3>Check market access for your sector</h3>
       <p>Vietnam treats foreign investment through a negative list: unless your activity appears among the conditional sectors, you have the same market access as a Vietnamese investor, including 100% ownership. The conditional list carries ownership caps, joint-venture requirements, or experience conditions, drawn from Vietnam&#x27;s WTO commitments and free trade agreements, and it is checked against your exact registered business lines rather than your industry in general.</p>
       <p>The check also surfaces what comes after incorporation: retail distribution carries its own trading license, education, logistics, and fintech carry sectoral approvals, and manufacturing brings environmental and facility requirements. Knowing the full license path before filing is the difference between a four-week setup and a stalled one.</p>
-      <p>We map your planned activities against the current market access conditions, confirm the ownership position, and lay out every approval the project will need, in order, before anything is filed.Common pitfallRegistering broad business lines "to keep options open." Every conditional line in the registration invites scrutiny, conditions, and sometimes ownership caps that wouldn&#x27;t otherwise apply. Register what the company will do, structured cleanly; add lines later when they become real.2</p>
+      <p>We map your planned activities against the current market access conditions, confirm the ownership position, and lay out every approval the project will need, in order, before anything is filed.<strong>Common pitfall:</strong> Registering broad business lines "to keep options open." Every conditional line in the registration invites scrutiny, conditions, and sometimes ownership caps that wouldn&#x27;t otherwise apply. Register what the company will do, structured cleanly; add lines later when they become real.</p>
       <h3>Structure the company, capital, and legal representative</h3>
       <p>Most foreign investors register a limited liability company: a single-member LLC for one investor, multi-member for up to fifty, with a joint stock company reserved for structures that genuinely need shares and many investors. At least one legal representative must reside in Vietnam, holding the authority to sign for the company; a relocating founder can take the role, and how it&#x27;s scoped in the charter is a real control decision.</p>
       <p>The charter capital has no statutory minimum in most sectors, and that is exactly why it needs judgment. The licensing authority assesses whether the figure is sufficient for the registered project, banks and counterparties read it as a substance signal, and the full amount must arrive in Vietnam within 90 days of incorporation. Most service companies register somewhere between USD 10,000 and USD 50,000; capital-heavier projects register what their plan actually needs. The figure also feeds the investment project totals on the IRC, so it gets set once, deliberately.</p>
-      <p>Corporate investors prepare their home-country documents now: certificate of incorporation, financial statements, and authorizations, notarized and legalized, since the legalization chain is the slowest document on the critical path.Common pitfallRegistering a token charter capital to minimize commitment. The authority queries whether it can fund the project, the bank reads it as a shell signal, and raising capital later means amending the IRC, the ERC, and the charter, which costs more than registering the right figure at the start.3</p>
+      <p>Corporate investors prepare their home-country documents now: certificate of incorporation, financial statements, and authorizations, notarized and legalized, since the legalization chain is the slowest document on the critical path.<strong>Common pitfall:</strong> Registering a token charter capital to minimize commitment. The authority queries whether it can fund the project, the bank reads it as a shell signal, and raising capital later means amending the IRC, the ERC, and the charter, which costs more than registering the right figure at the start.</p>
       <h3>Obtain the Investment Registration Certificate (IRC)</h3>
       <p>The IRC registers the investment project itself: objectives, total investment capital, the contribution schedule, location, and timeline, filed with the provincial Department of Finance (which absorbed the former Department of Planning and Investment in Vietnam&#x27;s 2025 government restructuring). The statutory processing time is about 15 working days from a complete dossier.</p>
-      <p>The phrase that matters is "complete dossier." The most common delay in a Vietnamese setup is the clarification round: an officer querying the business scope, the capital adequacy, or the project explanation, each round adding five to ten working days. A submission drafted to anticipate those questions is worth more than a fast one. Worth knowing: since the Law on Investment 2025 took effect on 1 March 2026, investors can also establish the enterprise first and complete the investment registration after, a sequencing choice we weigh case by case.Common pitfallTreating the IRC as a formality and the project description as boilerplate. The IRC fixes the project&#x27;s legal frame: its capital, scope, and schedule. Sloppy numbers here mean amendments later, and every later license and report gets checked against what this document says.4</p>
+      <p>The phrase that matters is "complete dossier." The most common delay in a Vietnamese setup is the clarification round: an officer querying the business scope, the capital adequacy, or the project explanation, each round adding five to ten working days. A submission drafted to anticipate those questions is worth more than a fast one. Worth knowing: since the Law on Investment 2025 took effect on 1 March 2026, investors can also establish the enterprise first and complete the investment registration after, a sequencing choice we weigh case by case.<strong>Common pitfall:</strong> Treating the IRC as a formality and the project description as boilerplate. The IRC fixes the project&#x27;s legal frame: its capital, scope, and schedule. Sloppy numbers here mean amendments later, and every later license and report gets checked against what this document says.</p>
       <h3>Obtain the Enterprise Registration Certificate (ERC)</h3>
       <p>The ERC creates the legal entity: company name, registered office, legal representative, charter capital, and business lines, issued by the Business Registration Office under the framework Decree 168/2025 digitalized from July 2025. Submissions now run through Vietnam&#x27;s e-identification system, and the certificate carries the company&#x27;s tax ID, so there is no separate tax registration application.</p>
-      <p>With the ERC in hand, the company exists: the seal is made and self-managed (no police registration anymore), the incorporation is publicly announced within 30 days, and the 90-day clock on the capital contribution starts running from this date.Common pitfallChoosing a company name without checking the register and the trademark database together. The Business Registration Office checks name conflicts on its register; it does not protect you from a trademark dispute later. Both get searched before the name goes on the dossier.5</p>
+      <p>With the ERC in hand, the company exists: the seal is made and self-managed (no police registration anymore), the incorporation is publicly announced within 30 days, and the 90-day clock on the capital contribution starts running from this date.<strong>Common pitfall:</strong> Choosing a company name without checking the register and the trademark database together. The Business Registration Office checks name conflicts on its register; it does not protect you from a trademark dispute later. Both get searched before the name goes on the dossier.</p>
       <h3>Complete the post-licensing setup</h3>
       <p>Between the certificates and actual operations sits a layer of setup that decides how smoothly the company runs. The digital signature token comes first, since nearly every filing is electronic. E-invoicing is mandatory in Vietnam, so the company registers with the tax authority&#x27;s e-invoice system before issuing its first invoice. The bank accounts follow: a current account for operations and the direct investment capital account (DICA) that all capital, and later all profit repatriation, must flow through.</p>
-      <p>Then the sub-licenses your activity carries: retail and distribution need the trading license, food businesses their safety certifications, and conditional sectors their approvals. For consumer products, our Vietnam product registration service covers the declarations and registrations goods need before they can sell.What gets set up</p>
+      <p>Then the sub-licenses your activity carries: retail and distribution need the trading license, food businesses their safety certifications, and conditional sectors their approvals. For consumer products, our Vietnam product registration service covers the declarations and registrations goods need before they can sell. What gets set up</p>
       <ul>
         <li>Digital signature token for electronic filings</li>
         <li>E-invoice registration with the tax authority, mandatory before the first invoice</li>
         <li>Operating account and the direct investment capital account (DICA)</li>
         <li>Trading license for retail and distribution, where the activity needs it</li>
-        <li>Sector sub-licenses and product registrations, per your business linesCommon pitfallIssuing the first invoice before the e-invoice registration is active. Vietnamese invoices are validated through the tax authority&#x27;s system, an invoice outside it is not a valid invoice, and customers&#x27; accountants will reject it. The registration takes days, and cleaning up invalid invoices takes much longer.6</li>
+        <li>Sector sub-licenses and product registrations, per your business lines<strong>Common pitfall:</strong> Issuing the first invoice before the e-invoice registration is active. Vietnamese invoices are validated through the tax authority&#x27;s system, an invoice outside it is not a valid invoice, and customers&#x27; accountants will reject it. The registration takes days, and cleaning up invalid invoices takes much longer.</li>
       </ul>
       <h3>Contribute the charter capital within 90 days</h3>
       <p>The full charter capital must arrive through the DICA within 90 days of the ERC. The deadline is statutory and the consequences of missing it are real: the company must reduce its registered capital to what was actually contributed, with penalties, an amendment cascade through the IRC and ERC, and a credibility mark that follows the company into bank reviews and license applications.</p>
-      <p>The wire itself needs care: the remitting account should belong to the registered investor, the amount should match the registration, and the bank&#x27;s paperwork should record it as capital contribution, since that record is what later supports profit repatriation. We coordinate the transfer with the bank so the money lands correctly the first time.Common pitfallWiring capital from a third party, a personal account when the investor is a company, or a related entity "for convenience." The contribution must come from the registered investor, and a mismatched remitter creates a problem that surfaces years later, when profits need to leave Vietnam through the same documented channel.7</p>
+      <p>The wire itself needs care: the remitting account should belong to the registered investor, the amount should match the registration, and the bank&#x27;s paperwork should record it as capital contribution, since that record is what later supports profit repatriation. We coordinate the transfer with the bank so the money lands correctly the first time.<strong>Common pitfall:</strong> Wiring capital from a third party, a personal account when the investor is a company, or a related entity "for convenience." The contribution must come from the registered investor, and a mismatched remitter creates a problem that surfaces years later, when profits need to leave Vietnam through the same documented channel.</p>
       <h3>Activate the company&#x27;s compliance</h3>
       <p>Vietnam audits every foreign-invested enterprise: annual audited financial statements are mandatory regardless of size or activity, filed alongside the corporate tax finalization. The good news is that the compliance bill got lighter in 2026: the annual business license tax was abolished from 1 January 2026, and the new corporate income tax law brought reduced rates for small enterprises, though the preferential rates exclude subsidiaries of larger groups, so most FDI subsidiaries plan around the standard 20%.What needs to be set up</p>
       <ul>
@@ -61,7 +61,7 @@ module.exports = {
         <li>Social and health insurance registration with the first hire, including foreign employees</li>
         <li>Work permits for foreign staff and working founders, sponsored by the company</li>
       </ul>
-      <p>Our Vietnam accounting service then runs the recurring cycle: bookkeeping, the filings, the audit, and the investment reports, handled by the same team that set the company up.Common pitfallRunning the first year on "we&#x27;ll sort the books at audit time." Vietnamese accounting runs on its own standards, in Vietnamese, with e-invoices validated in real time, and reconstructing a year of records backwards costs several times more than running the books properly from the start. The system gets set up in month one.</p>
+      <p>Our Vietnam accounting service then runs the recurring cycle: bookkeeping, the filings, the audit, and the investment reports, handled by the same team that set the company up.<strong>Common pitfall:</strong> Running the first year on "we&#x27;ll sort the books at audit time." Vietnamese accounting runs on its own standards, in Vietnamese, with e-invoices validated in real time, and reconstructing a year of records backwards costs several times more than running the books properly from the start. The system gets set up in month one.</p>
       <h3>Map your Vietnamese setup in one call</h3>
       <h2>Documents required to register a company in Vietnam</h2>
       <p>Everything the incorporation needs, split into what you gather and what gets prepared and filed for you. Run through it before kickoff.</p>
@@ -87,15 +87,15 @@ module.exports = {
         <li>Compliance calendarAudit, tax, and investment reporting dates for the first two yearsThe timeline</li>
       </ul>
       <h2>Vietnam company registration timeline</h2>
-      <p>The IRC sets the pace at around 15 working days, with the ERC following inside a week. Plan four to eight weeks to a fully operational company, with the 90-day capital window running in parallel from incorporation.Incorporation (IRC + ERC)Banking and capital contributionSetup and compliance (parallel)After incorporation</p>
+      <p>The IRC sets the pace at around 15 working days, with the ERC following inside a week. Plan four to eight weeks to a fully operational company, with the 90-day capital window running in parallel from incorporation. Incorporation (IRC + ERC)Banking and capital contributionSetup and compliance (parallel)After incorporation</p>
       <h2>What comes next</h2>
       <p>Registration is the start of the relationship between your company and the Vietnamese system. Three areas need attention in the first year.</p>
       <h3>Accounting & tax</h3>
-      <p>Vietnamese accounting standards, the filing cycle, the mandatory FDI audit, and the investment reports, handled by the same team.See details →</p>
+      <p>Vietnamese accounting standards, the filing cycle, the mandatory FDI audit, and the investment reports, handled by the same team. See details</p>
       <h3>Bookkeeping</h3>
-      <p>Books kept current in the Vietnamese system from month one, with e-invoices flowing correctly from day one.See details →</p>
+      <p>Books kept current in the Vietnamese system from month one, with e-invoices flowing correctly from day one. See details</p>
       <h3>Product registration</h3>
-      <p>The declarations and registrations food, cosmetics, devices, and consumer goods need before they can legally sell in Vietnam.See details →Common questions</p>
+      <p>The declarations and registrations food, cosmetics, devices, and consumer goods need before they can legally sell in Vietnam.</p>
       <h2>Vietnam company registration FAQs</h2>
       <p>Specific questions about setting up a foreign-invested company.</p>
       <h3>How long does it actually take to register a company in Vietnam?</h3>
@@ -132,9 +132,10 @@ module.exports = {
       <p>Corporate income tax at the standard 20%, VAT (commonly 10%, with reduced rates in force at times), and withholding obligations on salaries and certain payments. The 2025 tax law introduced 15% and 17% rates for small enterprises, but they exclude subsidiaries of larger groups, so most FDI subsidiaries plan around 20%. A three-year CIT exemption for newly registered SMEs also arrived in 2025; whether a foreign-invested company qualifies depends on conditions we confirm case by case. The annual business license tax is gone as of 2026.</p>
       <h3>Can I work in my own company?</h3>
       <p>+</p>
-      <p>With a work permit, sponsored by your own company, and investors holding qualifying capital levels can be exempt from the permit while still needing the right residence status. Either way, the company supports your temporary residence card, and the immigration position is planned alongside the structure rather than after it.Setting up in Vietnam?</p>
+      <p>With a work permit, sponsored by your own company, and investors holding qualifying capital levels can be exempt from the permit while still needing the right residence status. Either way, the company supports your temporary residence card, and the immigration position is planned alongside the structure rather than after it.</p>
+      <p><strong>Setting up in Vietnam?</strong></p>
       <h2>Talk to our Vietnam team</h2>
-      <p>A free, no-obligation consultation: thirty minutes with our Vietnam team to confirm your market access position, the right charter capital for your project, and a realistic timeline.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>A free, no-obligation consultation: thirty minutes with our Vietnam team to confirm your market access position, the right charter capital for your project, and a realistic timeline. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "market-entry-vietnam": `<section class="section"><div class="wrap"><div class="prose">
@@ -236,20 +237,15 @@ module.exports = {
       <p>Contact our local experts in Vietnam for a free consultation by filling out the form below!</p>
       <h2>Frequently asked questions</h2>
       <p>How long does it take to obtain the Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC)?</p>
-      <p>The processing time to obtain an IRC in Vietnam is about 15 to 45 working days from the date of submitting a complete application. This timeline can extend longer for projects involving sensitive sectors, complex regulatory requirements, or special investment approvals. Once the IRC is granted, an ERC can be obtained within 3 to 5 working days upon submission of all required documents.Can a foreigner act as a legal representative of a company registered in Vietnam? Are there residency requirements?</p>
-      <p>A foreigner can act as a legal representative of a company in Vietnam, but they must have a valid visa or temporary residence card and hold a work permit. The legal representative bears the highest legal responsibility for the company&#x27;s compliance with Vietnamese laws. If the representative is absent from Vietnam for more than 30 days, written authorization must be given to a resident to act temporarily on their behalf.Is it mandatory to have a physical office address for a foreign-owned business in Vietnam?</p>
-      <p>If you are operating a business that requires a tangible address such as in manufacturing, retail, distribution or hospitality, it is critical to have a physical address. Usually a lease or ownership documentation is required in order for you to register your business. On the other hand, service-based businesses can register a virtual office instead.Can profits be repatriated freely by foreign investors from their Vietnam business?</p>
+      <p>The processing time to obtain an IRC in Vietnam is about 15 to 45 working days from the date of submitting a complete application. This timeline can extend longer for projects involving sensitive sectors, complex regulatory requirements, or special investment approvals. Once the IRC is granted, an ERC can be obtained within 3 to 5 working days upon submission of all required documents.</p>
+      <p><strong>Can a foreigner act as a legal representative of a company registered in Vietnam? Are there residency requirements?</strong></p>
+      <p>A foreigner can act as a legal representative of a company in Vietnam, but they must have a valid visa or temporary residence card and hold a work permit. The legal representative bears the highest legal responsibility for the company&#x27;s compliance with Vietnamese laws. If the representative is absent from Vietnam for more than 30 days, written authorization must be given to a resident to act temporarily on their behalf.</p>
+      <p><strong>Is it mandatory to have a physical office address for a foreign-owned business in Vietnam?</strong></p>
+      <p>If you are operating a business that requires a tangible address such as in manufacturing, retail, distribution or hospitality, it is critical to have a physical address. Usually a lease or ownership documentation is required in order for you to register your business. On the other hand, service-based businesses can register a virtual office instead.</p>
+      <p><strong>Can profits be repatriated freely by foreign investors from their Vietnam business?</strong></p>
       <p>If you are repatriating profits from Vietnam, you must notify the local tax authorities at least 7 days before the transfer (provided that there’s no pending tax liabilities). The repatriation process generally occurs once per fiscal year after completing your financial statements and tax finalization declarations.</p>
-      <p>You need to make sure that all tax and financial obligations (e.g. Corporate Income taxes, VAT, etc.) are settled before you repatriate your profits. Transfers of profits must be done through authorized commercial banks using designated investment capital accounts.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Buying Property in Vietnam As a Foreigner</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Setting up a Vietnam Representative Office</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>You need to make sure that all tax and financial obligations (e.g. Corporate Income taxes, VAT, etc.) are settled before you repatriate your profits. Transfers of profits must be done through authorized commercial banks using designated investment capital accounts.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -292,8 +288,7 @@ module.exports = {
       <h2>Corporate compliance in Vietnam throughout the year</h2>
       <h3>Overview of Vietnamese compliance reporting deadlines</h3>
       <p>You must ensure corporate compliance for your operations throughout the year in Vietnam. Several types of reports and submissions are required from companies, and deadlines can vary depending on whether they relate to annual, bi-annual, quarterly, or monthly submissions. Below, you will find a complete overview of the typical submissions required for businesses in Vietnam:</p>
-      <p>Compliance intervalType of tax/reportDeclaration and payment deadline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Compliance interval</th><th>Type of tax/report</th><th>Declaration and payment deadline</th></tr>">
         <tr><td>Quarterly compliance</td><td>VAT</td><td>30th day of the following quarter</td></tr>
       </table>
       <table class="spec-table">
@@ -335,15 +330,7 @@ module.exports = {
       <p>This is also important for business licenses. If you plan to start providing a new service or selling a new product throughout the year, you will need to apply for the corresponding permit within 10 days.</p>
       <h3>Consequences of non-compliance</h3>
       <p>Failure to comply with tax submission and payment requirements can result in severe consequences for your company, such as fines which will be calculated based on the number of late days. Ignoring these fines and avoiding reporting claims may result in government bodies annulling a company's license and restricting any future operations by that entity.</p>
-      <p>TTH Business’s team of advisors is experienced with corporate compliance in Vietnam and can assist you with ensuring compliance through accurate and timely reporting. If you are interested in partnering with us to navigate the intricacies of tax and payroll through our comprehensive corporate compliance service, contact us via the form below!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Corporate Income Tax for Vietnam Foreign Branch Office</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Minimum Capital Requirement in Vietnam For Foreign Companies</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>TTH Business’s team of advisors is experienced with corporate compliance in Vietnam and can assist you with ensuring compliance through accurate and timely reporting. If you are interested in partnering with us to navigate the intricacies of tax and payroll through our comprehensive corporate compliance service, contact us via the form below!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -353,8 +340,7 @@ module.exports = {
       <h2>Taxes Companies Pay in Vietnam</h2>
       <p>Foreign-owned companies face many of the same tax obligations as locally owned businesses. However, overseas transactions and ownership structures can affect which rates and reporting requirements apply.</p>
       <p>The main taxes are:</p>
-      <p>TaxApplicable ratesWho it applies to</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Tax</th><th>Applicable rates</th><th>Who it applies to</th></tr>">
         <tr><td>Corporate income tax (CIT)</td><td>20% standard; 15% or 17% for qualifying smaller enterprises</td><td>Companies earning taxable profits</td></tr>
       </table>
       <table class="spec-table">
@@ -377,8 +363,7 @@ module.exports = {
       <p>Companies established under Vietnamese law are subject to corporate income tax on their worldwide taxable income. Foreign companies can also have Vietnamese CIT obligations on income sourced from Vietnam, depending on their activities and tax presence.</p>
       <h3>Corporate Income Tax Rates</h3>
       <p>Vietnam's standard corporate income tax rate is 20%. However, the 2025 law introduced lower rates for qualifying companies based on their annual revenue.</p>
-      <p>Previous-year revenueCorporate income tax rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Previous-year revenue</th><th>Corporate income tax rate</th></tr>">
         <tr><td>Up to VND 3 billion</td><td>15%</td></tr>
       </table>
       <table class="spec-table">
@@ -397,8 +382,7 @@ module.exports = {
       <h3>Example: Calculating Corporate Income Tax</h3>
       <p>Consider an independently owned Vietnamese company with VND 30 billion in revenue in the previous year and VND 2 billion in taxable profit this year.</p>
       <p>Assuming it meets the eligibility conditions, the company qualifies for the 17% rate.</p>
-      <p>CalculationAmount</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Calculation</th><th>Amount</th></tr>">
         <tr><td>Taxable profit</td><td>VND 2,000,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -445,8 +429,7 @@ module.exports = {
       <p>Vietnam's Law on Tax Administration No. 108/2025/QH15 and Decree No. 252/2026/ND-CP took effect on July 1, 2026.</p>
       <p>Article 24 of Decree 252/2026 provides that provisional CIT is payable by the last day of the first month of the following quarter. Before the new framework took effect, the deadline was the 30th of that month.</p>
       <p>For a company using the calendar year, the applicable 2026 deadlines are:</p>
-      <p>QuarterPayment deadline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Quarter</th><th>Payment deadline</th></tr>">
         <tr><td>Q1: January–March</td><td>April 30, 2026</td></tr>
       </table>
       <table class="spec-table">
@@ -471,8 +454,7 @@ module.exports = {
       <p>Vietnam's VAT Law No. 48/2024/QH15 took effect on July 1, 2025.</p>
       <p>The standard VAT rate is 10%, but Resolution No. 204/2025/QH15 introduced a temporary 8% rate for qualifying goods and services. The reduction currently runs until December 31, 2026.</p>
       <h3>VAT Rates in Vietnam</h3>
-      <p>VAT rateApplicable supplies</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>VAT rate</th><th>Applicable supplies</th></tr>">
         <tr><td>10%</td><td>Standard rate and supplies excluded from the temporary reduction</td></tr>
       </table>
       <table class="spec-table">
@@ -496,8 +478,7 @@ module.exports = {
       <p>The calculation is:</p>
       <p>VAT payable = Output VAT − Deductible Input VAT</p>
       <p>For example, assume a company sells services for VND 100 million, excluding VAT, at the temporary 8% rate.</p>
-      <p>ItemAmount</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Item</th><th>Amount</th></tr>">
         <tr><td>Sales before VAT</td><td>VND 100,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -527,8 +508,7 @@ module.exports = {
       <p>Foreign contractor tax commonly consists of a VAT component and a CIT component calculated using prescribed percentages of taxable revenue.</p>
       <h3>Foreign Contractor Tax Rates</h3>
       <p>Under the deemed method, common reference rates include:</p>
-      <p>Payment typeVAT componentCIT component</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Payment type</th><th>VAT component</th><th>CIT component</th></tr>">
         <tr><td>Consulting, management, and general services</td><td>5%</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -564,8 +544,7 @@ module.exports = {
       <p>Vietnam introduced new PIT rules for the 2026 tax year, including higher family deductions and a simplified five-bracket schedule.</p>
       <h3>Personal Income Tax Rates</h3>
       <p>For resident employees, the progressive rates apply to taxable income after eligible deductions.</p>
-      <p>Monthly taxable income (VND)Tax rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly taxable income (VND)</th><th>Tax rate</th></tr>">
         <tr><td>Up to 10 million</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -598,8 +577,7 @@ module.exports = {
       <p>Companies no longer declare or pay this annual fee for 2026 onward, and the previous January 30 payment deadline no longer applies. Outstanding obligations from 2025 or earlier years remain payable where applicable.</p>
       <h2>Vietnam Tax Filing Calendar</h2>
       <p>The following are the main tax filing and payment deadlines under the rules applicable as of October 2026.</p>
-      <p>Tax obligationFrequencyGeneral deadline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Tax obligation</th><th>Frequency</th><th>General deadline</th></tr>">
         <tr><td>VAT</td><td>Monthly, where applicable</td><td>20th of the following month</td></tr>
       </table>
       <table class="spec-table">
@@ -640,20 +618,15 @@ module.exports = {
       <p>Learn more about our accounting and tax services in Vietnam, or talk to our local team about your company's tax obligations.</p>
       <h2>Frequently asked questions</h2>
       <p>What happens if I pay less than 80% of my total CIT via quarterly provisional payments?</p>
-      <p>You will be charged a late payment interest penalty of 0.03% per day on the difference between the amount paid and the 80% threshold. This interest is calculated from the day following the Q4 payment deadline until the date the tax is fully paid.Is the 2% VAT reduction (from 10% to 8%) permanent?</p>
+      <p>You will be charged a late payment interest penalty of 0.03% per day on the difference between the amount paid and the 80% threshold. This interest is calculated from the day following the Q4 payment deadline until the date the tax is fully paid.</p>
+      <p><strong>Is the 2% VAT reduction (from 10% to 8%) permanent?</strong></p>
       <p>No. This is a temporary stimulus measure. Under Resolution 204/2025/QH15, the reduction is currently scheduled to expire on December 31, 2026, after which rates are expected to return to the standard 10%.How do I handle expenses that don&#x27;t have a red invoice (VAT invoice)?</p>
-      <p>In Vietnam, "no invoice = no deduction." Expenses without a valid E-invoice are generally treated as non-deductible for CIT purposes. Furthermore, remember that any payment over VND 20 million must be made via bank transfer; cash payments for large invoices will also lead to disqualification of the expense.Does a foreign parent company providing IT support to its Vietnam branch trigger FCT?</p>
-      <p>Yes. Services provided by a foreign entity (even a parent company) to a Vietnamese entity are subject to Foreign Contractor Tax. This typically includes a VAT component (usually 5%) and a CIT component (usually 5% for services), which must be withheld before the payment is sent abroad.Can individual staff members finalize their own PIT, or must the company do it?</p>
-      <p>If an employee has only one source of income and authorizes the company, the business handles the finalization. However, if they have multiple income sources (e.g., rental income or secondary employment), they are legally required to finalize their own tax directly with the authorities.Share thisX / TwitterLinkedInLink copiedAbout the authorSohaib ArshadHead of Marketing</p>
-      <p>Sohaib leads marketing at TTH Business. He writes about the regulatory work our country partners handle across our markets, working closely with the local teams to keep the writing grounded in current practice.More from Sohaib→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam’s Tax Incentives for IT Companies: Criteria and Application Process</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Calculating Tax and Import Duties in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Starting a Business in Vietnam’s Special Economic Zones</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>In Vietnam, "no invoice = no deduction." Expenses without a valid E-invoice are generally treated as non-deductible for CIT purposes. Furthermore, remember that any payment over VND 20 million must be made via bank transfer; cash payments for large invoices will also lead to disqualification of the expense.</p>
+      <p><strong>Does a foreign parent company providing IT support to its Vietnam branch trigger FCT?</strong></p>
+      <p>Yes. Services provided by a foreign entity (even a parent company) to a Vietnamese entity are subject to Foreign Contractor Tax. This typically includes a VAT component (usually 5%) and a CIT component (usually 5% for services), which must be withheld before the payment is sent abroad.</p>
+      <p><strong>Can individual staff members finalize their own PIT, or must the company do it?</strong></p>
+      <p>If an employee has only one source of income and authorizes the company, the business handles the finalization. However, if they have multiple income sources (e.g., rental income or secondary employment), they are legally required to finalize their own tax directly with the authorities.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -728,15 +701,7 @@ module.exports = {
         <li>Corporate tax compliance– advisory and filing services for tax obligations such as registration and reporting.</li>
         <li>Regulatory Compliance Update– guidance and notifications on changes to labor or tax laws, ensuring payroll systems remain up-to-date.</li>
       </ul>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Joint Venture in Vietnam: How to Establish and Key Requirements</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Travel to Vietnam During COVID - My Experience</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -897,18 +862,11 @@ module.exports = {
       <p>What are the advantages of pursuing merger and acquisition for foreign investors in Vietnam?</p>
       <p>Here are the advantages of pursuing mergers and acquisitions for foreign investors in Vietnam, presented concisely:Can Joint Ventures be classified as mergers under Vietnamese law?</p>
       <p>Yes, joint ventures can be classified as "economic concentrations" subject to merger control under Vietnamese law. The 2018 Competition Law defines a joint venture broadly, encompassing all types of joint ventures between two or more enterprises, including greenfield joint ventures.</p>
-      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.How do I prepare for potential post-merger integration challenges?</p>
+      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.</p>
+      <p><strong>How do I prepare for potential post-merger integration challenges?</strong></p>
       <p>Preparing for potential post-merger integration challenges involves several key strategies:</p>
-      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -916,11 +874,10 @@ module.exports = {
       <p>Employer of Record · Vietnam</p>
       <h2>Hire in Vietnam without opening a company</h2>
       <p>An employer of record is a licensed Vietnamese company that employs your team on your behalf. TTH Business signs the employment contract, runs payroll, registers and pays the social, health, and unemployment insurance, handles the trade union contribution and the PIT withholding, and meets the rest of what the Labor Code asks of an employer. Your team works for you exactly as they would otherwise. What changes is whose name the authorities see as the employer.</p>
-      <p>It solves a specific problem. As a foreign company, you can&#x27;t put someone on a Vietnamese payroll without a local entity, and setting up a foreign-owned company runs into months of investment and enterprise registration before you can make a single hire. An employer of record removes that step. TTH Business already holds the entity and the registrations, so you can have someone employed and working here in about a week, and open your own company later if the team grows enough to justify it.Comparing your options</p>
+      <p>It solves a specific problem. As a foreign company, you can&#x27;t put someone on a Vietnamese payroll without a local entity, and setting up a foreign-owned company runs into months of investment and enterprise registration before you can make a single hire. An employer of record removes that step. TTH Business already holds the entity and the registrations, so you can have someone employed and working here in about a week, and open your own company later if the team grows enough to justify it. Comparing your options</p>
       <h2>Employer of record vs. your own entity vs. contractors</h2>
       <p>Three ways to put a team on the ground in Vietnam, with different trade-offs in speed, risk, and cost. For most companies hiring their first few employees here, the employer of record is the one that gets people working fastest without taking on compliance exposure.</p>
-      <p> Independent contractorsYour own entityTTH Business EOR</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Independent contractors</th><th>Your own entity</th><th>TTH Business EOR</th></tr>">
         <tr><td>Setup time</td><td>Immediate, but exposed</td><td>Months: investment and enterprise registration</td><td>About a week</td></tr>
       </table>
       <table class="spec-table">
@@ -960,17 +917,17 @@ module.exports = {
         <li>Team culture and directionHow it works</li>
       </ul>
       <h2>From first call to first payslip</h2>
-      <p>When you already have the person, onboarding runs in about a week. When you need us to find them too, recruitment adds a couple of weeks at the front.1</p>
+      <p>When you already have the person, onboarding runs in about a week. When you need us to find them too, recruitment adds a couple of weeks at the front.</p>
       <h3>Initial consultationDay one</h3>
-      <p>We map your hiring need: the role, the salary against local benchmarks, the start date, and whether you have a candidate or want us to source one. This is also where we flag anything in the role that Vietnamese labor law treats differently than you might expect.2</p>
+      <p>We map your hiring need: the role, the salary against local benchmarks, the start date, and whether you have a candidate or want us to source one. This is also where we flag anything in the role that Vietnamese labor law treats differently than you might expect.</p>
       <h3>Contracts and onboardingAbout a week</h3>
-      <p>We draft a compliant Labor Code contract, register the employee with Vietnam Social Security for the social, health, and unemployment insurance, and onboard them under TTH Business as the legal employer. Your team member starts work for you while the paperwork sits correctly with us.3</p>
+      <p>We draft a compliant Labor Code contract, register the employee with Vietnam Social Security for the social, health, and unemployment insurance, and onboard them under TTH Business as the legal employer. Your team member starts work for you while the paperwork sits correctly with us.</p>
       <h3>Payroll and benefitsEach cycle</h3>
-      <p>We run payroll on schedule, remit the three insurance contributions and the trade union fee, withhold PIT, and administer leave and holidays. Your employee is paid accurately and on time, every cycle.4</p>
+      <p>We run payroll on schedule, remit the three insurance contributions and the trade union fee, withhold PIT, and administer leave and holidays. Your employee is paid accurately and on time, every cycle.</p>
       <h3>Tax filing and ongoing supportContinuous</h3>
-      <p>We handle the tax filings and the statutory remittances, keep you current as rules change (the 2026 minimum wage rise, the new Social Insurance and Employment Laws), and stay reachable for both you and your employee. If the team grows into its own entity, we set that up and move everyone across.Pricing</p>
+      <p>We handle the tax filings and the statutory remittances, keep you current as rules change (the 2026 minimum wage rise, the new Social Insurance and Employment Laws), and stay reachable for both you and your employee. If the team grows into its own entity, we set that up and move everyone across. Pricing</p>
       <h2>What an employer of record in Vietnam costs</h2>
-      <p>Our pricing is one simple rate: 15% of the total monthly payroll for each employee, their salary plus the social, health, and unemployment insurance and the trade union contribution, with a minimum of $99 per employee per month. There is no setup fee, no exit fee, and no lock-in. Set a salary below to see the fee and the all-in monthly cost.Monthly salary (USD)$900$200$5,000Your TTH Business EOR fee$166.73 / month15% of total monthly payrollTotal monthly cost to employ this hire: $1,278, covering salary, statutory contributions, 13th month pay (where applicable), and the EOR fee.</p>
+      <p>Our pricing is one simple rate: 15% of the total monthly payroll for each employee, their salary plus the social, health, and unemployment insurance and the trade union contribution, with a minimum of $99 per employee per month. There is no setup fee, no exit fee, and no lock-in. Set a salary below to see the fee and the all-in monthly cost. Monthly salary (USD)$900$200$5,000Your TTH Business EOR fee$166.73 / month15% of total monthly payrollTotal monthly cost to employ this hire: $1,278, covering salary, statutory contributions, 13th month pay (where applicable), and the EOR fee.</p>
       <p>Vietnam&#x27;s mandatory employer contributions add around 23.5% on top of gross salary, capped at 20× the base minimum wage, so the fee sits at the $99 minimum up to a salary of about VND 13 million. The calculator uses 2026 rates at roughly ₫25,400 to the dollar; we confirm exact figures on a quote. Salary and statutory costs are billed alongside the fee and passed through transparently, with no setup fee, no exit fee, and no entity to register.</p>
       <h3>Ready to hire in Vietnam?</h3>
       <h2>Why companies pick TTH Business as their Vietnam EOR</h2>
@@ -985,7 +942,7 @@ module.exports = {
       <h3>A clear path to your own entity</h3>
       <p>When the team grows enough to justify a local company, we set it up and transfer your employees across, so the EOR is a bridge, not a dead end.</p>
       <h3>One simple rate</h3>
-      <p>15% of monthly payroll per employee, from $99, with no setup fee, no exit fee, and no lock-in. Statutory costs are passed through transparently.Common questions</p>
+      <p>15% of monthly payroll per employee, from $99, with no setup fee, no exit fee, and no lock-in. Statutory costs are passed through transparently. Common questions</p>
       <h2>Vietnam EOR FAQs</h2>
       <p>The questions companies ask before hiring through an employer of record in Vietnam.</p>
       <h3>How much does an employer of record cost in Vietnam?</h3>
@@ -1011,21 +968,22 @@ module.exports = {
       <p>Yes, and that is the point of the model. You set the tasks, the priorities, the performance standards, and the working hours. TTH Business never directs the work; we handle the employment so you can run the team exactly as you would your own staff.</p>
       <h3>Does Vietnam require a 13th month or Tet bonus?</h3>
       <p>+</p>
-      <p>It isn&#x27;t a legal requirement under the Labor Code, but the Tet bonus, paid around the Lunar New Year, is near-universal market practice and typically runs from one to three months of salary. Skipping it is a real attrition risk, since employees expect it and most local employers pay it. We model it into the total cost when we quote a role so the budget reflects how the market actually works.Hiring in Vietnam?</p>
+      <p>It isn&#x27;t a legal requirement under the Labor Code, but the Tet bonus, paid around the Lunar New Year, is near-universal market practice and typically runs from one to three months of salary. Skipping it is a real attrition risk, since employees expect it and most local employers pay it.</p>
+      <p><strong>We model it into the total cost when we quote a role so the budget reflects how the market actually works. Hiring in Vietnam?</strong></p>
       <h2>Talk to our Ho Chi Minh City team</h2>
-      <p>A free, no-obligation call: thirty minutes with our Ho Chi Minh City team to scope the role, model the cost on real numbers, and map a realistic start date for your first hire.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>A free, no-obligation call: thirty minutes with our Ho Chi Minh City team to scope the role, model the cost on real numbers, and map a realistic start date for your first hire. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "importer-of-record-vietnam": `<section class="section"><div class="wrap"><div class="prose">
-      <p>We’ve helped 11,700+ companies set up and operate across emerging markets, including:Linköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsLinköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsWhy use an Importer of Record</p>
+      
       <h2>Two paths to importing into Vietnam</h2>
-      <p>Direct import requires a Vietnamese-registered entity with import-export rights and the relevant sector licenses — typically several months of setup before the first shipment. Importer of Record uses TTH Business&#x27;s existing infrastructure instead, so you can start immediately.Without an Importer of Record</p>
+      <p>Direct import requires a Vietnamese-registered entity with import-export rights and the relevant sector licenses — typically several months of setup before the first shipment. Importer of Record uses TTH Business&#x27;s existing infrastructure instead, so you can start immediately. Without an Importer of Record</p>
       <h3>Set up a Vietnamese company first, then import</h3>
       <p>To import goods into Vietnam directly, a foreign company needs a Vietnamese-registered entity with import-export rights on its Business Registration Certificate, plus the relevant sector licenses. Setting that up takes several months for a foreign-invested LLC, with ongoing accounting, tax, and statutory compliance work attached to it.</p>
-      <p>For regulated products like cosmetics, food, supplements, or medical devices, you&#x27;ll also need separate approvals from the Ministry of Health or Drug Administration of Vietnam before goods can be released by customs.With TTH Business as your Importer of Record</p>
+      <p>For regulated products like cosmetics, food, supplements, or medical devices, you&#x27;ll also need separate approvals from the Ministry of Health or Drug Administration of Vietnam before goods can be released by customs. With TTH Business as your Importer of Record</p>
       <h3>Skip the setup. Ship in weeks</h3>
       <p>We already hold the import-export rights and customs network needed to bring goods in. Your goods ship with TTH Business named as the Importer of Record. We clear customs, settle duties and taxes, and deliver to your specified address in Vietnam.</p>
-      <p>You can start importing within weeks of submitting your first shipment documents — without spending a single hour on Vietnamese company formation, tax registration, or import-export rights applications.What&#x27;s included</p>
+      <p>You can start importing within weeks of submitting your first shipment documents — without spending a single hour on Vietnamese company formation, tax registration, or import-export rights applications. What&#x27;s included</p>
       <h2>Everything a Vietnamese importer would handle, on your behalf</h2>
       <p>From port arrival to final delivery, with the legal infrastructure to back every step.</p>
       <h3>Customs clearance</h3>
@@ -1039,50 +997,50 @@ module.exports = {
       <h3>Delivery</h3>
       <p>Final-mile delivery to your address, distributor, or fulfillment partner in Vietnam.</p>
       <h3>Shipment tracking</h3>
-      <p>Visibility into your import status from port arrival through to final delivery.Need product registration too? If your goods require Ministry of Health, Drug Administration of Vietnam, or other regulatory approvals before they can clear customs, our regulatory team can take care of that for you as well — handled alongside the Importer of Record service. See product registration.How it works</p>
+      <p>Visibility into your import status from port arrival through to final delivery. Need product registration too? If your goods require Ministry of Health, Drug Administration of Vietnam, or other regulatory approvals before they can clear customs, our regulatory team can take care of that for you as well — handled alongside the Importer of Record service. See product registration. How it works</p>
       <h2>Three steps from documents to delivery</h2>
-      <p>The first shipment takes a couple of weeks of onboarding. Every shipment after that follows the same compressed path.Step 01</p>
+      <p>The first shipment takes a couple of weeks of onboarding. Every shipment after that follows the same compressed path. Step 01</p>
       <h3>Submit your documents</h3>
       <ul>
         <li>Confirm with your overseas supplier that TTH Business Vietnam is acting as your Importer of Record.</li>
-        <li>Submit the shipping documents to our team for review and verification.Step 02</li>
+        <li>Submit the shipping documents to our team for review and verification. Step 02</li>
       </ul>
       <h3>Verification & shipping</h3>
       <ul>
         <li>You decide the shipment size and form — boxes, crates, or containers.</li>
         <li>TTH Business retrieves and verifies the imported goods on arrival.</li>
-        <li>We handle outbound customs clearance and shipping coordination.Step 03</li>
+        <li>We handle outbound customs clearance and shipping coordination. Step 03</li>
       </ul>
       <h3>Customs & delivery</h3>
       <ul>
         <li>TTH Business prepares for and handles customs clearance in Vietnam.</li>
-        <li>The goods are delivered to your selected address.Built for</li>
+        <li>The goods are delivered to your selected address. Built for</li>
       </ul>
       <h2>Foreign brands selling into Vietnam</h2>
-      <p>Most clients using our Importer of Record service fall into one of these patterns. If yours matches, the service is built for your situation.E-commerce</p>
+      <p>Most clients using our Importer of Record service fall into one of these patterns. If yours matches, the service is built for your situation. E-commerce</p>
       <h3>Importing for online sales</h3>
-      <p>Bringing inventory into Vietnam for sale on marketplaces like Shopee, Lazada, or TikTok Shop. Often paired with our Seller of Record service for the marketplace selling side.B2B exporters</p>
+      <p>Bringing inventory into Vietnam for sale on marketplaces like Shopee, Lazada, or TikTok Shop. Often paired with our Seller of Record service for the marketplace selling side. B2B exporters</p>
       <h3>Direct fulfillment</h3>
-      <p>Companies fulfilling orders directly to Vietnamese business buyers, often on a per-order basis.Distributor supply</p>
+      <p>Companies fulfilling orders directly to Vietnamese business buyers, often on a per-order basis. Distributor supply</p>
       <h3>Bulk shipments to partners</h3>
-      <p>Sending bulk shipments to your Vietnamese distribution partner who handles the local retail side.Market testing</p>
+      <p>Sending bulk shipments to your Vietnamese distribution partner who handles the local retail side. Market testing</p>
       <h3>Trying Vietnam first</h3>
-      <p>Brands testing demand or running pilot launches before committing to a permanent local presence.Bridge to Vietnamese entity</p>
+      <p>Brands testing demand or running pilot launches before committing to a permanent local presence. Bridge to Vietnamese entity</p>
       <h3>Starting now, formalising later</h3>
-      <p>Companies that have begun Vietnamese company setup but want to start shipping before the entity and import-export rights are fully operational.Regulated categories</p>
+      <p>Companies that have begun Vietnamese company setup but want to start shipping before the entity and import-export rights are fully operational. Regulated categories</p>
       <h3>Cosmetics, food, medical</h3>
-      <p>Categories requiring Ministry of Health, Drug Administration, or other Vietnamese regulatory approvals — handled by our regulatory team as a paired service alongside the import engagement.Documentary requirements</p>
+      <p>Categories requiring Ministry of Health, Drug Administration, or other Vietnamese regulatory approvals — handled by our regulatory team as a paired service alongside the import engagement. Documentary requirements</p>
       <h2>What Vietnamese customs needs for every shipment</h2>
-      <p>These three documents are required for every Vietnamese import, regardless of product category. Regulated categories may need additional documentation — we&#x27;ll confirm the full list during initial review of your shipment.Doc. 01Packing list</p>
-      <p>Itemised list of shipment contents — number of cartons or containers, gross and net weight, dimensions, and packaging format.Used forCustoms verification of shipment compositionProvided byYour supplier or freight forwarderDoc. 02HS codes or product datasheet</p>
-      <p>Harmonised System classification codes for each product line, or a technical datasheet from which the codes can be determined.Used forDuty rate calculation and licensing requirement checksProvided byYour supplier or manufacturerDoc. 03Commercial invoice</p>
-      <p>Declared transaction value of the shipment, including currency, Incoterms, and full shipper and consignee details.Used forCustoms valuation, duty and tax calculationProvided byYour supplier or exporterAdditional documentation may be required depending on your product category — for example, a Certificate of Origin for preferential duty treatment under EVFTA, CPTPP, RCEP, or ASEAN trade agreements, MSDS for chemicals, or specific certificates for regulated goods (Ministry of Health, Drug Administration of Vietnam). We confirm the full requirement set during initial review.Related services</p>
+      <p>These three documents are required for every Vietnamese import, regardless of product category. Regulated categories may need additional documentation — we&#x27;ll confirm the full list during initial review of your shipment. Doc. 01Packing list</p>
+      <p>Itemised list of shipment contents — number of cartons or containers, gross and net weight, dimensions, and packaging format. Used forCustoms verification of shipment compositionProvided byYour supplier or freight forwarderDoc. 02HS codes or product datasheet</p>
+      <p>Harmonised System classification codes for each product line, or a technical datasheet from which the codes can be determined. Used forDuty rate calculation and licensing requirement checksProvided byYour supplier or manufacturerDoc. 03Commercial invoice</p>
+      <p>Declared transaction value of the shipment, including currency, Incoterms, and full shipper and consignee details. Used forCustoms valuation, duty and tax calculationProvided byYour supplier or exporterAdditional documentation may be required depending on your product category — for example, a Certificate of Origin for preferential duty treatment under EVFTA, CPTPP, RCEP, or ASEAN trade agreements, MSDS for chemicals, or specific certificates for regulated goods (Ministry of Health, Drug Administration of Vietnam). We confirm the full requirement set during initial review. Related services</p>
       <h2>What else we can help with</h2>
       <p>Most clients using our Importer of Record service also need at least one of these — handled by the same Vietnam team.</p>
       <h3>Product registration</h3>
-      <p>Ministry of Health, Drug Administration, and other Vietnamese regulatory approvals required before regulated goods can be marketed in Vietnam.See details →</p>
+      <p>Ministry of Health, Drug Administration, and other Vietnamese regulatory approvals required before regulated goods can be marketed in Vietnam. See details</p>
       <h3>Trademark registration</h3>
-      <p>Protect your brand name, logo, and product identifiers in the Vietnamese market through the National Office of Intellectual Property (NOIP).See details →Common questions</p>
+      <p>Protect your brand name, logo, and product identifiers in the Vietnamese market through the National Office of Intellectual Property (NOIP).</p>
       <h2>Importer of Record FAQs</h2>
       <p>What foreign brands ask most often before their first shipment into Vietnam.</p>
       <h3>What is an Importer of Record in Vietnam?</h3>
@@ -1109,9 +1067,10 @@ module.exports = {
       <p>Selling on marketplaces is a separate role from importing. The Importer of Record service gets your inventory legally into Vietnam. Acting as the marketplace seller — listing the products, processing customer payments, handling transactions — is a different service we offer called Seller of Record. We often run both engagements together for brands selling on Shopee, Lazada, Tiki, or other Vietnamese marketplaces.</p>
       <h3>Can I use this for one-off shipments, or only ongoing imports?</h3>
       <p>+</p>
-      <p>Both work. There&#x27;s no minimum frequency or volume commitment. The service is useful for sporadic shipments where setting up your own import infrastructure isn&#x27;t justified, and for ongoing imports while you test the market before committing to a permanent local entity.Ready to send a shipment?</p>
+      <p>Both work. There&#x27;s no minimum frequency or volume commitment. The service is useful for sporadic shipments where setting up your own import infrastructure isn&#x27;t justified, and for ongoing imports while you test the market before committing to a permanent local entity.</p>
+      <p><strong>Ready to send a shipment?</strong></p>
       <h2>Talk to our Vietnam team</h2>
-      <p>Tell us what you&#x27;re shipping, where it&#x27;s coming from, and where it needs to go in Vietnam. We&#x27;ll confirm feasibility, the documentation required, and the timeline to your first delivery.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>Tell us what you&#x27;re shipping, where it&#x27;s coming from, and where it needs to go in Vietnam. We&#x27;ll confirm feasibility, the documentation required, and the timeline to your first delivery. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "product-registration-vietnam": `<section class="section"><div class="wrap"><div class="prose">
@@ -1172,15 +1131,7 @@ module.exports = {
         <li>Business Registration Certificate (BRC) issued by the DPI for B2B and B2C businesses.</li>
         <li>Retail / Trading License is only required for B2C retail sales.</li>
       </ul>
-      <p>TTH Business can also fast-track your importing process without needing to set up a local entity through our Importer of Record service. This allows you to ship products through our fully licensed and pre-established local logistics network. If you are interested in registering products for distribution in Vietnam or setting up import activities, contact us via the form below!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Drugs and Pharmaceutical Product Registration in Vietnam</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Food Product Registration in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Complete Guide to Cosmetic Product Registration in Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>TTH Business can also fast-track your importing process without needing to set up a local entity through our Importer of Record service. This allows you to ship products through our fully licensed and pre-established local logistics network. If you are interested in registering products for distribution in Vietnam or setting up import activities, contact us via the form below!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -1193,21 +1144,21 @@ module.exports = {
       <h3>The enforcement toolkit</h3>
       <p>Customs recordation to stop counterfeit shipments, administrative raids through market surveillance, and takedowns on Shopee, Lazada, and TikTok Shop all run on the certificate. With it, enforcement in Vietnam is fast and practical. Without it, you are writing letters nobody must answer.</p>
       <h3>An asset, not just a defense</h3>
-      <p>A registered mark can be licensed to your distributor, franchised, or sold outright, and it&#x27;s what acquirers and investors look for when they price your Vietnam business. At roughly USD 60 per class in official fees for ten years of protection, renewable forever, it&#x27;s the cheapest asset you&#x27;ll ever put on the balance sheet.What can be registered</p>
+      <p>A registered mark can be licensed to your distributor, franchised, or sold outright, and it&#x27;s what acquirers and investors look for when they price your Vietnam business. At roughly USD 60 per class in official fees for ten years of protection, renewable forever, it&#x27;s the cheapest asset you&#x27;ll ever put on the balance sheet. What can be registered</p>
       <h2>Almost anything that identifies you, if it&#x27;s distinctive.</h2>
-      <p>A registrable mark identifies your business rather than describing the product. Generic and purely descriptive terms are refused, and so are marks confusingly similar to existing registrations in your classes.Word marksBrand names, company names, taglines, and letter or number marks, the most common filing.Logos & devicesVisual symbols and graphic elements, registered as you use them.Combined marksWords and graphics together, protecting the lock-up as a whole.Shapes & 3D marksThe form of a product or its packaging, provided the shape is not functional.Colors as elementsColor combinations as part of a mark; a single color on its own is not registrable in Vietnam.Sound marksRegistrable in Vietnam since the 2023 amendments, where the sound is distinctive and can be represented graphically.Every application names the goods and services it covers, grouped under the Nice Classification&#x27;s 45 classes, with official fees counted per class (each class covers up to six items; more items add fees). Multi-class filings are allowed, with one caution from practice: a problem in one class delays the whole application, so in higher-risk cases we sometimes split the filing. We map your products to the right classes as part of the search.The process</p>
+      <p>A registrable mark identifies your business rather than describing the product. Generic and purely descriptive terms are refused, and so are marks confusingly similar to existing registrations in your classes. Word marksBrand names, company names, taglines, and letter or number marks, the most common filing. Logos & devicesVisual symbols and graphic elements, registered as you use them. Combined marksWords and graphics together, protecting the lock-up as a whole. Shapes & 3D marksThe form of a product or its packaging, provided the shape is not functional. Colors as elementsColor combinations as part of a mark; a single color on its own is not registrable in Vietnam. Sound marksRegistrable in Vietnam since the 2023 amendments, where the sound is distinctive and can be represented graphically. Every application names the goods and services it covers, grouped under the Nice Classification&#x27;s 45 classes, with official fees counted per class (each class covers up to six items; more items add fees). Multi-class filings are allowed, with one caution from practice: a problem in one class delays the whole application, so in higher-risk cases we sometimes split the filing. We map your products to the right classes as part of the search. The process</p>
       <h2>How registration works, under the new rules</h2>
-      <p>Vietnam&#x27;s amended IP Law took effect on 1 April 2026 and cut the statutory timelines sharply. On paper the path is now about eight months; in practice the office is still clearing its backlog, so plan twelve to eighteen months and treat anything faster as a bonus.1</p>
+      <p>Vietnam&#x27;s amended IP Law took effect on 1 April 2026 and cut the statutory timelines sharply. On paper the path is now about eight months; in practice the office is still clearing its backlog, so plan twelve to eighteen months and treat anything faster as a bonus.</p>
       <h3>Search before filingDays</h3>
-      <p>Roughly half of Vietnamese trademark applications fail, mostly careless filings colliding with earlier marks. We search IP Vietnam&#x27;s records and the Madrid designations for identical and confusingly similar marks in your classes, including Vietnamese transliterations and meanings, so yours is filed into clear space.2</p>
+      <p>Roughly half of Vietnamese trademark applications fail, mostly careless filings colliding with earlier marks. We search IP Vietnam&#x27;s records and the Madrid designations for identical and confusingly similar marks in your classes, including Vietnamese transliterations and meanings, so yours is filed into clear space.</p>
       <h3>Filing and formality examination~1 month</h3>
-      <p>We file through a licensed Vietnamese IP agent, which the law requires for foreign applicants: the mark, the classes, the applicant details. IP Vietnam checks the formalities within about a month, and the filing date it fixes is the date your protection will run from once granted.3</p>
+      <p>We file through a licensed Vietnamese IP agent, which the law requires for foreign applicants: the mark, the classes, the applicant details. IP Vietnam checks the formalities within about a month, and the filing date it fixes is the date your protection will run from once granted.</p>
       <h3>Publication and opposition1 month + 3-month window</h3>
-      <p>The application is published in the Industrial Property Gazette within a month of acceptance, faster than the old two, and third parties have three months from publication to oppose, down from five under the old law. Oppositions are uncommon but serious, with Vietnamese-language evidence on strict deadlines; we handle the defense.4</p>
+      <p>The application is published in the Industrial Property Gazette within a month of acceptance, faster than the old two, and third parties have three months from publication to oppose, down from five under the old law. Oppositions are uncommon but serious, with Vietnamese-language evidence on strict deadlines; we handle the defense.</p>
       <h3>Substantive examination5 months statutory</h3>
-      <p>An examiner assesses distinctiveness and conflicts on absolute and relative grounds, now within a statutory five months of publication, down from nine. A fast track of around three months exists for qualifying applications, including marks already in use or facing infringement. Office actions carry short response deadlines, and a missed one counts as withdrawal; we answer them on your behalf.5</p>
+      <p>An examiner assesses distinctiveness and conflicts on absolute and relative grounds, now within a statutory five months of publication, down from nine. A fast track of around three months exists for qualifying applications, including marks already in use or facing infringement. Office actions carry short response deadlines, and a missed one counts as withdrawal; we answer them on your behalf.</p>
       <h3>Grant, fee, and certificateOn approval</h3>
-      <p>IP Vietnam issues a decision to grant, you pay the registration fee promptly (a granted-but-unpaid application lapses), and the certificate follows: ten years of protection from the filing date, renewable indefinitely. What keeps it alive from here is worth reading twice.The checklist</p>
+      <p>IP Vietnam issues a decision to grant, you pay the registration fee promptly (a granted-but-unpaid application lapses), and the certificate follows: ten years of protection from the filing date, renewable indefinitely. What keeps it alive from here is worth reading twice. The checklist</p>
       <h2>Key requirements for trademark registration in Vietnam</h2>
       <p>The documents and details IP Vietnam needs before the application can be filed. The list is short, and most clients send everything in one email.</p>
       <ul>
@@ -1215,10 +1166,10 @@ module.exports = {
         <li>What it covers. Your products or services, described in your own words; we map them to the Nice classes, watching the six-items-per-class fee line.</li>
         <li>Applicant details. The full legal name and address of the person or company that will own the mark.</li>
         <li>A signed power of attorney. Foreign applicants without a commercial presence in Vietnam must file through a licensed Vietnamese IP agent; the POA appoints one, simply signed, no notarization, and we handle this inside the service.</li>
-        <li>Priority documents, only if applicable. Where you&#x27;re claiming priority from an application filed abroad within the last six months.Keeping it alive</li>
+        <li>Priority documents, only if applicable. Where you&#x27;re claiming priority from an application filed abroad within the last six months. Keeping it alive</li>
       </ul>
       <h2>No use declarations here. Registrations still die in four ways</h2>
-      <p>Vietnam doesn&#x27;t require the periodic use filings the Philippines does, which lulls owners into treating the certificate as permanent. It isn&#x27;t, and the failure modes are predictable.Missed renewalsProtection runs ten years from the filing date. Renewal files within the six months before expiry, with a short grace period after at a surcharge. A lapse opens a gap, and in a first-to-file system, gaps get filed into.Five years of non-useA mark unused in commerce for five consecutive years can be terminated on request by anyone with an interest. Keeping dated evidence of use (sales, listings, packaging, campaigns) is cheap insurance against a claim that otherwise turns into archaeology.Unwatched publicationsThe opposition window is now three months from publication, down from five, so the time to stop a confusingly similar mark just got shorter. If nobody is watching the gazette for you, collisions slide through to examination with no one arguing your side.Stale recordsAssignments, name changes, and address changes recorded with IP Vietnam keep the certificate enforceable, the renewals smooth, and the customs and marketplace recordations valid, since those systems check the register, not your letterhead.</p>
+      <p>Vietnam doesn&#x27;t require the periodic use filings the Philippines does, which lulls owners into treating the certificate as permanent. It isn&#x27;t, and the failure modes are predictable. Missed renewalsProtection runs ten years from the filing date. Renewal files within the six months before expiry, with a short grace period after at a surcharge. A lapse opens a gap, and in a first-to-file system, gaps get filed into. Five years of non-useA mark unused in commerce for five consecutive years can be terminated on request by anyone with an interest. Keeping dated evidence of use (sales, listings, packaging, campaigns) is cheap insurance against a claim that otherwise turns into archaeology. Unwatched publicationsThe opposition window is now three months from publication, down from five, so the time to stop a confusingly similar mark just got shorter. If nobody is watching the gazette for you, collisions slide through to examination with no one arguing your side. Stale recordsAssignments, name changes, and address changes recorded with IP Vietnam keep the certificate enforceable, the renewals smooth, and the customs and marketplace recordations valid, since those systems check the register, not your letterhead.</p>
       <p>Our service builds all four into the engagement: the renewal calendared a decade out, use evidence kept with the file, a watch on the gazette running on the new, shorter clock, and the register kept current as your company changes.</p>
       <h3>What it costs</h3>
       <h2>Filed by the team that&#x27;s already here.</h2>
@@ -1227,15 +1178,15 @@ module.exports = {
       <h3>A straight answer before you spend</h3>
       <p>If the search shows your mark is weak, descriptive, or already taken, we tell you before you pay filing fees, with options: adjust the mark, narrow the classes, or challenge what&#x27;s blocking you.</p>
       <h3>We keep it alive</h3>
-      <p>Many providers file and disappear. Vietnamese registrations are won and lost at the renewal, the five-year use rule, and the now-shorter opposition window, so ours come with the calendar and the watch built in.Related services</p>
+      <p>Many providers file and disappear. Vietnamese registrations are won and lost at the renewal, the five-year use rule, and the now-shorter opposition window, so ours come with the calendar and the watch built in. Related services</p>
       <h2>The rest of the market entry</h2>
       <p>A trademark usually travels with a bigger plan. These are the pieces it most often pairs with.</p>
       <h3>Product registration</h3>
-      <p>Food, cosmetics, supplements, and devices need their declarations and registrations before they can sell, the other gate your brand passes through.See details →</p>
+      <p>Food, cosmetics, supplements, and devices need their declarations and registrations before they can sell, the other gate your brand passes through. See details</p>
       <h3>Company registration</h3>
-      <p>The company that will own the mark, hold the licenses, and sign the contracts, set up under the 2026 investment rules.See details →</p>
+      <p>The company that will own the mark, hold the licenses, and sign the contracts, set up under the 2026 investment rules. See details</p>
       <h3>Accounting & tax</h3>
-      <p>The monthly filings, the audit, and the investment reports, run by the same team that set the company up.See details →Common questions</p>
+      <p>The monthly filings, the audit, and the investment reports, run by the same team that set the company up.</p>
       <h2>Vietnam trademark FAQs</h2>
       <p>Specific questions about registering and keeping a mark in Vietnam.</p>
       <h3>Does registering my company protect my brand name?</h3>
@@ -1266,9 +1217,10 @@ module.exports = {
       <p>Yes; Vietnam is a member of both the Madrid Agreement and the Protocol, so you can designate it in an international application. IP Vietnam examines the designation under the same rules, and a provisional refusal still needs a licensed local agent to answer it, with the WIPO channel adding weeks to every exchange. For a Vietnam-only filing, the national route is usually faster and more controllable; for a multi-country program, Madrid with local support works well.</p>
       <h3>How does renewal work?</h3>
       <p>+</p>
-      <p>The registration renews every ten years, counted from the filing date. The renewal files within the six months before expiry, with a short grace period after it at a surcharge; miss both and the mark lapses, and in a first-to-file system someone may be waiting for exactly that. We calendar yours the day the certificate issues.Protecting a brand in Vietnam?</p>
+      <p>The registration renews every ten years, counted from the filing date. The renewal files within the six months before expiry, with a short grace period after it at a surcharge; miss both and the mark lapses, and in a first-to-file system someone may be waiting for exactly that.</p>
+      <p><strong>We calendar yours the day the certificate issues. Protecting a brand in Vietnam?</strong></p>
       <h2>Talk to our Ho Chi Minh City team</h2>
-      <p>A free, no-obligation consultation: thirty minutes with our Ho Chi Minh City team to check your mark, settle the classes, and map the filing, including what to do if someone got there first.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>A free, no-obligation consultation: thirty minutes with our Ho Chi Minh City team to check your mark, settle the classes, and map the filing, including what to do if someone got there first. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "technology-companies": `<section class="section"><div class="wrap"><div class="prose">
@@ -1332,20 +1284,16 @@ module.exports = {
       <p>Ready to establish your IT company in Vietnam? Reach out via the form below to get started!</p>
       <p>##</p>
       <h2>Frequently asked questions</h2>
-      <p>1. Can foreigners fully own an IT company in Vietnam?</p>
-      <p>Yes, Vietnam allows 100% foreign ownership in most IT sub-sectors, including previously restricted sectors such as cloud services and data centers. This is following the revised Telecommunications Law effective July 1, 2024.2. What are the advantages of setting up an IT company in Vietnam?</p>
-      <p>On top of its strategic location in Southeast Asia, Vietnam offers robust government incentives, a skilled workforce, and access to premium digital infrastructure. This environment has attracted international tech giants like Google and Amazon to establish operations and invest in local partnerships in the country.3. Are there specific licenses IT companies must obtain?</p>
-      <p>Yes, IT companies will need additional licenses related to data protection, cybersecurity, and specific operational activities depending on their business model. If you’re unsure if your intended activities require additional licensing and approvals, our experts can help you evaluate and secure all requirements accordingly.4. Are there government incentives for IT companies in Vietnam?</p>
-      <p>Yes, incentives include tax holidays, reduced corporate income tax rates, and exemptions from import duties on certain IT equipment to encourage foreign investment.5. Why is Vietnam a strategic location for IT companies?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Vietnam attracts more foreign Investment in Q2 2022</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p><strong>1. Can foreigners fully own an IT company in Vietnam?</strong></p>
+      <p>Yes, Vietnam allows 100% foreign ownership in most IT sub-sectors, including previously restricted sectors such as cloud services and data centers.</p>
+      <p><strong>This is following the revised Telecommunications Law effective July 1, 2024.2. What are the advantages of setting up an IT company in Vietnam?</strong></p>
+      <p>On top of its strategic location in Southeast Asia, Vietnam offers robust government incentives, a skilled workforce, and access to premium digital infrastructure. This environment has attracted international tech giants like Google and Amazon to establish operations and invest in local partnerships in the country.</p>
+      <p><strong>3. Are there specific licenses IT companies must obtain?</strong></p>
+      <p>Yes, IT companies will need additional licenses related to data protection, cybersecurity, and specific operational activities depending on their business model. If you’re unsure if your intended activities require additional licensing and approvals, our experts can help you evaluate and secure all requirements accordingly.</p>
+      <p><strong>4. Are there government incentives for IT companies in Vietnam?</strong></p>
+      <p>Yes, incentives include tax holidays, reduced corporate income tax rates, and exemptions from import duties on certain IT equipment to encourage foreign investment.</p>
+      <p><strong>5. Why is Vietnam a strategic location for IT companies?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -1432,15 +1380,7 @@ module.exports = {
       <h2>Unlock the Potential of Your Trading Business in Vietnam with TTH Business's Expert Support</h2>
       <p>TTH Business is a professional consultancy company that specializes in helping foreign investors manage the legal and regulatory requirements of doing business in Vietnam. We offer a range of services to help you launch your trading venture, including company registration, market research, and logistics support.</p>
       <p>By choosing TTH Business, you benefit from our in-depth knowledge of Vietnam's business environment and its extensive network of local partners. With our expert support, you focus on growing your business while we handle the administrative and compliance aspects.</p>
-      <p>Submit the form below to book a consultation call with an TTH Business expert. Share thisX / TwitterLinkedInLink copiedAbout the authorMarlissa DessyCo-founder, TTH Business GroupMore from Marlissa→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Set Up a Trading Company in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Industrial Parks in Vietnam: How to Choose a Site for Your Factory</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Submit the form below to book a consultation call with an TTH Business expert. </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -1451,8 +1391,7 @@ module.exports = {
       <h2>Can Foreigners Own an Education Business in Vietnam?</h2>
       <p>Under Vietnam's WTO commitments and Decree 86/2018/ND-CP (amended by Decree 124/2024/ND-CP), foreign investors can hold 100% equity of an educational institution. This  covers language centers, preschools, K-12 schools, and universities, with no local partner required.</p>
       <p>However, the regulatory environment places specific boundaries on how these businesses operate.</p>
-      <p>CategoryActivitiesWhat it means</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Category</th><th>Activities</th><th>What it means</th></tr>">
         <tr><td>Open</td><td>Higher education, adult training, vocational centers, language centers, digital apps, corporate training, and EdTech</td><td>100% foreign ownership allowed. No local partner required.</td></tr>
       </table>
       <table class="spec-table">
@@ -1478,7 +1417,7 @@ module.exports = {
       <ul>
         <li>Vocational training centers: Short courses in job-specific skills, including IT coding bootcamps, professional and hospitality academies, and corporate upskilling.</li>
         <li>Vocational intermediate schools: Multi-year institutions granting vocational diplomas.</li>
-        <li>Vocational colleges: Institutions granting associate-level technical and applied qualifications.Compliance Tip</li>
+        <li>Vocational colleges: Institutions granting associate-level technical and applied qualifications. Compliance Tip</li>
       </ul>
       <p>A language center and an IT coding bootcamp may look the same, but they answer to different frameworks with different capital floors and licensing conditions. TTH Business can verify your specific classification and map out the licensing route that applies to your intended activities.</p>
       <h2>Common Education Business Models for Foreign Investors in Vietnam</h2>
@@ -1509,7 +1448,7 @@ module.exports = {
       <ul>
         <li>E-Learning and Interactive Classrooms: Real‑time lessons with teachers via video, virtual classrooms, or interactive platforms. This is often treated as a form of short‑term training and may require an educational operating license, adapted for online delivery.</li>
         <li>Pre-Recorded Courses and Learning Apps: Host recorded lessons, micro‑learning modules, test prep courses, or self‑paced programs. These platforms may register under IT and e‑commerce services instead of as education institutions, as long as they meet content and consumer protection rules.</li>
-        <li>Hybrid Models: Combine a physical center with online delivery. For example, a language school that offers in‑person classes and online packages or a vocational center that runs theory lessons online and practices in a workshop.Note on IT Tax Benefits</li>
+        <li>Hybrid Models: Combine a physical center with online delivery. For example, a language school that offers in‑person classes and online packages or a vocational center that runs theory lessons online and practices in a workshop. Note on IT Tax Benefits</li>
       </ul>
       <p>Registering your EdTech platform as a software and technology developer can unlock highly favorable tax incentives. This includes a preferential 10% corporate income tax rate and software company tax holidays.</p>
       <p>TTH Business can help you build your corporate structure on solid footing and optimize it around incentives you qualify for. Talk to our experts to get started.</p>
@@ -1517,8 +1456,7 @@ module.exports = {
       <p>The setup generally follows the same process across institution types, with heavier scrutiny at the higher-education end. TTH Business serves as your compliance partner throughout the process. Our local experts handle the entire licensing process on your behalf.</p>
       <h3>Step 1: Choose Your Corporate Structure</h3>
       <p>Your legal setup depends entirely on your operational goals. Foreign investors typically choose between one of two forms:</p>
-      <p>StructureBest forKey point</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Structure</th><th>Best for</th><th>Key point</th></tr>">
         <tr><td>Limited liability company (LLC)</td><td>Language centers, vocational schools, and EdTech companies</td><td>Held by 1 to 50 members with no shares. Simpler to set up and keeps ownership tightly controlled.</td></tr>
       </table>
       <table class="spec-table">
@@ -1545,8 +1483,7 @@ module.exports = {
         <li>Legalized corporate and identity documents of the investor</li>
       </ul>
       <p>The table below outlines the capital floors for different educational models:</p>
-      <p>Model CategorySetup TypeMinimum Investment CapitalNotes</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Model Category</th><th>Setup Type</th><th>Minimum Investment Capital</th><th>Notes</th></tr>">
         <tr><td>Academic Track (DOET)</td><td>Physical Language Center</td><td>VND 20 million per trainee (approx. USD 800)</td><td>Calculated based on peak physical capacity. If leasing, this floor is reduced to 70% (VND 14 million per student).</td></tr>
       </table>
       <table class="spec-table">
@@ -1565,13 +1502,12 @@ module.exports = {
       <p>You can leverage two crucial rules to reduce these capital requirements:</p>
       <ul>
         <li>Leased Facility Reduction: If you lease physical facilities or use premises contributed by a local partner rather than constructing a new school, the state reduces your minimum investment rate to 70% of the standard rate. University branch campuses do not qualify for this reduction. A minimum 5-year lease agreement is also required.</li>
-        <li>The 50% Capital Realization Rule: Under Decree 124, you must physically deposit and realize at least 50% of your total committed investment capital by the time local authorities conduct their physical on-site appraisal of your school. You must fund the remaining balance within 5 years.Note</li>
+        <li>The 50% Capital Realization Rule: Under Decree 124, you must physically deposit and realize at least 50% of your total committed investment capital by the time local authorities conduct their physical on-site appraisal of your school. You must fund the remaining balance within 5 years. Note</li>
       </ul>
       <p>All registered investment capital must flow through a specialized bank account called a Direct Investment Capital Account (DICA). TTH Business can help you open this account at a licensed bank in Vietnam. If you transfer your start-up capital through a standard personal bank account, the state will not recognize your investment, and you will fail your annual financial audits.</p>
       <h3>Step 4: Obtain Your Operational Permits and License</h3>
       <p>To start teaching or selling services, you must secure your final operating approvals. Your licensing pathway depends entirely on how you deliver your programs. TTH Business manages the preparation and filing of each specific licensing dossier to ensure you pass regulatory reviews without delay.</p>
-      <p>Business ModelPrimary License RequiredKey Compliance Requirements</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Business Model</th><th>Primary License Required</th><th>Key Compliance Requirements</th></tr>">
         <tr><td>Academic Institutions (Preschool, K-12, Universities)</td><td>1. Establishment Decision (People's Committee/PM)2. Educational Operation Permit (DOET/MOET)</td><td>Minimum land and building area ratios; curriculum must be accredited in its home country for over 5 years; 50% enrollment cap on local students.</td></tr>
       </table>
       <table class="spec-table">
@@ -1606,7 +1542,7 @@ module.exports = {
       <ul>
         <li>Purely digital platforms and software services generally secure their approvals within 2 to 3 months.</li>
         <li>Standard physical centers and language schools require 3 to 4 months to account for fire safety and facility inspections.</li>
-        <li>Setting up a full-scale academic institution or K-12 school is a much longer process. Typically requires 12 to 18 months to navigate local planning permits and construction checks.Note on Ongoing Compliance</li>
+        <li>Setting up a full-scale academic institution or K-12 school is a much longer process. Typically requires 12 to 18 months to navigate local planning permits and construction checks. Note on Ongoing Compliance</li>
       </ul>
       <p>Once you are operational, you take on a string of recurring obligations. The clock starts with hiring. You have 30 days to enroll staff in compulsory social insurance. From there, payroll runs on e-invoicing under monthly personal income tax withholding. And at each year-end, you file audited financial statements under Vietnamese Accounting Standards within 90 days.</p>
       <h2>Start Your Education Business in Vietnam with TTH Business</h2>
@@ -1615,18 +1551,13 @@ module.exports = {
       <p>Ready to set up an education business in Vietnam? Fill out the form below, and our local consultants will help you navigate the right structure and licensing route.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign investor fully own an education business in Vietnam?</p>
-      <p>Foreign investors can hold full ownership of most education businesses in Vietnam, including language centers, preschools, K-12 schools, and universities, under Vietnam&#x27;s WTO commitments and Decree 86. The main restriction applies to enrollment rather than ownership. International schools admitting Vietnamese students into foreign programs must keep them under 50% of the students per class.How much capital do I need to open a language center in Vietnam?</p>
-      <p>A language center registers as a short-term training institution and requires a minimum investment of VND 20 million per trainee, roughly USD 800, excluding land costs. The total minimum is calculated at your peak projected enrollment. If you lease your premises or use facilities contributed by a Vietnamese partner, the minimum drops to 70% of that figure.How long does it take to set up an education business in Vietnam?</p>
-      <p>Setup timelines depend heavily on the institution type. A short-term training center or company setup for education services can take a few weeks for the initial registration, though sub-licenses extend the total. A university involves Prime Minister investment approval and a VND 1 trillion commitment, which makes it a far longer and more demanding process.Can a foreign-invested company acquire an existing Vietnamese school?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Tax Reporting in Vietnam: Essential Guide for Foreign Investors</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>Foreign investors can hold full ownership of most education businesses in Vietnam, including language centers, preschools, K-12 schools, and universities, under Vietnam&#x27;s WTO commitments and Decree 86. The main restriction applies to enrollment rather than ownership. International schools admitting Vietnamese students into foreign programs must keep them under 50% of the students per class.</p>
+      <p><strong>How much capital do I need to open a language center in Vietnam?</strong></p>
+      <p>A language center registers as a short-term training institution and requires a minimum investment of VND 20 million per trainee, roughly USD 800, excluding land costs. The total minimum is calculated at your peak projected enrollment. If you lease your premises or use facilities contributed by a Vietnamese partner, the minimum drops to 70% of that figure.</p>
+      <p><strong>How long does it take to set up an education business in Vietnam?</strong></p>
+      <p>Setup timelines depend heavily on the institution type. A short-term training center or company setup for education services can take a few weeks for the initial registration, though sub-licenses extend the total. A university involves Prime Minister investment approval and a VND 1 trillion commitment, which makes it a far longer and more demanding process.</p>
+      <p><strong>Can a foreign-invested company acquire an existing Vietnamese school?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -1665,8 +1596,7 @@ module.exports = {
       <h3>Establishing a Joint Stock manufacturing company in Vietnam (JSC)</h3>
       <p>A Joint Stock Company (JSC) requires at least 3 founding shareholders and supports an unlimited number of subsequent shareholders. It allows you to issue different classes of shares and is the only structure that can list publicly.</p>
       <p>JSCs are more common for trading and financial services than for manufacturing, but they make sense for large-scale facilities with multiple investors or where future public listing is part of the plan.</p>
-      <p>FeatureLLCJSC</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Feature</th><th>LLCJSC</th></tr>">
         <tr><td>Minimum members/shareholders</td><td>1 (single-member) or 2-50 (multi-member)</td><td>At least 3 founding shareholders</td></tr>
       </table>
       <table class="spec-table">
@@ -1712,7 +1642,7 @@ module.exports = {
       <h3>Step 3: Obtain the Investment Registration Certificate (IRC)</h3>
       <p>The IRC formally approves your investment project under the Law on Investment 2025. It records project name, location, business scope, investment capital, project term, and any applicable incentives or conditions.</p>
       <p>The authority handling your application depends on where your factory is located:</p>
-      <p>AuthorityProjects</p>
+      <p>Authority | Projects</p>
       <p> Management Board of the relevant zone | - Projects within industrial parks, export processing zones, high-tech parks, digital technology zones, or economic zones.</p>
       <ul>
         <li>Covers the majority of foreign manufacturing setups. |</li>
@@ -1738,7 +1668,7 @@ module.exports = {
         <li>An import license, for bringing in foreign-produced raw materials or manufacturing components</li>
       </ul>
       <p>The scope of these requirements depends on what you manufacture, not just how your company is structured. Some sectors carry specific facility, personnel, and quality standards that apply regardless of company size, for example:</p>
-      <p>IndustryKey Requirements</p>
+      <p>Industry | Key Requirements</p>
       <p> Cosmetics production | – The product manager must have a degree in either Chemistry, Biology, Pharmaceutical Science or in another relevant major</p>
       <p>– Separate areas for storing flammable and explosive matters, highly toxic substances, discharged or returned products</p>
       <p>– Raw materials must meet the quality standards adopted by the manufacturer |</p>
@@ -1773,19 +1703,14 @@ module.exports = {
       <p>Talk to our consultants about your manufacturing plans in Vietnam. We can run an initial assessment, identify the right zone for your sector, and walk you through the full setup timeline before you commit.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign investor own 100% of a manufacturing company in Vietnam?</p>
-      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.Do I still need an IRC under Vietnam’s new investment law?</p>
-      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate. The IRC is still required and is processed in parallel with your entity setup.Is there a minimum capital requirement for manufacturing companies in Vietnam?</p>
-      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital. Registering insufficient capital can delay approvals and create compliance risks.Do I need to be inside an industrial zone to manufacture in Vietnam?</p>
+      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.</p>
+      <p><strong>Do I still need an IRC under Vietnam’s new investment law?</strong></p>
+      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate.</p>
+      <p><strong>The IRC is still required and is processed in parallel with your entity setup. Is there a minimum capital requirement for manufacturing companies in Vietnam?</strong></p>
+      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital.</p>
+      <p><strong>Registering insufficient capital can delay approvals and create compliance risks. Do I need to be inside an industrial zone to manufacture in Vietnam?</strong></p>
       <p>You don’t need to operate within an industrial zone to start manufacturing in Vietnam but it is highly recommended. If you set up outside a designated zone, you will need to obtain construction permits, fire safety approvals, and environmental impact assessments separately.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>Nitrile Gloves in Bulk: How to get a Supplier during COVID</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -1852,19 +1777,15 @@ module.exports = {
       <p>What is the difference between the Investment Registration Certificate (IRC) and the Enterprise Registration Certificate (ERC)?</p>
       <p>The Investment Registration Certificate (IRC) approves the foreign investment project, detailing the investor, project scope, location, and capital. It’s issued by the Department of Finance.</p>
       <p>The Enterprise Registration Certificate (ERC) establishes the legal company that will carry out the project. It includes details like the company name, legal representative, and charter capital, and is issued by the Business Registration Office.</p>
-      <p>The IRC approves the project; the ERC registers the company. Both are required for foreign-invested businesses in Vietnam.How do I know if my business line is restricted?</p>
-      <p>Certain business lines are restricted or conditional for foreign investors under Vietnam’s Investment Law. Check the latest government list or consult with the Department of Finance or a legal expert to confirm. If your sector is restricted, you may need extra licenses, a local partner, or special approvals to proceed.What language must company documents be in?</p>
-      <p>Official company registration documents and applications must be submitted in Vietnamese. Supporting documents from foreign investors (such as passports, company charters, or certificates) must be translated into Vietnamese and notarised or legalised according to Vietnamese regulations.Can I change the company’s business scope later?</p>
-      <p>Yes, you can change or expand the company’s business scope after its establishment. This requires submitting an application to amend the Enterprise Registration Certificate with the Business Registration Office and, if applicable, updating the Investment Registration Certificate with the Department of Finance. The amendment process involves approval from the authorities and may take several weeks, depending on the nature of the changes.What happens if I fail to contribute the charter capital on time?</p>
+      <p>The IRC approves the project; the ERC registers the company.</p>
+      <p><strong>Both are required for foreign-invested businesses in Vietnam. How do I know if my business line is restricted?</strong></p>
+      <p>Certain business lines are restricted or conditional for foreign investors under Vietnam’s Investment Law. Check the latest government list or consult with the Department of Finance or a legal expert to confirm.</p>
+      <p><strong>If your sector is restricted, you may need extra licenses, a local partner, or special approvals to proceed. What language must company documents be in?</strong></p>
+      <p>Official company registration documents and applications must be submitted in Vietnamese. Supporting documents from foreign investors (such as passports, company charters, or certificates) must be translated into Vietnamese and notarised or legalised according to Vietnamese regulations.</p>
+      <p><strong>Can I change the company’s business scope later?</strong></p>
+      <p>Yes, you can change or expand the company’s business scope after its establishment. This requires submitting an application to amend the Enterprise Registration Certificate with the Business Registration Office and, if applicable, updating the Investment Registration Certificate with the Department of Finance. The amendment process involves approval from the authorities and may take several weeks, depending on the nature of the changes.</p>
+      <p><strong>What happens if I fail to contribute the charter capital on time?</strong></p>
       <p>The law requires foreign investors to contribute the registered charter capital within a specified timeframe, usually 90 days from the date of the Enterprise Registration Certificate issuance. Failure to contribute the charter capital on time can lead to administrative sanctions, including fines and potential suspension or revocation of the Investment Registration Certificate.</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Mergers and Acquisitions in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -1927,15 +1848,7 @@ module.exports = {
         <li>Director-level work permit: There are no special requirements provided that your name is in the sponsor company’s business registration certificate as a legal representative.</li>
       </ul>
       <p>TTH Business can assist you with finding a sponsor for obtaining a work permit in Vietnam, as well as manage your application in coordination with the sponsoring organization. We can also advise you on how to complete the preliminary steps, such as undergoing criminal record checks and preparing a certificate of work experience.</p>
-      <p>If you are interested in relocating to work in Vietnam, contact us via the form below! One of our experts will get in touch and help you plan your move based on your specific situation.Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Buying Property in Vietnam As a Foreigner</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>If you are interested in relocating to work in Vietnam, contact us via the form below! One of our experts will get in touch and help you plan your move based on your specific situation.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -1968,8 +1881,7 @@ module.exports = {
       <p>Sectors such as education and health will receive corporate income tax rate of 10% for the life of the project.</p>
       <h3>Personal Income Tax</h3>
       <p>Vietnam personal income tax rates are progressive for both local and foreign residents. Non residents are subject to 20% flat personal income tax.</p>
-      <p>Monthly Income (VND)Tax Rate (%)To Be Paid (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Income (VND)</th><th>Tax Rate (%)</th><th>To Be Paid (VND)</th></tr>">
         <tr><td>Up to 5,000,000</td><td>5</td><td>Income x 5%</td></tr>
       </table>
       <table class="spec-table">
@@ -2126,15 +2038,7 @@ module.exports = {
       <p>Under IAS 2 only weighted average and First-in-First Out (FIFO) method is allowed to be used, (Last-In First-Out) LIFO is prohibited to use (IAS 2 revised December 2003) while under VAS it is allowed to use any methods, however, when using LIFO the company should disclose of the effect of using LIFO in comparison to FIFO or weighted average.</p>
       <h3>Setting up Accounting Software</h3>
       <p>Since Vietnam uses its own accounting standards many of the global accounting softwares cannot be directly used. However, as long as the accounting software can be modified TTH Business will be able to configure it to follow the VAS standards.</p>
-      <p> Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Getting started with importing aquafeed into Vietnam</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
+      <p> </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -2178,8 +2082,7 @@ module.exports = {
       <h2>Corporate compliance in Vietnam throughout the year</h2>
       <h3>Overview of Vietnamese compliance reporting deadlines</h3>
       <p>You must ensure corporate compliance for your operations throughout the year in Vietnam. Several types of reports and submissions are required from companies, and deadlines can vary depending on whether they relate to annual, bi-annual, quarterly, or monthly submissions. Below, you will find a complete overview of the typical submissions required for businesses in Vietnam:</p>
-      <p>Compliance intervalType of tax/reportDeclaration and payment deadline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Compliance interval</th><th>Type of tax/report</th><th>Declaration and payment deadline</th></tr>">
         <tr><td>Quarterly compliance</td><td>VAT</td><td>30th day of the following quarter</td></tr>
       </table>
       <table class="spec-table">
@@ -2221,15 +2124,7 @@ module.exports = {
       <p>This is also important for business licenses. If you plan to start providing a new service or selling a new product throughout the year, you will need to apply for the corresponding permit within 10 days.</p>
       <h3>Consequences of non-compliance</h3>
       <p>Failure to comply with tax submission and payment requirements can result in severe consequences for your company, such as fines which will be calculated based on the number of late days. Ignoring these fines and avoiding reporting claims may result in government bodies annulling a company's license and restricting any future operations by that entity.</p>
-      <p>TTH Business’s team of advisors is experienced with corporate compliance in Vietnam and can assist you with ensuring compliance through accurate and timely reporting. If you are interested in partnering with us to navigate the intricacies of tax and payroll through our comprehensive corporate compliance service, contact us via the form below!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Corporate Income Tax for Vietnam Foreign Branch Office</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Minimum Capital Requirement in Vietnam For Foreign Companies</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>TTH Business’s team of advisors is experienced with corporate compliance in Vietnam and can assist you with ensuring compliance through accurate and timely reporting. If you are interested in partnering with us to navigate the intricacies of tax and payroll through our comprehensive corporate compliance service, contact us via the form below!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -2269,8 +2164,7 @@ module.exports = {
       <h3>Establishing a Joint Stock manufacturing company in Vietnam (JSC)</h3>
       <p>A Joint Stock Company (JSC) requires at least 3 founding shareholders and supports an unlimited number of subsequent shareholders. It allows you to issue different classes of shares and is the only structure that can list publicly.</p>
       <p>JSCs are more common for trading and financial services than for manufacturing, but they make sense for large-scale facilities with multiple investors or where future public listing is part of the plan.</p>
-      <p>FeatureLLCJSC</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Feature</th><th>LLCJSC</th></tr>">
         <tr><td>Minimum members/shareholders</td><td>1 (single-member) or 2-50 (multi-member)</td><td>At least 3 founding shareholders</td></tr>
       </table>
       <table class="spec-table">
@@ -2316,7 +2210,7 @@ module.exports = {
       <h3>Step 3: Obtain the Investment Registration Certificate (IRC)</h3>
       <p>The IRC formally approves your investment project under the Law on Investment 2025. It records project name, location, business scope, investment capital, project term, and any applicable incentives or conditions.</p>
       <p>The authority handling your application depends on where your factory is located:</p>
-      <p>AuthorityProjects</p>
+      <p>Authority | Projects</p>
       <p> Management Board of the relevant zone | - Projects within industrial parks, export processing zones, high-tech parks, digital technology zones, or economic zones.</p>
       <ul>
         <li>Covers the majority of foreign manufacturing setups. |</li>
@@ -2342,7 +2236,7 @@ module.exports = {
         <li>An import license, for bringing in foreign-produced raw materials or manufacturing components</li>
       </ul>
       <p>The scope of these requirements depends on what you manufacture, not just how your company is structured. Some sectors carry specific facility, personnel, and quality standards that apply regardless of company size, for example:</p>
-      <p>IndustryKey Requirements</p>
+      <p>Industry | Key Requirements</p>
       <p> Cosmetics production | – The product manager must have a degree in either Chemistry, Biology, Pharmaceutical Science or in another relevant major</p>
       <p>– Separate areas for storing flammable and explosive matters, highly toxic substances, discharged or returned products</p>
       <p>– Raw materials must meet the quality standards adopted by the manufacturer |</p>
@@ -2377,19 +2271,14 @@ module.exports = {
       <p>Talk to our consultants about your manufacturing plans in Vietnam. We can run an initial assessment, identify the right zone for your sector, and walk you through the full setup timeline before you commit.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign investor own 100% of a manufacturing company in Vietnam?</p>
-      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.Do I still need an IRC under Vietnam’s new investment law?</p>
-      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate. The IRC is still required and is processed in parallel with your entity setup.Is there a minimum capital requirement for manufacturing companies in Vietnam?</p>
-      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital. Registering insufficient capital can delay approvals and create compliance risks.Do I need to be inside an industrial zone to manufacture in Vietnam?</p>
+      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.</p>
+      <p><strong>Do I still need an IRC under Vietnam’s new investment law?</strong></p>
+      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate.</p>
+      <p><strong>The IRC is still required and is processed in parallel with your entity setup. Is there a minimum capital requirement for manufacturing companies in Vietnam?</strong></p>
+      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital.</p>
+      <p><strong>Registering insufficient capital can delay approvals and create compliance risks. Do I need to be inside an industrial zone to manufacture in Vietnam?</strong></p>
       <p>You don’t need to operate within an industrial zone to start manufacturing in Vietnam but it is highly recommended. If you set up outside a designated zone, you will need to obtain construction permits, fire safety approvals, and environmental impact assessments separately.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>Nitrile Gloves in Bulk: How to get a Supplier during COVID</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -2471,19 +2360,15 @@ module.exports = {
       <h2>FAQs on Representative Offices in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>Can I hire employees in Vietnam through my Representative Office (RO)?</p>
-      <p>It is possible for a representative office to hire both local Vietnamese and foreign employees. However,  but only for internal roles, non-commercial roles such as research, marketing, and administrative functions. The RO cannot engage employees for direct commercial activities.What taxes must a representative office pay in Vietnam?</p>
-      <p>Since a rep office is not allowed to generate revenue, it is not liable to pay corporate income tax and VAT in Vietnam. However, if you are hiring employees, the representative office is responsible for withholding and paying Personal Income Tax (PIT) for its employees, as well as contributing to Social Insurance, Health Insurance, and Unemployment Insurance for Vietnamese employees as per Vietnamese labor and tax laws.Can I convert my representative office into a company later?</p>
-      <p>It is not possible to convert a representative office into a limited liability company or any other form of legal entity. If you decide to start commercial, revenue-generating operations later, you must register a new legal entity (such as a limited liability company or joint-stock company) in Vietnam. During that process, you will also close your representative office.Can the RO be used to import goods?</p>
-      <p>Representative offices are strictly prohibited from engaging in importing, exporting, or trading activities. Their functions are limited to non-commercial activities like market research and promotion.What are the benefits of setting up a representative office in Vietnam?</p>
+      <p>It is possible for a representative office to hire both local Vietnamese and foreign employees. However,  but only for internal roles, non-commercial roles such as research, marketing, and administrative functions.</p>
+      <p><strong>The RO cannot engage employees for direct commercial activities. What taxes must a representative office pay in Vietnam?</strong></p>
+      <p>Since a rep office is not allowed to generate revenue, it is not liable to pay corporate income tax and VAT in Vietnam. However, if you are hiring employees, the representative office is responsible for withholding and paying Personal Income Tax (PIT) for its employees, as well as contributing to Social Insurance, Health Insurance, and Unemployment Insurance for Vietnamese employees as per Vietnamese labor and tax laws.</p>
+      <p><strong>Can I convert my representative office into a company later?</strong></p>
+      <p>It is not possible to convert a representative office into a limited liability company or any other form of legal entity. If you decide to start commercial, revenue-generating operations later, you must register a new legal entity (such as a limited liability company or joint-stock company) in Vietnam.</p>
+      <p><strong>During that process, you will also close your representative office. Can the RO be used to import goods?</strong></p>
+      <p>Representative offices are strictly prohibited from engaging in importing, exporting, or trading activities. Their functions are limited to non-commercial activities like market research and promotion.</p>
+      <p><strong>What are the benefits of setting up a representative office in Vietnam?</strong></p>
       <p>A rep office is mainly used by companies either planning on expanding into Vietnam or have global presence but would like to strengthen their local relations.</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Set Up an Office in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Branch Office in Vietnam</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Vietnam Visa Exemption: Visa-Free Entry now extended to 45 Days</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -2565,19 +2450,15 @@ module.exports = {
       <h2>FAQs on Representative Offices in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>Can I hire employees in Vietnam through my Representative Office (RO)?</p>
-      <p>It is possible for a representative office to hire both local Vietnamese and foreign employees. However,  but only for internal roles, non-commercial roles such as research, marketing, and administrative functions. The RO cannot engage employees for direct commercial activities.What taxes must a representative office pay in Vietnam?</p>
-      <p>Since a rep office is not allowed to generate revenue, it is not liable to pay corporate income tax and VAT in Vietnam. However, if you are hiring employees, the representative office is responsible for withholding and paying Personal Income Tax (PIT) for its employees, as well as contributing to Social Insurance, Health Insurance, and Unemployment Insurance for Vietnamese employees as per Vietnamese labor and tax laws.Can I convert my representative office into a company later?</p>
-      <p>It is not possible to convert a representative office into a limited liability company or any other form of legal entity. If you decide to start commercial, revenue-generating operations later, you must register a new legal entity (such as a limited liability company or joint-stock company) in Vietnam. During that process, you will also close your representative office.Can the RO be used to import goods?</p>
-      <p>Representative offices are strictly prohibited from engaging in importing, exporting, or trading activities. Their functions are limited to non-commercial activities like market research and promotion.What are the benefits of setting up a representative office in Vietnam?</p>
+      <p>It is possible for a representative office to hire both local Vietnamese and foreign employees. However,  but only for internal roles, non-commercial roles such as research, marketing, and administrative functions.</p>
+      <p><strong>The RO cannot engage employees for direct commercial activities. What taxes must a representative office pay in Vietnam?</strong></p>
+      <p>Since a rep office is not allowed to generate revenue, it is not liable to pay corporate income tax and VAT in Vietnam. However, if you are hiring employees, the representative office is responsible for withholding and paying Personal Income Tax (PIT) for its employees, as well as contributing to Social Insurance, Health Insurance, and Unemployment Insurance for Vietnamese employees as per Vietnamese labor and tax laws.</p>
+      <p><strong>Can I convert my representative office into a company later?</strong></p>
+      <p>It is not possible to convert a representative office into a limited liability company or any other form of legal entity. If you decide to start commercial, revenue-generating operations later, you must register a new legal entity (such as a limited liability company or joint-stock company) in Vietnam.</p>
+      <p><strong>During that process, you will also close your representative office. Can the RO be used to import goods?</strong></p>
+      <p>Representative offices are strictly prohibited from engaging in importing, exporting, or trading activities. Their functions are limited to non-commercial activities like market research and promotion.</p>
+      <p><strong>What are the benefits of setting up a representative office in Vietnam?</strong></p>
       <p>A rep office is mainly used by companies either planning on expanding into Vietnam or have global presence but would like to strengthen their local relations.</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Set Up an Office in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Branch Office in Vietnam</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Vietnam Visa Exemption: Visa-Free Entry now extended to 45 Days</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -2648,17 +2529,12 @@ module.exports = {
       <h2>Frequently Asked Questions on Hiring in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>Are foreign employees subject to the same contributions as locals?</p>
-      <p>No, foreign employees typically contribute to social and health insurance but are exempt from unemployment insurance.Can salaries be paid in foreign currency?</p>
-      <p>No, employers in Vietnam must pay salaries in Vietnamese Dong (VND), unless the employee works overseas for a Vietnamese company.Do I need to register an Internal Labor Regulation (ILR)?</p>
-      <p>Yes, but only if you employ 10 or more workers. The ILR must:Do interns need employment contracts?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Managing and Recruiting Remote Employees in Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Set Up a Trading Company in Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>No, foreign employees typically contribute to social and health insurance but are exempt from unemployment insurance.</p>
+      <p><strong>Can salaries be paid in foreign currency?</strong></p>
+      <p>No, employers in Vietnam must pay salaries in Vietnamese Dong (VND), unless the employee works overseas for a Vietnamese company.</p>
+      <p><strong>Do I need to register an Internal Labor Regulation (ILR)?</strong></p>
+      <p>Yes, but only if you employ 10 or more workers.</p>
+      <p><strong>The ILR must:Do interns need employment contracts?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -2820,18 +2696,11 @@ module.exports = {
       <p>What are the advantages of pursuing merger and acquisition for foreign investors in Vietnam?</p>
       <p>Here are the advantages of pursuing mergers and acquisitions for foreign investors in Vietnam, presented concisely:Can Joint Ventures be classified as mergers under Vietnamese law?</p>
       <p>Yes, joint ventures can be classified as "economic concentrations" subject to merger control under Vietnamese law. The 2018 Competition Law defines a joint venture broadly, encompassing all types of joint ventures between two or more enterprises, including greenfield joint ventures.</p>
-      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.How do I prepare for potential post-merger integration challenges?</p>
+      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.</p>
+      <p><strong>How do I prepare for potential post-merger integration challenges?</strong></p>
       <p>Preparing for potential post-merger integration challenges involves several key strategies:</p>
-      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -2896,8 +2765,7 @@ module.exports = {
       </ul>
       <h2>Priority Sectors and Locations for Tax Incentives in Vietnam</h2>
       <p>As a foreign investor entering the market, it is important to acquire insight into these available tax incentives to secure the most effective preferential tax treatments and maximize returns. Here are the priority sectors and locations for tax incentives in Vietnam:</p>
-      <p>CategoryExamplesIncentive Highlights</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Category</th><th>Examples</th><th>Incentive Highlights</th></tr>">
         <tr><td>High Technology and R&D</td><td>IT, biotechnology, advanced manufacturing, and research centers</td><td>Preferential CIT (10%), extended tax holidays, and R&D support.</td></tr>
       </table>
       <table class="spec-table">
@@ -2944,18 +2812,14 @@ module.exports = {
       <h2>Frequently Asked Questions on Tax Incentives in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>Are tax incentives automatically applied to my business?</p>
-      <p>No, you must apply for incentives during the investment licensing or project approval stage. Failure to register for incentives at the appropriate time means a company may lose eligibility for these benefits.Can CIT incentives be extended?</p>
-      <p>Yes, under certain conditions, authorities may extend CIT incentives if your business continues to meet eligibility criteria or if the project expands in scope. However, you must submit a proper application, and approval is not a guarantee.Do foreign investors receive duty exemptions for exports?</p>
-      <p>Yes, many export products are duty-exempt, especially those produced in export processing zones (EPZs). EPZs specifically encourage export-oriented production and provide tax and customs duty advantages.Do I need local partners to access incentives?</p>
-      <p>No, it is not a requirement to have local partners to access incentives. 100% foreign-owned companies can apply, provided they meet legal and regulatory requirements. However, in specific regulated environments or for certain incentives, a local partnership structure may be beneficial or required for market access.Can I apply for incentives after my business is already operational?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Tax Reporting in Vietnam: Essential Guide for Foreign Investors</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Set Up an Education Business in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>No, you must apply for incentives during the investment licensing or project approval stage.</p>
+      <p><strong>Failure to register for incentives at the appropriate time means a company may lose eligibility for these benefits. Can CIT incentives be extended?</strong></p>
+      <p>Yes, under certain conditions, authorities may extend CIT incentives if your business continues to meet eligibility criteria or if the project expands in scope.</p>
+      <p><strong>However, you must submit a proper application, and approval is not a guarantee. Do foreign investors receive duty exemptions for exports?</strong></p>
+      <p>Yes, many export products are duty-exempt, especially those produced in export processing zones (EPZs).</p>
+      <p><strong>EPZs specifically encourage export-oriented production and provide tax and customs duty advantages. Do I need local partners to access incentives?</strong></p>
+      <p>No, it is not a requirement to have local partners to access incentives. 100% foreign-owned companies can apply, provided they meet legal and regulatory requirements. However, in specific regulated environments or for certain incentives, a local partnership structure may be beneficial or required for market access.</p>
+      <p><strong>Can I apply for incentives after my business is already operational?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -3010,15 +2874,7 @@ module.exports = {
       <h2>Set Up Your Joint Venture in Vietnam with TTH Business</h2>
       <p>Setting up a joint venture in Vietnam requires a thorough understanding of local regulations and requirements to stay compliant with laws. TTH Business’s local experts will prepare the necessary documents and handle the entire process on your behalf from registration to licenses and permits.</p>
       <p>Furthermore, we will assist with ongoing compliance, including initiating timely renewals and detailed tax reporting.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Hiring Foreign Workers in Vietnam: Key Requirements and Procedures</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Joint-Stock Company In Vietnam: How To Establish</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Setting Up a Small Business in Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -3083,8 +2939,7 @@ module.exports = {
       </ul>
       <h3>Average Cost of Starting a Company in Vietnam</h3>
       <p>Although there are no minimum requirements for most sectors, the Department of Finance recommends roughly around ~ USD 10,000 to cover initial expenses. Certain sectors, however, have specific capital requirements due to regulatory standards:</p>
-      <p>IndustryCapital Requirements</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Industry</th><th>Capital Requirements</th></tr>">
         <tr><td>Real Estate</td><td>VND 20 billion (~USD 878,000)</td></tr>
       </table>
       <table class="spec-table">
@@ -3100,8 +2955,7 @@ module.exports = {
         <tr><td>Medical Services</td><td>Can vary depending on the specific service offered and are assessed by the DPI on a case-by-case basis.</td></tr>
       </table>
       <p>Apart from the capital requirements, you also need to consider office space rental costs. This may vary depending on the region and how much space you will need for your office in Vietnam, as well as the location. The Ministry of Construction in Vietnam rates buildings into three tiers depending on the architecture, infrastructure, and management services of the building. Different regions have different costs for each tier. Here’s how much office space would cost in HCMC and Hanoi:</p>
-      <p>CategoryHo Chi Minh CityHanoi</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Category</th><th>Ho Chi Minh City</th><th>Hanoi</th></tr>">
         <tr><td>A</td><td>USD 49.6 to 60 /sqm per month</td><td>USD 32 /sqm per month</td></tr>
       </table>
       <table class="spec-table">
@@ -3120,20 +2974,14 @@ module.exports = {
       </ul>
       <h2>Frequently asked questions</h2>
       <p>How long does the company registration process take?</p>
-      <p>The company registration process in Vietnam typically takes between 60 to 80 working days for most businesses, particularly for foreign investors who need an IRC and an ERC. This timeframe may vary depending on the complexity of the business and specific regulatory requirements. For example, while the ERC can be issued within 3 working days after submission of documents, the overall process may extend due to additional reviews by authorities or if special licenses are required.How do I choose the right location for my office in Vietnam?</p>
+      <p>The company registration process in Vietnam typically takes between 60 to 80 working days for most businesses, particularly for foreign investors who need an IRC and an ERC. This timeframe may vary depending on the complexity of the business and specific regulatory requirements. For example, while the ERC can be issued within 3 working days after submission of documents, the overall process may extend due to additional reviews by authorities or if special licenses are required.</p>
+      <p><strong>How do I choose the right location for my office in Vietnam?</strong></p>
       <p>To choose the right office location in Vietnam, there are a couple of factors you should consider:</p>
-      <p>Growth potential – Consider the space&#x27;s ability to accommodate future expansion without needing to relocate.How do I obtain work permits for foreign employees?</p>
+      <p>Growth potential – Consider the space&#x27;s ability to accommodate future expansion without needing to relocate.</p>
+      <p><strong>How do I obtain work permits for foreign employees?</strong></p>
       <p>To choose the right office location in Vietnam, there are a couple of factors you should consider:</p>
-      <p>Growth potential – Consider the space&#x27;s ability to accommodate future expansion without needing to relocate.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Set Up a Branch Office in Vietnam</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Coronavirus updates: Changes to visas and work permits in Vietnam</h3>
-      <p>Lauri Lahi→Local team in Vietnam</p>
+      <p>Growth potential – Consider the space&#x27;s ability to accommodate future expansion without needing to relocate.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -3231,30 +3079,22 @@ module.exports = {
         <li>Laos</li>
         <li>Philippines</li>
       </ul>
-      <p>Are you interested in registering a trademark for your brand in Vietnam or Southeast Asia? Contact TTH Business via the form below to book a free consultation with a registration expert!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Drugs and Pharmaceutical Product Registration in Vietnam</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Complete Guide to Medical Device Registration in Vietnam (Updated)</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Business in Vietnam - How to Arrange Meetings and Win Deals</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>Are you interested in registering a trademark for your brand in Vietnam or Southeast Asia? Contact TTH Business via the form below to book a free consultation with a registration expert!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
   "art:virtual-office-fdi-rules-vietnam": `<section class="section"><div class="wrap"><div class="prose">
 <h2>In detail</h2>
-      <p>We’ve helped 11,700+ companies set up and operate across emerging markets, including:Linköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsLinköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsOverview</p>
+      
       <h2>How a virtual office works in Vietnam</h2>
       <p>Every company in Vietnam must have a registered office address at a commercial building. A virtual office provides that address, so you can register your company, get your Enterprise Registration Certificate and, if you have foreign capital, your Investment Registration Certificate, without leasing a whole office.</p>
-      <p>The address has to be a real commercial location. Vietnam does not allow a company to register at a residential apartment, so a proper office address is not optional. We provide a registered business address in a commercial building in Ho Chi Minh City, with signage and mail handling, which is what the business registration authority and the tax office expect to find.Why companies use one</p>
+      <p>The address has to be a real commercial location. Vietnam does not allow a company to register at a residential apartment, so a proper office address is not optional. We provide a registered business address in a commercial building in Ho Chi Minh City, with signage and mail handling, which is what the business registration authority and the tax office expect to find. Why companies use one</p>
       <h2>Why set up with a virtual office</h2>
       <p>An office address is one of the prerequisites to register a company in Vietnam. For most foreign investors, a virtual office is the practical way to meet it:</p>
       <ul>
         <li>Lower cost. A registered address costs far less than leasing commercial space. If your business does not need a physical location to operate, it is the better option.</li>
         <li>Faster market entry. Finding office space with the right permits is slow when you are entering a new market. A ready, compliant address lets you register and start sooner.</li>
-        <li>Yours to keep. You can continue using the registered address even after you move operations to your own premises later.What you get</li>
+        <li>Yours to keep. You can continue using the registered address even after you move operations to your own premises later. What you get</li>
       </ul>
       <h2>What our virtual office includes</h2>
       <p>A registered address that does everything a company head office has to do, and stands up to the tax office.</p>
@@ -3269,15 +3109,15 @@ module.exports = {
       <h3>Mail handling</h3>
       <p>Tax notices and official correspondence received at the office and forwarded to you promptly.</p>
       <h3>Desk space for staff</h3>
-      <p>Workstations we can provide for your on-site team, for USD 250 per desk a month.Related services</p>
+      <p>Workstations we can provide for your on-site team, for USD 250 per desk a month. Related services</p>
       <h2>The rest of the setup</h2>
       <p>A virtual office is one piece of getting set up in Vietnam. These are the pieces it most often pairs with.</p>
       <h3>Vietnamese company setup</h3>
-      <p>LLC or JSC registration with the ERC and, for foreign capital, the IRC. The virtual office is the address this is filed against.See details →</p>
+      <p>LLC or JSC registration with the ERC and, for foreign capital, the IRC. The virtual office is the address this is filed against. See details</p>
       <h3>Product registration</h3>
-      <p>VFA food declarations, DAV cosmetics and drugs, IMDA medical devices, MARD produce. Handled by the same Ho Chi Minh team.See details →</p>
+      <p>VFA food declarations, DAV cosmetics and drugs, IMDA medical devices, MARD produce. Handled by the same Ho Chi Minh team. See details</p>
       <h3>Vietnam visas</h3>
-      <p>LD work visas, DT investor, DN business, NN foreign-organization, TT spouse — sponsored by the company the address sits behind.See details →Common questions</p>
+      <p>LD work visas, DT investor, DN business, NN foreign-organization, TT spouse — sponsored by the company the address sits behind.</p>
       <h2>Virtual office FAQs</h2>
       <p>Specific questions about using a virtual office to register and operate a company in Vietnam.</p>
       <h3>Is a virtual office accepted for company registration in Vietnam?</h3>
@@ -3304,7 +3144,7 @@ module.exports = {
       <h3>Can I switch to a physical office later?</h3>
       <p>+</p>
       <h2>Talk to our Ho Chi Minh City team</h2>
-      <p>A free, no-obligation consultation: thirty minutes with our Vietnam team to walk through the address, the documents, and how it fits with the ERC, the IRC, and the visas.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>A free, no-obligation consultation: thirty minutes with our Vietnam team to walk through the address, the documents, and how it fits with the ERC, the IRC, and the visas. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "art:fintech-company-vietnam-foreign-ownership": `<section class="section"><div class="wrap"><div class="prose">
@@ -3318,15 +3158,14 @@ module.exports = {
         <li>Technology provider: You can own 100% of a company that builds payment software, APIs, merchant platforms, or fraud tools. Once company registration is complete, you can begin trading straight away, since the software itself carries no State Bank licence.</li>
         <li>Licensed payment provider: You can also own 100% of a company that provides intermediary payment services in Vietnam. However, you must first obtain a State Bank of Vietnam licence, meet the relevant capital threshold, and establish the required technology, security, and operating controls.</li>
       </ul>
-      <p>The dividing line is whether your company touches customer funds. As a technology provider, you build the product and leave the regulated flow to a licensed partner. But as a licensed payment provider, you will hold or move the funds, which falls under the full licensing regime. This shapes everything downstream, from the activities you register to the capital you commit and how far into the payment flow you can reach.Peer-to-peer lending is the only exception.</p>
+      <p>The dividing line is whether your company touches customer funds. As a technology provider, you build the product and leave the regulated flow to a licensed partner. But as a licensed payment provider, you will hold or move the funds, which falls under the full licensing regime. This shapes everything downstream, from the activities you register to the capital you commit and how far into the payment flow you can reach. Peer-to-peer lending is the only exception.</p>
       <p>Decree 94/2025/ND-CP allows P2P lending only through the State Bank’s banking sandbox. A company applying to test a P2P lending solution cannot be foreign-invested and must remain locally owned throughout the testing period.</p>
       <h3>Classifying your fintech business activities</h3>
       <p>During company registration, you must select relevant activities from Vietnam’s standard industrial classification system, known as VSIC codes. These codes define your permitted business scope. They also shape how authorities assess your foreign-investment application and whether your business needs State Bank approval on top of registration.</p>
       <p>Most fintech companies register several codes rather than one, simply because they run several activities at once. A payment platform, for instance, might register a software activity, a data-processing activity, and the payment-service activity that sits behind its licence.</p>
       <p>Each of those carries a separate code. A software code on its own, however, does not entitle your company to provide a regulated payment service.</p>
       <p>The current classification comes from Decision No. 36/2025/QD-TTg, known as VSIC 2025, which took effect on 15 November 2025 and replaced the earlier Decision No. 27/2018/QD-TTg. The table below maps the activities most fintech companies register in Vietnam.</p>
-      <p>ActivityVSIC codeForeign ownershipScope</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Activity</th><th>VSIC code</th><th>Foreign ownership</th><th>Scope</th></tr>">
         <tr><td>Other computer programming</td><td>6219</td><td>100%</td><td>Writing, testing, and maintaining payment software, APIs, and applications, whether for your own product or a client</td></tr>
       </table>
       <table class="spec-table">
@@ -3377,8 +3216,7 @@ module.exports = {
       <h3>Capital must match the licensed service</h3>
       <p>Your charter capital depends on which service you license. Decree 52/2024/ND-CP mandates this for six categories of services, and with two tiers of capital requirements depending on your service.</p>
       <p>The first tier sits at VND 50 billion (roughly USD 1.96 million), covering customer-facing services. The second tier sits six times higher, at VND 300 billion (about USD 11.8 million). It covers the infrastructure services that clear and route funds between institutions.</p>
-      <p>Licensed serviceMinimum actual or allocated charter capital</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Licensed service</th><th>Minimum actual or allocated charter capital</th></tr>">
         <tr><td>E-wallet services</td><td>VND 50 billion</td></tr>
       </table>
       <table class="spec-table">
@@ -3405,7 +3243,7 @@ module.exports = {
         <li>Technology-based credit scoring: Technology that assesses creditworthiness using data and automated methods.</li>
       </ul>
       <p>Before applying, you need a Vietnam entity, a working product, and a clear testing plan. Your application must show how you will manage technology, data, fraud, operational, and customer-protection risks.</p>
-      <p>The certificate lets you test only the approved solution, within the scope set by the State Bank.  Each pilot runs for a maximum of two years from the certificate date, with limited extensions beyond that. All testing stays within Vietnam, since the sandbox does not allow cross-border operation during the trial.Plan for the test to end.</p>
+      <p>The certificate lets you test only the approved solution, within the scope set by the State Bank.  Each pilot runs for a maximum of two years from the certificate date, with limited extensions beyond that. All testing stays within Vietnam, since the sandbox does not allow cross-border operation during the trial. Plan for the test to end.</p>
       <p>A sandbox certificate does not convert into a permanent payment or financial-services licence. Therefore, you should use the test period to validate the product, build compliance evidence, and prepare for the regulatory route that applies after testing.</p>
       <h2>How to Set Up a Foreign-Owned Fintech Company in Vietnam</h2>
       <p>How far you travel through these steps depends on your activity. A software provider can start trading once the company is set up, while a payment provider has to clear the State Bank licence before it launches.</p>
@@ -3462,23 +3300,19 @@ module.exports = {
       <h2>Frequently asked questions</h2>
       <p>Can a foreigner own 100% of a fintech company in Vietnam?</p>
       <p>Foreign investors can own 100% of most fintech companies in Vietnam, including software companies and intermediary payment service providers, because the law sets no general foreign ownership cap for these activities.</p>
-      <p>The main exception is peer-to-peer lending, where the company must be wholly Vietnamese-owned during the sandbox. Your ceiling depends on the specific activity you register.Is there a foreign ownership cap for payment companies in Vietnam?</p>
+      <p>The main exception is peer-to-peer lending, where the company must be wholly Vietnamese-owned during the sandbox.</p>
+      <p><strong>Your ceiling depends on the specific activity you register. Is there a foreign ownership cap for payment companies in Vietnam?</strong></p>
       <p>Decree 52/2024/ND-CP sets no fixed foreign ownership cap for intermediary payment services. A 49% limit appeared in an early draft and was dropped before the decree took effect on 1 July 2024.</p>
-      <p>That said, intermediary payment services remain an uncommitted sector under Vietnam&#x27;s WTO and CPTPP commitments, and they are classified as conditional business investment. The State Bank therefore reviews foreign shareholding as part of the license assessment rather than applying a set percentage, so confirm your intended structure before you commit to it.Does a payment gateway need a State Bank of Vietnam license?</p>
+      <p>That said, intermediary payment services remain an uncommitted sector under Vietnam&#x27;s WTO and CPTPP commitments, and they are classified as conditional business investment. The State Bank therefore reviews foreign shareholding as part of the license assessment rather than applying a set percentage, so confirm your intended structure before you commit to it.</p>
+      <p><strong>Does a payment gateway need a State Bank of Vietnam license?</strong></p>
       <p>A payment gateway, listed as electronic payment portal services, counts as one of the six intermediary payment services under Article 22 of Decree 52/2024/ND-CP, so the provider needs a State Bank of Vietnam licence.</p>
-      <p>The minimum charter capital for a gateway is VND 50 billion, about USD 1.96 million. The licence runs for 10 years and is renewable.Can a foreign company provide payment software in Vietnam without a payment license?</p>
+      <p>The minimum charter capital for a gateway is VND 50 billion, about USD 1.96 million.</p>
+      <p><strong>The licence runs for 10 years and is renewable. Can a foreign company provide payment software in Vietnam without a payment license?</strong></p>
       <p>A foreign company can provide payment software in Vietnam without a payment licence, as long as it only builds the technology and a licensed Vietnamese provider runs the regulated flow.</p>
-      <p>The license attaches to the party that handles customer funds, not to the software vendor. A software-only company of this kind can be wholly foreign-owned.Can foreign investors operate a peer-to-peer lending platform in Vietnam?</p>
+      <p>The license attaches to the party that handles customer funds, not to the software vendor.</p>
+      <p><strong>A software-only company of this kind can be wholly foreign-owned. Can foreign investors operate a peer-to-peer lending platform in Vietnam?</strong></p>
       <p>Foreign investors cannot own a peer-to-peer lending platform in Vietnam directly at the moment, because a P2P lending company in the Decree 94/2025 sandbox must be wholly Vietnamese-owned.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Guide to Hiring Foreign Workers in Vietnam: Key Requirements and Procedures</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -3565,18 +3399,13 @@ module.exports = {
       <p>For an assessment of your business's eligibility under the current Negative Investment List, contact TTH Business’s local compliance experts using the form.</p>
       <h2>Frequently asked questions</h2>
       <p>Does the Negative List apply to all foreign countries?</p>
-      <p>In general, the Negative List applies to all foreigners. However, specific Free Trade Agreements (FTAs) may grant better market access (such as higher ownership limits) to investors from member countries.Can I change my business lines after my company is registered?</p>
-      <p>You can add or remove business lines, but adding a "conditional" line requires meeting all applicable requirements and updating your IRC (if applicable).What are the risks of operating in a prohibited sector?</p>
-      <p>Unauthorized operation in a prohibited sector results in the immediate revocation of business licenses, fines, and potential criminal prosecution.How does the 2025 VSIC update affect my current business?</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Direct Investment Capital Account (DICA) Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>The Rise of Green Investments: Opportunities for Sustainable Investment in Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Guide to Trademark Registration in Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>In general, the Negative List applies to all foreigners. However, specific Free Trade Agreements (FTAs) may grant better market access (such as higher ownership limits) to investors from member countries.</p>
+      <p><strong>Can I change my business lines after my company is registered?</strong></p>
+      <p>You can add or remove business lines, but adding a "conditional" line requires meeting all applicable requirements and updating your IRC (if applicable).</p>
+      <p><strong>What are the risks of operating in a prohibited sector?</strong></p>
+      <p>Unauthorized operation in a prohibited sector results in the immediate revocation of business licenses, fines, and potential criminal prosecution.</p>
+      <p><strong>How does the 2025 VSIC update affect my current business?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -3639,17 +3468,12 @@ module.exports = {
       <p>Need help managing your employees in Vietnam? Fill out the form below to connect with our local experts and keep your business compliant.</p>
       <h2>Frequently asked questions</h2>
       <p>Can an employer terminate an employee on probation?</p>
-      <p>Yes, but the employer must provide at least 3 days’ notice before terminating a probationary employee.When should severance pay be paid?</p>
-      <p>Severance pay must settle within 14 working days from the date of termination of the labor contract. In certain cases, such as business closure or natural disasters, this period can extend, but must not exceed 30 days.What happens if an employer closes its business?</p>
-      <p>If a company dissolves, employees require unpaid wages and severance pay before the business closure. The severance pay calculation is based on half a month&#x27;s salary for each year of service, excluding periods covered by unemployment insurance.What should an employee do if they believe they were wrongfully terminated?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Corporate Compliance in Vietnam: A Year in the Life of a Foreign Company</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>Yes, but the employer must provide at least 3 days’ notice before terminating a probationary employee.</p>
+      <p><strong>When should severance pay be paid?</strong></p>
+      <p>Severance pay must settle within 14 working days from the date of termination of the labor contract. In certain cases, such as business closure or natural disasters, this period can extend, but must not exceed 30 days.</p>
+      <p><strong>What happens if an employer closes its business?</strong></p>
+      <p>If a company dissolves, employees require unpaid wages and severance pay before the business closure. The severance pay calculation is based on half a month&#x27;s salary for each year of service, excluding periods covered by unemployment insurance.</p>
+      <p><strong>What should an employee do if they believe they were wrongfully terminated?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -3708,8 +3532,7 @@ module.exports = {
       <h2>Long-term visas in Vietnam</h2>
       <h3>Long-term visas in Vietnam for foreign investors</h3>
       <p>Vietnam has established a specific type of visa to encourage foreign investments into the economy, known as the Đầu Tư (DT) investor Visa. The investor visa is broken down into 4 categories, which determine the length of stay based on the amount and industry of your investment:</p>
-      <p>Visa classificationInvestment requirement(s)Validity period</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Visa classification</th><th>Investment requirement(s)</th><th>Validity period</th></tr>">
         <tr><td>DT1</td><td>Investments totaling ≥ VND 100 billion or investing in preferential areas, occupations, and industries</td><td>5 years</td></tr>
       </table>
       <table class="spec-table">
@@ -3742,15 +3565,7 @@ module.exports = {
         <li>We will submit the application and follow up with the Vietnamese Immigration Department.</li>
         <li>We will collect your TRC upon approval and deliver it when it is convenient for you.</li>
       </ul>
-      <p>Are you interested in planning a short-term stay in Vietnam, or are you considering relocation? Contact TTH Business’s team of local advisors via the form below and we’ll put you in touch with one of our Visa experts to help you start the process!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Coronavirus updates: Changes to visas and work permits in Vietnam</h3>
-      <p>Lauri Lahi→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Setup a Company in Vietnam</h3>
-      <p>Sohaib Arshad→Local team in Vietnam</p>
+      <p>Are you interested in planning a short-term stay in Vietnam, or are you considering relocation? Contact TTH Business’s team of local advisors via the form below and we’ll put you in touch with one of our Visa experts to help you start the process!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -3762,8 +3577,7 @@ module.exports = {
       <p>As of August 15th, 2023, Vietnam has extended the e-visa validity from the standard 30 days to an impressive 90 days. This expansion is a game-changer for tourists, entrepreneurs, and investors. With this extended stay, you have the flexibility to immerse yourself in Vietnam's culture, expand your business ties, or explore emerging investment opportunities.</p>
       <h2>Countries eligible for Vietnam e-visa</h2>
       <p>Citizens from 80 countries can take advantage of the new 90-day e-visa. A complete list is as follows:</p>
-      <p>Country CodeCountry</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Country Code</th><th>Country</th></tr>">
         <tr><td>AND</td><td>Andorra</td></tr>
       </table>
       <table class="spec-table">
@@ -4014,15 +3828,7 @@ module.exports = {
       </ul>
       <p>Our team of experts is ready to guide you through the process of the Vietnam e-visa application, ensuring a smooth process so you can focus on planning your exciting journey.</p>
       <h2>Your gateway to Vietnam: TTH Business's visa services</h2>
-      <p>Unlock your path to Vietnam with TTH Business's e-visa services. By offering a quick, reliable, and simple process, TTH Business effectively takes the hassle out of visa applications. Embrace the extended 90-day stay and make the most of your Vietnamese adventure with TTH Business's professional e-visa services.Share thisX / TwitterLinkedInLink copiedAbout the authorMarlissa DessyCo-founder, TTH Business GroupMore from Marlissa→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Visa Exemption: Visa-Free Entry now extended to 45 Days</h3>
-      <p>Marlissa Dessy→Vietnam</p>
-      <h3>Understanding Vietnam’s Negative Investment List</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Setting up a trading company in Vietnam</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
+      <p>Unlock your path to Vietnam with TTH Business's e-visa services. By offering a quick, reliable, and simple process, TTH Business effectively takes the hassle out of visa applications. Embrace the extended 90-day stay and make the most of your Vietnamese adventure with TTH Business's professional e-visa services.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -4038,7 +3844,7 @@ module.exports = {
         <li>Special preferential rates: These apply to goods originating from countries that share a free trade agreement (FTA) with Vietnam. Vietnam currently has 17 active FTAs, giving it preferential trade links with more than 50 markets worldwide. Rates under this tier are often reduced to 0%, provided you present a valid Certificate of Origin.</li>
         <li>Ordinary rates: These apply to goods from countries outside both categories. Ordinary rates are set at 150% of the corresponding MFN rate, which makes them the most expensive tier by a wide margin.</li>
       </ul>
-      <p>For example, a trading company imports furniture from South Korea and identical furniture from a non-WTO country. The Korean shipment qualifies for special preferential rates under the Vietnam-Korea Free Trade Agreement. The other shipment pays the ordinary rate at 150% of the MFN figure. The products are the same, yet the landed costs differ dramatically because of origin alone.Note on Vietnam’s FTAs</p>
+      <p>For example, a trading company imports furniture from South Korea and identical furniture from a non-WTO country. The Korean shipment qualifies for special preferential rates under the Vietnam-Korea Free Trade Agreement. The other shipment pays the ordinary rate at 150% of the MFN figure. The products are the same, yet the landed costs differ dramatically because of origin alone. Note on Vietnam’s FTAs</p>
       <p>Major agreements include the ASEAN Trade in Goods Agreement (ATIGA), the CPTPP, the EVFTA with the European Union, the UKVFTA, RCEP, and bilateral deals with Japan, South Korea, Chile, and Israel. TTH Business's local agents can confirm whether your goods qualify under any of these agreements.</p>
       <h3>Key Changes to Vietnam’s Tax and Import Duties in 2026</h3>
       <ul>
@@ -4071,8 +3877,7 @@ module.exports = {
       <h3>2. Special Consumption Tax (SCT)</h3>
       <p>SCT is Vietnam's excise tax on goods considered luxury items or harmful to health. It is calculated on the CIF value plus import duty. The amended SCT Law took effect on January 1, 2026 and introduced scheduled increases for several categories, so the rate you pay this year will not necessarily hold next year.</p>
       <p>Here are the main product groups and their 2026 rates:</p>
-      <p>Product GroupSCT Rate in 2026</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Product Group</th><th>SCT Rate in 2026</th></tr>">
         <tr><td>Spirits and liquor (20% ABV or higher)</td><td>65%, rising in stages to 90% by 2031</td></tr>
       </table>
       <table class="spec-table">
@@ -4120,8 +3925,7 @@ module.exports = {
         <li>VAT = (CIF Value + Import Duty + SCT + EPT) x VAT Rate</li>
       </ul>
       <p>Let’s assume you import alcoholic beverages with a CIF value of USD 10,000 from a country with no preferential agreement. For illustration, assume a 20% import duty rate, a 35% SCT rate, and the 10% VAT rate that applies to SCT goods.</p>
-      <p>Values NeededFormulaCalculation</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Values Needed</th><th>Formula</th><th>Calculation</th></tr>">
         <tr><td>Import Duty</td><td>CIF x 20%</td><td>USD 10,000 x 0.20 = USD 2,000</td></tr>
       </table>
       <table class="spec-table">
@@ -4139,7 +3943,7 @@ module.exports = {
       <table class="spec-table">
         <tr><td>Total Taxes</td><td>Import Duty + SCT + VAT</td><td>USD 2,000 + USD 4,200 + USD 1,620 = USD 7,820</td></tr>
       </table>
-      <p>Your USD 10,000 shipment carries USD 7,820 in taxes, a 78% effective rate. Now compare that with a shipment of standard machinery from an FTA partner. With a 0% special preferential duty rate, no SCT, and 8% VAT, the same CIF value would attract only USD 800 in creditable VAT. The gap between these two scenarios explains why HS classification and origin documentation deserve serious attention before you ship.Note</p>
+      <p>Your USD 10,000 shipment carries USD 7,820 in taxes, a 78% effective rate. Now compare that with a shipment of standard machinery from an FTA partner. With a 0% special preferential duty rate, no SCT, and 8% VAT, the same CIF value would attract only USD 800 in creditable VAT. The gap between these two scenarios explains why HS classification and origin documentation deserve serious attention before you ship. Note</p>
       <p>Actual rates depend entirely on your HS code, so confirm your classification against Vietnam's current tariff schedule before committing to any pricing. TTH Business's tax consultants in Vietnam can verify your HS codes and calculate your exact landed cost before your goods leave the origin port.</p>
       <h2>Import Duty Exemptions in Vietnam</h2>
       <p>Vietnam grants customs duty exemptions in several situations. Used correctly, they can significantly optimize your cost structure:</p>
@@ -4155,21 +3959,18 @@ module.exports = {
       <p>Talk to our consultants about calculating and minimizing your import tax and duty in Vietnam. Fill out the form below to book a free consultation.</p>
       <h2>Frequently asked questions</h2>
       <p>Do I need a local business entity in Vietnam to import goods?</p>
-      <p>Under standard regulations, only companies legally registered in Vietnam with a valid import license can clear commercial shipments through customs. If you do not have a local office, you can partner with a local trade service provider like TTH Business to act as your Importer of Record. This allows you to import and distribute your goods legally without the overhead of establishing a permanent company.What happens if I use the wrong HS code on my customs declaration?</p>
-      <p>Using an incorrect HS code can lead to several severe consequences. If the error is caught at the border, customs authorities will hold your shipment, reclassify the goods, and assess the correct duties. You may also face administrative fines for incorrect declaration. If the error is discovered during a retroactive customs audit, you could be liable for years of back taxes, interest charges, and systemic penalties.How does Vietnam verify the customs value of my shipment?</p>
-      <p>Vietnam Customs prioritizes the transaction value method, which is based on the actual price paid as shown on your commercial invoice. However, if they suspect the invoice value is inaccurate, they will refer to their internal national price database for similar commodities. If your declared price falls significantly below their database threshold, you must provide written explanations and evidence of your transaction to defend your valuation.Are promotional samples or marketing materials exempt from import duties?</p>
-      <p>Following the repeal of the low-value tax exemption in February 2025, commercial samples and promotional items are subject to standard import duties and VAT. If the items have no commercial value, you must still declare them and assign a realistic nominal value for customs assessment purposes.Can I recover the VAT I pay at the time of importation?</p>
+      <p>Under standard regulations, only companies legally registered in Vietnam with a valid import license can clear commercial shipments through customs. If you do not have a local office, you can partner with a local trade service provider like TTH Business to act as your Importer of Record. This allows you to import and distribute your goods legally without the overhead of establishing a permanent company.</p>
+      <p><strong>What happens if I use the wrong HS code on my customs declaration?</strong></p>
+      <p>Using an incorrect HS code can lead to several severe consequences. If the error is caught at the border, customs authorities will hold your shipment, reclassify the goods, and assess the correct duties. You may also face administrative fines for incorrect declaration. If the error is discovered during a retroactive customs audit, you could be liable for years of back taxes, interest charges, and systemic penalties.</p>
+      <p><strong>How does Vietnam verify the customs value of my shipment?</strong></p>
+      <p>Vietnam Customs prioritizes the transaction value method, which is based on the actual price paid as shown on your commercial invoice. However, if they suspect the invoice value is inaccurate, they will refer to their internal national price database for similar commodities. If your declared price falls significantly below their database threshold, you must provide written explanations and evidence of your transaction to defend your valuation.</p>
+      <p><strong>Are promotional samples or marketing materials exempt from import duties?</strong></p>
+      <p>Following the repeal of the low-value tax exemption in February 2025, commercial samples and promotional items are subject to standard import duties and VAT. If the items have no commercial value, you must still declare them and assign a realistic nominal value for customs assessment purposes.</p>
+      <p><strong>Can I recover the VAT I pay at the time of importation?</strong></p>
       <p>If your Vietnamese business entity is registered under the standard VAT deduction method, you can offset the input VAT paid at the border against the output VAT you collect from your domestic customers.</p>
-      <p>If you are a dedicated exporter and accumulate excess input VAT that cannot be fully offset. However, you can apply for a formal VAT refund from the tax authority, provided you meet all electronic invoicing and non-cash payment conditions.What document is required to claim a special preferential tariff under an FTA?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Audited Financial Statements in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Choosing a Business Location in Vietnam: Districts of Ho Chi Minh Explained</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>If you are a dedicated exporter and accumulate excess input VAT that cannot be fully offset. However, you can apply for a formal VAT refund from the tax authority, provided you meet all electronic invoicing and non-cash payment conditions.</p>
+      <p><strong>What document is required to claim a special preferential tariff under an FTA?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -4179,8 +3980,7 @@ module.exports = {
       <h2>How to register a trading company in Vietnam</h2>
       <h3>Setting up a licensed legal entity in Vietnam for trading, importing and exporting</h3>
       <p>The most common legal entity for foreign investors looking to set up a trading company in Vietnam is the Limited Liability Company (LLC). Your company must also obtain specific licenses and provide certain details to register for trade in Vietnam if your activities involve internationally manufactured resources or goods:</p>
-      <p>LicenseIssuing authorityDescription</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>License</th><th>Issuing authority</th><th>Description</th></tr>">
         <tr><td>Investment Registration Certificate (IRC)</td><td>Department of Planning and Investment (DPI)</td><td>Outlines your intended business activities, registered capital, and conditions on investment.</td></tr>
       </table>
       <p>If you are going to be importing goods to Vietnam, you must provide a product list with Harmonized System (HS) codes to the DPI |</p>
@@ -4254,15 +4054,7 @@ module.exports = {
         <li>The total value of the consignment (USD)</li>
         <li>Finalized invoice</li>
       </ul>
-      <p>Want to set up a trading company in Vietnam? Contact TTH Business via the form below with a brief overview of your planned activities and one of our local experts will be in touch!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Joint Venture in Vietnam: How to Establish and Key Requirements</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Want to set up a trading company in Vietnam? Contact TTH Business via the form below with a brief overview of your planned activities and one of our local experts will be in touch!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -4338,8 +4130,7 @@ module.exports = {
         <li>The products must adhere to the ASEAN cosmetic claims guidelines, meaning cosmetic products must not declare themselves a preventive or curative means to treating diseases in human beings.</li>
         <li>Should not contain any statements that overstate the properties of the product with unacceptable claims.</li>
       </ul>
-      <p>Product TypeUnacceptable claims</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Product Type</th><th>Unacceptable claims</th></tr>">
         <tr><td>Hair Care products</td><td>· Eliminates dandruff permanently· Restores hair cells· Reverses hair loss· Arrests hair loss· Stimulates hair growth</td></tr>
       </table>
       <table class="spec-table">
@@ -4376,15 +4167,7 @@ module.exports = {
       <p>For many businesses, engaging in such time-consuming and complex processes distracts from their other core operations. In some cases, products require the importer to obtain multiple licenses, which only lengthens the timeline. There is no guarantee that the application will even end up being successful.</p>
       <p>By employing TTH Business’s IOR service, you will not have to deal with the customs and import procedures and instead, TTH Business will act as the importer on your behalf.</p>
       <p>Using an IOR is a cost-effective and proven method of importing products into Vietnam. TTH Business has vast experience in successfully importing products from a range of sectors and can do so at competitive rates.</p>
-      <p>Our team is highly responsive, providing regular updates to our clients regarding their applications. Contact TTH Business today to find out how our IOR service can help bring your product to the Vietnamese market.Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Importing Civil Cryptography Products into Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Calculating Tax and Import Duties in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How Lima Bintang Entered Vietnam And Became Exclusive Supplier To Its Biggest Cinema Chain</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>Our team is highly responsive, providing regular updates to our clients regarding their applications. Contact TTH Business today to find out how our IOR service can help bring your product to the Vietnamese market.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -4396,8 +4179,7 @@ module.exports = {
       <p>However, in September 2017, the Ministry of Industry and Trade issued Decision No. 3610a/QD-BCT whereby over 600 restrictions were removed, creating a lot of business opportunities and making doing business easier for foreign investors.</p>
       <p>Furthermore, in October 2018, the Ministry of Industry and Trade issued Decision No. 3720/QD-BCT which will gradually remove or simplify over 200 other business conditions throughout 2019-2020.</p>
       <p>Examples of some of the eased restrictions:</p>
-      <p>FieldLifted regulations</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Field</th><th>Lifted regulations</th></tr>">
         <tr><td>Food safety</td><td>Food safety regulations were eased for small businesses, e.g., household businesses, hotel restaurants, street food businesses</td></tr>
       </table>
       <table class="spec-table">
@@ -4529,15 +4311,7 @@ module.exports = {
       <p>Want to learn more about Vietnam trade agreements or how to import to Vietnam? Get in touch with our consultants by filling in the form below.</p>
       <p>Further reading:</p>
       <p>How to Calculate Import Tax in Vietnam</p>
-      <p> (import tax calculator included)Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam attracts more foreign Investment in Q2 2022</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>14 Insider Tips for Making the Most Out of Living and Doing Business in Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p> (import tax calculator included)</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -4660,8 +4434,7 @@ module.exports = {
       <p>However, it is a mature park with a limited remaining land-use term compared with newer developments. Investors should check the expiry date, available facilities, and remaining lease period carefully before committing.</p>
       <h2>Types of Industrial Parks and Economic Zones in Vietnam</h2>
       <p>Beyond geography, Vietnam has several types of industrial areas. The classification affects which projects can enter, the applicable procedures, and potentially the incentives available.</p>
-      <p>TypeMain characteristicsSuitable projects</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Type</th><th>Main characteristics</th><th>Suitable projects</th></tr>">
         <tr><td>Standard industrial park</td><td>General manufacturing area with shared infrastructure and industrial land or factories for lease</td><td>Assembly, processing, consumer goods, and general manufacturing</td></tr>
       </table>
       <table class="spec-table">
@@ -4692,8 +4465,7 @@ module.exports = {
       <p>Under the 2025 Corporate Income Tax Law, ordinary industrial parks no longer automatically qualify new projects for preferential corporate income tax solely because they are industrial parks.</p>
       <p>Vietnam's standard corporate income tax rate is 20%. Lower general rates of 15% and 17% are available to certain qualifying smaller enterprises, while separate preferential rates apply to eligible investment projects.</p>
       <p>For manufacturing investments, the main location-related incentive categories are:</p>
-      <p>Project locationPotential corporate income tax treatmentPotential exemption and reduction</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Project location</th><th>Potential corporate income tax treatment</th><th>Potential exemption and reduction</th></tr>">
         <tr><td>Ordinary industrial park without another qualifying condition</td><td>Standard rate, generally 20%</td><td>No incentive solely for being inside the park</td></tr>
       </table>
       <table class="spec-table">
@@ -4722,8 +4494,7 @@ module.exports = {
       <p>A ready-built facility may be sufficient for light manufacturing or assembly, but it can be unsuitable for operations needing heavy machinery, high electrical loads, or specialised wastewater treatment.</p>
       <h3>Industrial Land and Factory Rental Costs in 2026</h3>
       <p>According to Cushman & Wakefield's Q2 2026 industrial market reports, average asking rents were:</p>
-      <p>MarketIndustrial landReady-built factoryIndustrial land occupancy</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Market</th><th>Industrial land</th><th>Ready-built factory</th><th>Industrial land occupancy</th></tr>">
         <tr><td>Northern Vietnam</td><td>USD 137.7/sqm/lease term</td><td>USD 5.0/sqm/month</td><td>64%</td></tr>
       </table>
       <table class="spec-table">
@@ -4845,29 +4616,28 @@ module.exports = {
       <h2>Frequently asked questions</h2>
       <p>Can foreign investors lease industrial land in Vietnam?</p>
       <p>Foreign investors can establish a Vietnamese company and enter into permitted industrial land leasing or subleasing arrangements.</p>
-      <p>In an industrial park, the company normally leases industrial land from the park&#x27;s infrastructure developer or leases an existing factory building. The available rights and lease conditions depend on the project and the developer&#x27;s underlying land-use rights.What is the typical lease term for industrial land in Vietnam?</p>
+      <p>In an industrial park, the company normally leases industrial land from the park&#x27;s infrastructure developer or leases an existing factory building. The available rights and lease conditions depend on the project and the developer&#x27;s underlying land-use rights.</p>
+      <p><strong>What is the typical lease term for industrial land in Vietnam?</strong></p>
       <p>There is no single standard term. The lease depends on the approved project duration and the remaining land-use term available to the developer.</p>
-      <p>Investment projects outside economic zones are generally limited to 50 years, while projects inside economic zones can have terms of up to 70 years. Certain other qualifying investments may also be eligible for longer terms.How much does industrial land cost in Vietnam?</p>
+      <p>Investment projects outside economic zones are generally limited to 50 years, while projects inside economic zones can have terms of up to 70 years.</p>
+      <p><strong>Certain other qualifying investments may also be eligible for longer terms. How much does industrial land cost in Vietnam?</strong></p>
       <p>In Q2 2026, Cushman & Wakefield reported average asking industrial land rents of approximately USD 137.7 per square metre per lease term in northern Vietnam and USD 186.4 in southern Vietnam.</p>
-      <p>Actual rents vary by industrial park, location, infrastructure, remaining lease term, and availability.Should I lease industrial land or a ready-built factory?</p>
+      <p>Actual rents vary by industrial park, location, infrastructure, remaining lease term, and availability.</p>
+      <p><strong>Should I lease industrial land or a ready-built factory?</strong></p>
       <p>A ready-built factory is usually the faster option if your production fits the building&#x27;s existing specifications.</p>
-      <p>Industrial land is more suitable when you need a custom facility, specialised utilities, heavy machinery, or space for future expansion. However, it requires a larger initial investment in construction and approvals.Do all industrial parks in Vietnam offer tax incentives?</p>
+      <p>Industrial land is more suitable when you need a custom facility, specialised utilities, heavy machinery, or space for future expansion.</p>
+      <p><strong>However, it requires a larger initial investment in construction and approvals. Do all industrial parks in Vietnam offer tax incentives?</strong></p>
       <p>An ordinary industrial park does not automatically qualify a new manufacturing project for a preferential corporate income tax rate under the 2025 Corporate Income Tax Law.</p>
-      <p>Incentives depend on the project&#x27;s activity, eligible geographical location, and other statutory conditions. Hi-tech parks, certain economic zones, and qualifying encouraged sectors can still receive preferential treatment.Which part of Vietnam is best for manufacturing?</p>
+      <p>Incentives depend on the project&#x27;s activity, eligible geographical location, and other statutory conditions.</p>
+      <p><strong>Hi-tech parks, certain economic zones, and qualifying encouraged sectors can still receive preferential treatment. Which part of Vietnam is best for manufacturing?</strong></p>
       <p>Northern Vietnam is particularly strong in electronics, components, and precision manufacturing. Southern Vietnam has a broader established base for consumer goods, furniture, packaging, and general manufacturing.</p>
-      <p>Central Vietnam can suit automotive and port-linked manufacturing projects, especially where the investor needs larger facilities or access to particular coastal industrial clusters.Can I set up a Vietnamese company before obtaining the IRC?</p>
+      <p>Central Vietnam can suit automotive and port-linked manufacturing projects, especially where the investor needs larger facilities or access to particular coastal industrial clusters.</p>
+      <p><strong>Can I set up a Vietnamese company before obtaining the IRC?</strong></p>
       <p>Vietnam&#x27;s 2025 Law on Investment, effective from March 2026, allows foreign investors to establish a company before completing investment-registration procedures.</p>
-      <p>However, a qualifying manufacturing project still needs its required investment approvals before implementation. The correct registration sequence depends on the project.How long does it take to set up a factory in Vietnam?</p>
+      <p>However, a qualifying manufacturing project still needs its required investment approvals before implementation.</p>
+      <p><strong>The correct registration sequence depends on the project. How long does it take to set up a factory in Vietnam?</strong></p>
       <p>For a ready-built factory, an initial planning estimate is around four to six months, assuming the site is suitable and registration and approval procedures proceed without major delays.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How can business visa holders stay in Vietnam long-term?</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -4904,8 +4674,7 @@ module.exports = {
       <p>Vietnam's pharmaceutical sector separates manufacturing and importation from distribution. Manufacturing and import are open to full foreign ownership. Meanwhile, distribution to pharmacies and retail pharmacy operations is not.</p>
       <p>For a pharmaceutical investor, that means you can own your company outright, with no local partner and no ownership cap. What you cannot do, however, is build a wholesale network to pharmacies or open retail drugstores. Those activities are reserved for fully Vietnamese-owned companies.</p>
       <p>The government determines what your company is allowed to do based on the VSIC code you register. If you register the wrong code, or include an overly broad activity description, it can stall your application.</p>
-      <p>Business ActivityVSIC CodeForeign Equity CapRegulatory Scope & Conditions</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Business Activity</th><th>VSIC Code</th><th>Foreign Equity Cap</th><th>Regulatory Scope & Conditions</th></tr>">
         <tr><td>Pharmaceutical Manufacturing</td><td>2100</td><td>100%</td><td>Can manufacture formulation drugs, APIs, and vaccines. Requires Good Manufacturing Practice (GMP) certification and a Pharmacy Business Eligibility Certificate (GCN ĐĐKKĐD).</td></tr>
       </table>
       <table class="spec-table">
@@ -4925,7 +4694,7 @@ module.exports = {
       </table>
       <p>Since foreign companies cannot distribute to pharmacies directly, the domestic distribution partner becomes the most important commercial relationship in your market-entry plan. In practice, most foreign pharmaceutical companies in Vietnam control the supply side.</p>
       <p>They decide what gets manufactured or imported, set the pricing, and own the brand. A licensed Vietnamese distributor then carries the product through its wholesale network to pharmacies and hospitals.</p>
-      <p>The terms of that distribution agreement matter as much as the product registration itself. Exclusivity, pricing, territory, and minimum purchase commitments are all negotiated between you and the domestic distributor. Getting those terms right is crucial, because once a distributor holds the relationship with pharmacies, switching partners can be slow and disruptive to your current operations.Note</p>
+      <p>The terms of that distribution agreement matter as much as the product registration itself. Exclusivity, pricing, territory, and minimum purchase commitments are all negotiated between you and the domestic distributor. Getting those terms right is crucial, because once a distributor holds the relationship with pharmacies, switching partners can be slow and disruptive to your current operations. Note</p>
       <p>If you’re looking to import, distribute, or manufacture pharmaceuticals in Vietnam, TTH Business can walk you through sector requirements and map out your entry. Book a free consultation with our local advisors here.</p>
       <h2>Prerequisites for Drug and Pharmaceutical Product Registration in Vietnam</h2>
       <p>Before your products can be registered, you need to meet the following prerequisites:</p>
@@ -4948,8 +4717,7 @@ module.exports = {
       <p>If you use an importer of record, the responsible pharmacist sits with the IOR entity. You do not need to appoint one separately.</p>
       <h3>3. Obtain the Pharmacy Business Eligibility Certificate</h3>
       <p>The Pharmacy Business Eligibility Certificate (GCN DDKKDD) is the Vietnamese equivalent of a licence to operate in the pharmaceutical sector. Without it, your company cannot apply for a marketing authorization. The requirements depend on the type of activity:</p>
-      <p>ActivityKey Requirements</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Activity</th><th>Key Requirements</th></tr>">
         <tr><td>Manufacturing</td><td>GMP certification under Circular 28/2025/TT-BYT, GSP-compliant warehousing</td></tr>
       </table>
       <table class="spec-table">
@@ -4961,8 +4729,7 @@ module.exports = {
       <h2>How to Register Drugs and Pharmaceuticals in Vietnam</h2>
       <p>Every drug sold in Vietnam needs a marketing authorization (drug registration number) from DAV. There are no exceptions, whether the product is locally manufactured or imported. The marketing authorisation is valid for five years. In some cases, such as drugs under extended safety monitoring, a three-year validity applies.</p>
       <p>Vietnam classifies drug registrations into three types:</p>
-      <p>Registration TypeApplies ToEstimated Timeline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Registration Type</th><th>Applies To</th><th>Estimated Timeline</th></tr>">
         <tr><td>Standard</td><td>Most products, including generics and innovator drugs</td><td>12 to 24 months</td></tr>
       </table>
       <table class="spec-table">
@@ -4982,7 +4749,7 @@ module.exports = {
         <li>Product labelling and packaging materials</li>
         <li>Clinical data demonstrating safety and efficacy, with defined exemption criteria for certain drug categories</li>
       </ul>
-      <p>Bear in mind that all documents must be translated into Vietnamese. Translating and legalizing them can take time and add to your overall cost. As your compliance partner, TTH Business can manage this along with the rest of your application on your behalf.Note on Apostille Change:</p>
+      <p>Bear in mind that all documents must be translated into Vietnamese. Translating and legalizing them can take time and add to your overall cost. As your compliance partner, TTH Business can manage this along with the rest of your application on your behalf. Note on Apostille Change:</p>
       <p>Several documents required for registration, including CPPs, currently need consular legalization through a Vietnamese diplomatic mission. Vietnam acceded to the Hague Apostille Convention on 31 December 2025, and it comes into effect on 11 September 2026. After this date, an apostille from a Convention member state replaces consular legalization.</p>
       <h3>Step 2: Submit Application to DAV</h3>
       <p>The application is then submitted through DAV's online portal. Registration and document review fees are payable upon submission. Product samples must also be submitted to one of Vietnam's recognized drug testing institutes for quality testing.</p>
@@ -5021,21 +4788,18 @@ module.exports = {
       <p>Get in touch with our team in Vietnam to get started. Fill out the form below for a free consultation.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign company distribute pharmaceuticals in Vietnam?</p>
-      <p>Wholesale distribution to pharmacies (VSIC 4649) and retail pharmacy operation (VSIC 4772) are reserved for fully Vietnamese-owned companies. However, under Article 53a of the amended Pharmacy Law, foreign-invested enterprises can sell to licensed wholesalers and to defined hospitals and treatment centres. To reach pharmacies, you need a domestic distribution partner.What new rights did Law 44/2024 give foreign investors?</p>
+      <p>Wholesale distribution to pharmacies (VSIC 4649) and retail pharmacy operation (VSIC 4772) are reserved for fully Vietnamese-owned companies. However, under Article 53a of the amended Pharmacy Law, foreign-invested enterprises can sell to licensed wholesalers and to defined hospitals and treatment centres.</p>
+      <p><strong>To reach pharmacies, you need a domestic distribution partner. What new rights did Law 44/2024 give foreign investors?</strong></p>
       <p>The 2024 amendment added Article 53a to the Pharmacy Law, which for the first time explicitly defined what foreign-invested pharmaceutical enterprises can do. FIEs can now import drugs, sell to licensed wholesalers and defined hospitals, and sell drugs they manufacture or receive through technology transfer in Vietnam.</p>
-      <p>The amendment also removed a vague catch-all clause that regulators had previously used to restrict foreign involvement in the supply chain. It confirmed that transport between warehouses does not fall under distribution.Can a foreign company import drugs into Vietnam?</p>
-      <p>A foreign-invested enterprise can import drugs and active pharmaceutical ingredients, provided the product holds a valid marketing authorisation and the foreign manufacturing site appears on DAV&#x27;s recognised-supplier register. The importer must also hold a Pharmacy Business Eligibility Certificate for the import form of pharmaceutical business.Can a foreign company manufacture drugs in Vietnam?</p>
-      <p>Pharmaceutical manufacturing (VSIC 2100) is open to 100% foreign ownership with no local partner required. The facility must hold GMP certification assessed against Circular 28/2025/TT-BYT and a Pharmacy Business Eligibility Certificate.Is registration different in Vietnam for medical devices?</p>
-      <p>Medical devices follow a separate regulatory framework and can be distributed by foreign-invested enterprises more freely than drugs. If your product portfolio includes both pharmaceuticals and medical devices, the company structure, registration pathway, and distribution arrangements will be different for each product category.What dossier format is required for drug registration in Vietnam?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Food Product Registration in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Complete Guide to Cosmetic Product Registration in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>7 Mistakes to Avoid When Hiring Software Developers in Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>The amendment also removed a vague catch-all clause that regulators had previously used to restrict foreign involvement in the supply chain.</p>
+      <p><strong>It confirmed that transport between warehouses does not fall under distribution. Can a foreign company import drugs into Vietnam?</strong></p>
+      <p>A foreign-invested enterprise can import drugs and active pharmaceutical ingredients, provided the product holds a valid marketing authorisation and the foreign manufacturing site appears on DAV&#x27;s recognised-supplier register. The importer must also hold a Pharmacy Business Eligibility Certificate for the import form of pharmaceutical business.</p>
+      <p><strong>Can a foreign company manufacture drugs in Vietnam?</strong></p>
+      <p>Pharmaceutical manufacturing (VSIC 2100) is open to 100% foreign ownership with no local partner required. The facility must hold GMP certification assessed against Circular 28/2025/TT-BYT and a Pharmacy Business Eligibility Certificate.</p>
+      <p><strong>Is registration different in Vietnam for medical devices?</strong></p>
+      <p>Medical devices follow a separate regulatory framework and can be distributed by foreign-invested enterprises more freely than drugs. If your product portfolio includes both pharmaceuticals and medical devices, the company structure, registration pathway, and distribution arrangements will be different for each product category.</p>
+      <p><strong>What dossier format is required for drug registration in Vietnam?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -5179,20 +4943,16 @@ module.exports = {
       <p>Beyond logistics, our team can also support your broader market entry, from registering your products with the relevant Vietnamese authorities to establishing a local supply chain.. We can also  implement e-commerce solutions to keep your operations running smoothly in the country.</p>
       <h2>Frequently asked questions</h2>
       <p>How long does the food registration process take in 2026?</p>
-      <p>For low-risk products (Self-declaration), it takes about 2–3 weeks. For high-risk products (Registration), the official timeline is 90 days. However, factoring in testing and document legalization, you should plan for 4–6 months.Is my Decree 15/2018 certificate still valid?</p>
-      <p>All food registrations must be held by a Vietnamese legal entity (either your subsidiary or a local partner/distributor). The entity holding the registration is legally responsible for the product&#x27;s safety.What happens if I change my product&#x27;s ingredients?</p>
-      <p>If you change the main ingredients or the product name, you must file a new registration. Minor changes to packaging design or "excipients" (non-active ingredients) usually only require a written notification to the authorities.Are there any food products currently banned in Vietnam?</p>
-      <p>Vietnam follows a "Permitted List" for additives and ingredients. Certain high-dose vitamins or specific herbal extracts used in Western supplements may not be recognized. Always conduct an ingredient review before shipping samples.Do I need to test every single batch?</p>
-      <p>The registration is for the "product line." Once you have the certificate, you can import multiple batches. However, you must maintain "Internal Testing" records for 3 years in case of a market audit.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Drugs and Pharmaceutical Product Registration in Vietnam</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Complete Guide to Cosmetic Product Registration in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>Guide to Setting up a Business in E-commerce in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>For low-risk products (Self-declaration), it takes about 2–3 weeks. For high-risk products (Registration), the official timeline is 90 days.</p>
+      <p><strong>However, factoring in testing and document legalization, you should plan for 4–6 months. Is my Decree 15/2018 certificate still valid?</strong></p>
+      <p>All food registrations must be held by a Vietnamese legal entity (either your subsidiary or a local partner/distributor).</p>
+      <p><strong>The entity holding the registration is legally responsible for the product&#x27;s safety. What happens if I change my product&#x27;s ingredients?</strong></p>
+      <p>If you change the main ingredients or the product name, you must file a new registration. Minor changes to packaging design or "excipients" (non-active ingredients) usually only require a written notification to the authorities.</p>
+      <p><strong>Are there any food products currently banned in Vietnam?</strong></p>
+      <p>Vietnam follows a "Permitted List" for additives and ingredients. Certain high-dose vitamins or specific herbal extracts used in Western supplements may not be recognized.</p>
+      <p><strong>Always conduct an ingredient review before shipping samples. Do I need to test every single batch?</strong></p>
+      <p>The registration is for the "product line." Once you have the certificate, you can import multiple batches. However, you must maintain "Internal Testing" records for 3 years in case of a market audit.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -5287,29 +5047,20 @@ module.exports = {
         <li>Import goods virtually immediately on an ad hoc or recurrant basis.</li>
       </ul>
       <p>By partnering with TTH Business, you can focus on your core operations while relying on experienced professionals to handle the complexities of importing goods into Vietnam.</p>
-      <p>Want to start importing goods to Vietnam? Contact us via the form below to get in touch with our local experts!Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Business License in Vietnam: Types, Requirements, and Process</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Calculating Tax and Import Duties in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Common Mistakes To Avoid When Setting Up A Company In Vietnam</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>Want to start importing goods to Vietnam? Contact us via the form below to get in touch with our local experts!</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
   "art:new-cit-law-2025-vietnam": `<section class="section"><div class="wrap"><div class="prose">
 <h2>In detail</h2>
-      <p>We’ve helped 11,700+ companies set up and operate across emerging markets, including:Linköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsLinköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsOverview</p>
+      
       <h2>How corporate income tax works in Vietnam</h2>
       <p>Corporate income tax in Vietnam is charged on a company’s profit at a standard rate of 20 percent, under the new CIT Law that took effect in October 2025. A company incorporated in Vietnam is taxed on its worldwide income, and foreign companies earning income from Vietnam are now drawn in too.</p>
-      <p>Unlike most countries, Vietnam has no quarterly CIT return. You estimate and pay the tax each quarter, then file a single annual finalization that reconciles the year. That finalization is filed within 90 days of the year-end, together with the audited financial statements, which is why corporate tax and the year-end reporting are really one exercise rather than two.Rates</p>
+      <p>Unlike most countries, Vietnam has no quarterly CIT return. You estimate and pay the tax each quarter, then file a single annual finalization that reconciles the year. That finalization is filed within 90 days of the year-end, together with the audited financial statements, which is why corporate tax and the year-end reporting are really one exercise rather than two. Rates</p>
       <h2>Corporate income tax rates</h2>
       <p>A standard 20 percent, with lower rates for smaller companies since 2025.</p>
-      <p>Annual revenue (prior year)CIT rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Annual revenue (prior year)</th><th>CIT rate</th></tr>">
         <tr><td>Up to VND 3 billion</td><td>15%</td></tr>
       </table>
       <table class="spec-table">
@@ -5318,23 +5069,22 @@ module.exports = {
       <table class="spec-table">
         <tr><td>Over VND 50 billion (standard)</td><td>20%</td></tr>
       </table>
-      <p>The 15 and 17 percent rates came in with the 2025 CIT Law and are based on the previous year’s revenue, not on ownership. They do not apply to a company that belongs to a larger group which is not itself eligible. Separate incentive rates, as low as 10 percent, apply to qualifying high-tech, R&D, and encouraged projects.The cycle</p>
+      <p>The 15 and 17 percent rates came in with the 2025 CIT Law and are based on the previous year’s revenue, not on ownership. They do not apply to a company that belongs to a larger group which is not itself eligible. Separate incentive rates, as low as 10 percent, apply to qualifying high-tech, R&D, and encouraged projects. The cycle</p>
       <h2>Quarterly payments and annual finalization</h2>
       <p>Vietnam collects corporate tax in advance through the year, then trues it up once. You pay each quarter on that quarter’s results, with no return to file, and reconcile everything in the annual finalization.</p>
-      <p>StageWhat it isWhen</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Stage</th><th>What it is</th><th>When</th></tr>">
         <tr><td>Quarterly provisional payment</td><td>Pay CIT on the quarter’s results, with no return filed</td><td>By the 30th of the month after the quarter ends</td></tr>
       </table>
       <table class="spec-table">
         <tr><td>Annual finalization return</td><td>The annual CIT return that reconciles the full year</td><td>Within 90 days of the year-end (last day of the 3rd month)</td></tr>
       </table>
       <table class="spec-table">
-        <tr><td>Balance payment</td><td>Settle any CIT owed above the quarterly payments</td><td>With the finalization</td><td>The 80 percent rule is the one that catches people. Your four quarterly payments together have to come to at least 80 percent of the final annual tax. Fall short and late-payment interest runs on the shortfall from the fourth-quarter deadline, even if you pay the rest in full at finalization. Late payment otherwise accrues 0.03 percent a day, so the quarterly estimate is worth getting close.Year-end</td></tr>
+        <tr><td>Balance payment</td><td>Settle any CIT owed above the quarterly payments</td><td>With the finalization</td><td>The 80 percent rule is the one that catches people. Your four quarterly payments together have to come to at least 80 percent of the final annual tax. Fall short and late-payment interest runs on the shortfall from the fourth-quarter deadline, even if you pay the rest in full at finalization. Late payment otherwise accrues 0.03 percent a day, so the quarterly estimate is worth getting close. Year-end</td></tr>
       </table>
       <h2>The annual finalization and reporting</h2>
       <p>Within 90 days of the year-end, a foreign-invested company files a single year-end package: the audited financial statements, the CIT finalization return, and the statutory reports that go with them, submitted to the tax office, the statistics office, and the investment licensing authority. The CIT figure is built off the audited accounts, so the audit has to be finished first.</p>
       <p>For foreign-invested enterprises this is all electronic now; paper filing is no longer accepted. The personal income tax finalization for your staff falls in the same window, which is why the year-end is best run as one coordinated exercise rather than a scramble of separate deadlines.</p>
-      <p>The audit, the finalization, and the reports all land in the same 90 days. Let our team run the year-end as one package so nothing is filed late or out of sequence.How we help</p>
+      <p>The audit, the finalization, and the reports all land in the same 90 days. Let our team run the year-end as one package so nothing is filed late or out of sequence. How we help</p>
       <h2>Your corporate tax, handled by TTH Business</h2>
       <p>The quarterly payments, the finalization, and the year-end around it.</p>
       <h3>Quarterly provisional CIT</h3>
@@ -5344,15 +5094,15 @@ module.exports = {
       <h3>Audit and statements</h3>
       <p>We close the books to Vietnamese standards and coordinate the independent audit the finalization runs off.</p>
       <h3>Incentives and treaty planning</h3>
-      <p>Qualifying incentive rates, expense deductibility, and double-tax treaty relief applied before the year-end so the result is the planned one.Related</p>
+      <p>Qualifying incentive rates, expense deductibility, and double-tax treaty relief applied before the year-end so the result is the planned one. Related</p>
       <h2>The rest of your Vietnam compliance</h2>
-      <p>What corporate tax connects to.The full service</p>
+      <p>What corporate tax connects to. The full service</p>
       <h3>Accounting & tax</h3>
-      <p>Bookkeeping, payroll, VAT, and tax filing for your Vietnamese company, run by our HCMC team.Accounting & tax →Behind the return</p>
+      <p>Bookkeeping, payroll, VAT, and tax filing for your Vietnamese company, run by our HCMC team.</p>
       <h3>Bookkeeping</h3>
-      <p>The monthly books in Vietnamese and dong that the finalization and the audit are built from.Bookkeeping →Just starting</p>
+      <p>The monthly books in Vietnamese and dong that the finalization and the audit are built from.</p>
       <h3>Company registration</h3>
-      <p>Set up an LLC or JSC, the entity that brings the quarterly CIT and the annual finalization with it.Company registration →Common questions</p>
+      <p>Set up an LLC or JSC, the entity that brings the quarterly CIT and the annual finalization with it.</p>
       <h2>Corporate income tax questions</h2>
       <p>What company owners in Vietnam ask most.</p>
       <h3>What is the corporate income tax rate in Vietnam?</h3>
@@ -5378,9 +5128,9 @@ module.exports = {
       <p>Specific projects in high-tech, R&D, encouraged industries, or designated geographies can qualify for incentive rates, with the lowest being 10 percent. These are project-based, not company-wide, and need to be confirmed against the investment registration and the current CIT Law.</p>
       <h3>What are the penalties for getting it wrong?</h3>
       <p>+</p>
-      <p>Late payment accrues interest at 0.03 percent a day, an 80 percent shortfall draws interest from the fourth-quarter deadline, and a late finalization carries an administrative fine. Filing is now electronic only for foreign-invested companies.On the ground in Vietnam</p>
+      <p>Late payment accrues interest at 0.03 percent a day, an 80 percent shortfall draws interest from the fourth-quarter deadline, and a late finalization carries an administrative fine. Filing is now electronic only for foreign-invested companies. On the ground in Vietnam</p>
       <h2>Talk to our Ho Chi Minh City team</h2>
-      <p>Tell us your financial year-end and roughly where your profit sits. Our HCMC team will handle the quarterly CIT payments, the audited finalization, and the year-end reports, filed with the tax office and the licensing authority on time.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>Tell us your financial year-end and roughly where your profit sits. Our HCMC team will handle the quarterly CIT payments, the audited finalization, and the year-end reports, filed with the tax office and the licensing authority on time. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "art:tax-inspection-readiness-vietnam": `<section class="section"><div class="wrap"><div class="prose">
@@ -5401,8 +5151,7 @@ module.exports = {
       <p>For individuals working in Vietnam, the PIT rules differ significantly based on residency. If you're a tax resident, you'll be taxed on your worldwide income, while non-residents are only taxed on income earned in Vietnam at a flat rate.</p>
       <p>Moreover, in Vietnam, personal income tax (PIT) follows a progressive system. Meaning the more you earn, the higher the rate you'll have to pay. The rates range from 5% to 35%, depending on your income bracket.</p>
       <p>Here’s a breakdown of the progressive PIT rates for resident individuals in Vietnam:</p>
-      <p>Monthly Taxable Income (VND)PIT Rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Taxable Income (VND)</th><th>PIT Rate</th></tr>">
         <tr><td>Up to 5 million</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -5486,16 +5235,10 @@ module.exports = {
       <p>However, navigating the tax system can be complex. As such, engaging in TTH Business’s services to provide expert guidance on tax compliance, filing, and strategic tax planning can help you fully leverage available incentives.</p>
       <h2>Frequently asked questions</h2>
       <p>Do foreign employees have to contribute to social insurance?</p>
-      <p>While hiring a tax agent is not mandatory, it is highly recommended. A local tax consultant can help ensure your tax filings are accurate, comply with Vietnam’s regulations, and meet critical deadlines. They can also assist in identifying tax incentives, minimizing liabilities, and avoiding penalties for non-compliance, which can save your business time and resources in the long run.What are the tax incentives available for foreign investors in Vietnam?</p>
-      <p>Foreign investors in Vietnam can access various tax incentives, including CIT exemptions for up to 4 years and preferential rates of 10% for sectors like healthcare, education, and high-tech. They may also qualify for import duty exemptions, land rent reductions, and sector-specific incentives for areas like renewable energy and agriculture. Additionally, projects in economic zones or disadvantaged regions benefit from enhanced tax holidays and favorable rates.Does Vietnam have double taxation agreements (DTAs)?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Start a Wholesale and Retail Business in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>While hiring a tax agent is not mandatory, it is highly recommended. A local tax consultant can help ensure your tax filings are accurate, comply with Vietnam’s regulations, and meet critical deadlines. They can also assist in identifying tax incentives, minimizing liabilities, and avoiding penalties for non-compliance, which can save your business time and resources in the long run.</p>
+      <p><strong>What are the tax incentives available for foreign investors in Vietnam?</strong></p>
+      <p>Foreign investors in Vietnam can access various tax incentives, including CIT exemptions for up to 4 years and preferential rates of 10% for sectors like healthcare, education, and high-tech. They may also qualify for import duty exemptions, land rent reductions, and sector-specific incentives for areas like renewable energy and agriculture. Additionally, projects in economic zones or disadvantaged regions benefit from enhanced tax holidays and favorable rates.</p>
+      <p><strong>Does Vietnam have double taxation agreements (DTAs)?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -5563,25 +5306,19 @@ module.exports = {
       <p>Ready to launch your business in Vietnam? Fill out the contact form below, and let's discuss your licensing needs.</p>
       <h2>Frequently asked questions</h2>
       <p>Is an IRC always required for foreign investment?</p>
-      <p>An IRC is generally required if a foreign investor holds more than 50% ownership or invests in a conditional sector. If a foreigner owns 50% or less of a business in a non-conditional sector, an IRC may not be legally required, but local authorities may still request it for administrative purposes.Is it mandatory for me as a foreigner to have a Vietnamese partner?</p>
-      <p>A Vietnamese partner is not always required for foreign investment in Vietnam. The necessity of a local partner or joint venture depends on the specific industry and sector. In certain conditional or restricted sectors, Vietnamese ownership or partnership may be legally mandated as part of the licensing or foreign investment approval process.Can I amend my business license later?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>When to Set Up a Local Company in Vietnam Instead of a Foreign Company</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>An IRC is generally required if a foreign investor holds more than 50% ownership or invests in a conditional sector. If a foreigner owns 50% or less of a business in a non-conditional sector, an IRC may not be legally required, but local authorities may still request it for administrative purposes.</p>
+      <p><strong>Is it mandatory for me as a foreigner to have a Vietnamese partner?</strong></p>
+      <p>A Vietnamese partner is not always required for foreign investment in Vietnam. The necessity of a local partner or joint venture depends on the specific industry and sector. In certain conditional or restricted sectors, Vietnamese ownership or partnership may be legally mandated as part of the licensing or foreign investment approval process.</p>
+      <p><strong>Can I amend my business license later?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
   "art:legal-representative-rules-vietnam": `<section class="section"><div class="wrap"><div class="prose">
 <h2>In detail</h2>
-      <p>We’ve helped 11,700+ companies set up and operate across emerging markets, including:Linköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsLinköping UniversityCARMAASP Ship ManagementUG ManufacturingSuol InnovationsThe basics</p>
+      
       <h2>What a local authorized representative does</h2>
       <p>A local authorized representative is a Vietnam-based entity appointed to act for a foreign company in its dealings with the authorities. It is named in the paperwork as your point of contact, signs the filings that need a local signatory, and, for regulated products, holds the registration itself.</p>
-      <p>A foreign company without a presence in Vietnam cannot register a product or submit most regulatory applications on its own. The law requires a local entity, one with the right business licenses, to stand behind the application. Appointing a representative gives you that local entity without having to build one.When you need one</p>
+      <p>A foreign company without a presence in Vietnam cannot register a product or submit most regulatory applications on its own. The law requires a local entity, one with the right business licenses, to stand behind the application. Appointing a representative gives you that local entity without having to build one. When you need one</p>
       <h2>Where a representative is required</h2>
       <p>The four situations that bring most foreign companies to this service.</p>
       <h3>Product registration</h3>
@@ -5591,13 +5328,13 @@ module.exports = {
       <h3>Signing and validating documents</h3>
       <p>Legal, tax, and compliance filings often need the signature of a local authorized representative to be valid.</p>
       <h3>Official communication</h3>
-      <p>The representative is your registered point of contact with the authorities, so notices, deadlines, and compliance requests never go unanswered.The main use</p>
+      <p>The representative is your registered point of contact with the authorities, so notices, deadlines, and compliance requests never go unanswered. The main use</p>
       <h2>Holding your product registration</h2>
       <p>Product registration is the most common reason foreign companies need a representative. Food, cosmetics, medical devices, and pharmaceuticals all have to be registered by a Vietnamese entity before they can be sold or imported, and a foreign manufacturer cannot do it directly.</p>
       <p>That entity is the registration holder. It submits the dossier, deals with the Ministry of Health or the Drug Administration of Vietnam, and carries the obligations once the product is approved. You appoint it with a legalized letter of authorization.</p>
       <p>Medical devices are a good example. The holder has to be a local entity with a valid Establishment License and the right to trade Class B, C, and D devices. Once the manufacturer authorizes it, it registers the device with the Ministry of Health: a Declaration of Applied Standards for Class A and B, or a Marketing Authorization for Class C and D.</p>
       <p>Cosmetics have one catch. Only the entity that holds the product notification can import the product, so your representative has to be the notification holder, not just authorized by one.</p>
-      <p>Registering a specific product? See how the process works on our Vietnam product registration page, or tell us the product and we will hold it for you.Our service</p>
+      <p>Registering a specific product? See how the process works on our Vietnam product registration page, or tell us the product and we will hold it for you. Our service</p>
       <h2>What TTH Business handles as your representative</h2>
       <p>From holding the registration to standing in front of an inspection.</p>
       <h3>Official representation</h3>
@@ -5609,18 +5346,18 @@ module.exports = {
       <h3>Notices and inspections</h3>
       <p>We receive and respond to official notices, support you through inspections, and coordinate with the authorities on your behalf.</p>
       <h3>Ongoing advisory</h3>
-      <p>Practical, bilingual guidance through Vietnam’s legal and regulatory environment, beyond the representation itself.Why TTH Business</p>
+      <p>Practical, bilingual guidance through Vietnam’s legal and regulatory environment, beyond the representation itself. Why TTH Business</p>
       <h2>A representative that has done it before</h2>
       <p>TTH Business has represented foreign companies in Vietnam for over a decade, across exactly the registrations and filings this service covers. Our team pairs local regulatory knowledge with an understanding of how foreign businesses actually work, and keeps the communication clear on all sides, the manufacturer, the representative, and the authorities.</p>
-      <p>Because we also handle company registration, importing, and accounting in Vietnam, the representation does not sit in isolation. If you later set up your own entity, the registrations and filings can move across with you rather than starting again.Related</p>
+      <p>Because we also handle company registration, importing, and accounting in Vietnam, the representation does not sit in isolation. If you later set up your own entity, the registrations and filings can move across with you rather than starting again. Related</p>
       <h2>The rest of your Vietnam market entry</h2>
-      <p>What having a Vietnamese representative sits alongside.Registering products</p>
+      <p>What having a Vietnamese representative sits alongside. Registering products</p>
       <h3>Product registration</h3>
-      <p>Food, cosmetics, medical devices, and pharmaceuticals registered with the Ministry of Health and the DAV.Product registration →Importing without a company</p>
+      <p>Food, cosmetics, medical devices, and pharmaceuticals registered with the Ministry of Health and the DAV.</p>
       <h3>Importer of Record</h3>
-      <p>Import goods into Vietnam without a local entity. TTH Business is the consignee on customs and clears the shipment.Importer of Record →When you want your own entity</p>
+      <p>Import goods into Vietnam without a local entity. TTH Business is the consignee on customs and clears the shipment.</p>
       <h3>Company registration</h3>
-      <p>Set up a Vietnamese LLC or JSC when your volumes justify holding the registrations and licenses yourself.Company registration →Common questions</p>
+      <p>Set up a Vietnamese LLC or JSC when your volumes justify holding the registrations and licenses yourself.</p>
       <h2>Authorized representative questions</h2>
       <p>What foreign companies ask most.</p>
       <h3>Can a foreigner act as a local authorized representative?</h3>
@@ -5646,9 +5383,9 @@ module.exports = {
       <p>A Local Authorized Representative holds your registrations and represents you with regulators (Ministry of Health, DAV, VFA) so your product can legally be sold in Vietnam. An Importer of Record handles the customs clearance on individual shipments. Most foreign companies need both — LAR to make the product sellable, IOR to actually ship it in.</p>
       <h3>Which products and sectors do you cover?</h3>
       <p>+</p>
-      <p>Food and dietary supplements (VFA), cosmetics (DAV notification), medical devices Classes A through D (Ministry of Health), and pharmaceuticals (DAV). Other regulated categories are handled on a case-by-case basis depending on the licenses involved.On the ground in Vietnam</p>
+      <p>Food and dietary supplements (VFA), cosmetics (DAV notification), medical devices Classes A through D (Ministry of Health), and pharmaceuticals (DAV). Other regulated categories are handled on a case-by-case basis depending on the licenses involved. On the ground in Vietnam</p>
       <h2>Talk to our Vietnam team</h2>
-      <p>Tell us what you want to register and where the product is made. Our team in Vietnam will hold the registration, deal with the regulator, and stand in front of any compliance questions on your behalf.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>Tell us what you want to register and where the product is made. Our team in Vietnam will hold the registration, deal with the regulator, and stand in front of any compliance questions on your behalf. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "art:cloud-computing-business-vietnam-setup": `<section class="section"><div class="wrap"><div class="prose">
@@ -5662,8 +5399,7 @@ module.exports = {
       <h3>Classifying your business activities</h3>
       <p>During corporate registration, you will select industry codes from Vietnam's standard classification system, known as VSIC codes. These codes define your permitted business scope, and they also determine how much of the company you can own.</p>
       <p> If your legal scope is written too broadly or sounds like a traditional internet service provider, authorities can flag your application under restricted telecom rules.</p>
-      <p>Activity DescriptionVSIC CodeForeign Ownership LimitScope</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Activity Description</th><th>VSIC Code</th><th>Foreign Ownership Limit</th><th>Scope</th></tr>">
         <tr><td>Data center and cloud services</td><td>6310</td><td>100%</td><td>Data center operations, cloud infrastructure hosting (IaaS), colocation, web hosting, and database processing.</td></tr>
       </table>
       <table class="spec-table">
@@ -5745,19 +5481,15 @@ module.exports = {
       <p>If you are still assessing the market before committing to a local entity, we can also structure a compliant offshore arrangement. Contact our local team to discuss your plans in Vietnam.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign company own 100% of a cloud computing company in Vietnam?</p>
-      <p>Under the Telecommunications Law 2023, cloud computing, data hosting, and SaaS are classified as non-network infrastructure services. These activities carry no foreign ownership limits, allowing foreign investors to hold 100 percent equity in their local operating entity.Do I need a traditional telecommunications license to run a cloud or SaaS business in Vietnam?</p>
-      <p>Vietnam replaced traditional telecom licensing for cloud computing with a notification regime. Under Decree 163/2024/ND-CP, foreign and local cloud providers simply complete a service notification filing with the Vietnam Telecommunications Authority (VNTA).Can a data center contract renewable power directly in Vietnam?</p>
-      <p>Data center operators and energy-intensive tech facilities are explicitly recognized as eligible large electricity consumers, under Vietnam&#x27;s Direct Power Purchase Agreement (DPPA) regulations. They can contract clean energy directly from private renewable generators via either a Physical DPPA (over a direct connection line) or a Virtual DPPA (utilizing the national EVN grid with financial settlement).What data must be stored locally in Vietnam under Decree 53?</p>
-      <p>Under Decree 53/2022/ND-CP, companies providing digital or cloud services in Vietnam must locally store specific data belonging to Vietnamese users. This includes personal information, account credentials, service usage logs, IP addresses, and transaction/payment histories.Is there a minimum charter capital required to set up a cloud computing company?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to FDI Company Formation in Vietnam</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>Under the Telecommunications Law 2023, cloud computing, data hosting, and SaaS are classified as non-network infrastructure services. These activities carry no foreign ownership limits, allowing foreign investors to hold 100 percent equity in their local operating entity.</p>
+      <p><strong>Do I need a traditional telecommunications license to run a cloud or SaaS business in Vietnam?</strong></p>
+      <p>Vietnam replaced traditional telecom licensing for cloud computing with a notification regime. Under Decree 163/2024/ND-CP, foreign and local cloud providers simply complete a service notification filing with the Vietnam Telecommunications Authority (VNTA).</p>
+      <p><strong>Can a data center contract renewable power directly in Vietnam?</strong></p>
+      <p>Data center operators and energy-intensive tech facilities are explicitly recognized as eligible large electricity consumers, under Vietnam&#x27;s Direct Power Purchase Agreement (DPPA) regulations. They can contract clean energy directly from private renewable generators via either a Physical DPPA (over a direct connection line) or a Virtual DPPA (utilizing the national EVN grid with financial settlement).</p>
+      <p><strong>What data must be stored locally in Vietnam under Decree 53?</strong></p>
+      <p>Under Decree 53/2022/ND-CP, companies providing digital or cloud services in Vietnam must locally store specific data belonging to Vietnamese users. This includes personal information, account credentials, service usage logs, IP addresses, and transaction/payment histories.</p>
+      <p><strong>Is there a minimum charter capital required to set up a cloud computing company?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -5793,8 +5525,7 @@ module.exports = {
       <h3>When to Keep a Company Dormant vs Dissolving</h3>
       <p>Choosing between suspension and full dissolution comes down to your long-term objectives in Vietnam and the financial health of the entity.</p>
       <p>Suspension preserves your option to return. Dissolution gives you a clean legal break and ends all obligations. Below are common scenarios that point to one or the other:</p>
-      <p>SituationRecommended Action</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Situation</th><th>Recommended Action</th></tr>">
         <tr><td>You plan to resume operations in Vietnam within 12–24 months.</td><td>Keep Dormant</td></tr>
       </table>
       <table class="spec-table">
@@ -5909,21 +5640,17 @@ module.exports = {
       <p>Fill out the form below to speak with one of our consultants and learn about our full scope of support.</p>
       <h2>Frequently asked questions</h2>
       <p>How long does it take to dissolve a company in Vietnam?</p>
-      <p>A realistic timeline for a foreign-owned company is typically between 6 to 12 months. The primary variable is the tax finalization audit. Disorganized records or complex tax positions can significantly extend this period.How long can a Vietnam company stay suspended?</p>
+      <p>A realistic timeline for a foreign-owned company is typically between 6 to 12 months. The primary variable is the tax finalization audit.</p>
+      <p><strong>Disorganized records or complex tax positions can significantly extend this period. How long can a Vietnam company stay suspended?</strong></p>
       <p>Each suspension notification covers a period of up to one year. Under the current Enterprise Law 2020 and Decree 168/2025/ND-CP, there is no statutory cap on how many consecutive suspension periods you can register, which is a change from the previous Enterprise Law 2014 that limited the total to two years.</p>
-      <p>However, long-term suspension still requires keeping your tax obligations current and maintaining your registered address. If your suspension drags on indefinitely, it usually signals that dissolution is the better decision.What’s the difference between company dissolution and liquidation?</p>
+      <p>However, long-term suspension still requires keeping your tax obligations current and maintaining your registered address. If your suspension drags on indefinitely, it usually signals that dissolution is the better decision.</p>
+      <p><strong>What’s the difference between company dissolution and liquidation?</strong></p>
       <p>Dissolution is the legal process of terminating the entity&#x27;s status. Liquidation is a specific stage within that process where assets are sold and liabilities are settled. Vietnamese law requires your company&#x27;s governing body to carry out the liquidation directly.</p>
-      <p>TTH Business can support the process as your legal representative, managing filings, regulatory clearances, and coordination across agencies on your behalf.Do I need to be physically present in Vietnam to dissolve my company?</p>
-      <p>You can appoint a local representative such as TTH Business to handle the dissolution through a notarized and consular-legalized power of attorney. This is how most foreign shareholders manage the process in practice, since the procedure involves multiple in-person submissions to tax authorities, banks, social insurance, and the Business Registration Office.What happens to the remaining capital in my Vietnam company after dissolution?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Living in Da Nang as a Digital Nomad: A Guide for Foreigners</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>TTH Business can support the process as your legal representative, managing filings, regulatory clearances, and coordination across agencies on your behalf.</p>
+      <p><strong>Do I need to be physically present in Vietnam to dissolve my company?</strong></p>
+      <p>You can appoint a local representative such as TTH Business to handle the dissolution through a notarized and consular-legalized power of attorney. This is how most foreign shareholders manage the process in practice, since the procedure involves multiple in-person submissions to tax authorities, banks, social insurance, and the Business Registration Office.</p>
+      <p><strong>What happens to the remaining capital in my Vietnam company after dissolution?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -5959,8 +5686,7 @@ module.exports = {
       <h3>When to Keep a Company Dormant vs Dissolving</h3>
       <p>Choosing between suspension and full dissolution comes down to your long-term objectives in Vietnam and the financial health of the entity.</p>
       <p>Suspension preserves your option to return. Dissolution gives you a clean legal break and ends all obligations. Below are common scenarios that point to one or the other:</p>
-      <p>SituationRecommended Action</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Situation</th><th>Recommended Action</th></tr>">
         <tr><td>You plan to resume operations in Vietnam within 12–24 months.</td><td>Keep Dormant</td></tr>
       </table>
       <table class="spec-table">
@@ -6075,21 +5801,17 @@ module.exports = {
       <p>Fill out the form below to speak with one of our consultants and learn about our full scope of support.</p>
       <h2>Frequently asked questions</h2>
       <p>How long does it take to dissolve a company in Vietnam?</p>
-      <p>A realistic timeline for a foreign-owned company is typically between 6 to 12 months. The primary variable is the tax finalization audit. Disorganized records or complex tax positions can significantly extend this period.How long can a Vietnam company stay suspended?</p>
+      <p>A realistic timeline for a foreign-owned company is typically between 6 to 12 months. The primary variable is the tax finalization audit.</p>
+      <p><strong>Disorganized records or complex tax positions can significantly extend this period. How long can a Vietnam company stay suspended?</strong></p>
       <p>Each suspension notification covers a period of up to one year. Under the current Enterprise Law 2020 and Decree 168/2025/ND-CP, there is no statutory cap on how many consecutive suspension periods you can register, which is a change from the previous Enterprise Law 2014 that limited the total to two years.</p>
-      <p>However, long-term suspension still requires keeping your tax obligations current and maintaining your registered address. If your suspension drags on indefinitely, it usually signals that dissolution is the better decision.What’s the difference between company dissolution and liquidation?</p>
+      <p>However, long-term suspension still requires keeping your tax obligations current and maintaining your registered address. If your suspension drags on indefinitely, it usually signals that dissolution is the better decision.</p>
+      <p><strong>What’s the difference between company dissolution and liquidation?</strong></p>
       <p>Dissolution is the legal process of terminating the entity&#x27;s status. Liquidation is a specific stage within that process where assets are sold and liabilities are settled. Vietnamese law requires your company&#x27;s governing body to carry out the liquidation directly.</p>
-      <p>TTH Business can support the process as your legal representative, managing filings, regulatory clearances, and coordination across agencies on your behalf.Do I need to be physically present in Vietnam to dissolve my company?</p>
-      <p>You can appoint a local representative such as TTH Business to handle the dissolution through a notarized and consular-legalized power of attorney. This is how most foreign shareholders manage the process in practice, since the procedure involves multiple in-person submissions to tax authorities, banks, social insurance, and the Business Registration Office.What happens to the remaining capital in my Vietnam company after dissolution?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Living in Da Nang as a Digital Nomad: A Guide for Foreigners</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>TTH Business can support the process as your legal representative, managing filings, regulatory clearances, and coordination across agencies on your behalf.</p>
+      <p><strong>Do I need to be physically present in Vietnam to dissolve my company?</strong></p>
+      <p>You can appoint a local representative such as TTH Business to handle the dissolution through a notarized and consular-legalized power of attorney. This is how most foreign shareholders manage the process in practice, since the procedure involves multiple in-person submissions to tax authorities, banks, social insurance, and the Business Registration Office.</p>
+      <p><strong>What happens to the remaining capital in my Vietnam company after dissolution?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6104,8 +5826,7 @@ module.exports = {
         <li>Average monthly wages in the area</li>
         <li>High-speed internet availability</li>
       </ul>
-      <p>CityPopulation in 2017GDP per capita US$</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>City</th><th>Population in 2017GDP per capita US$</th></tr>">
         <tr><td>Ho Chi Minh City</td><td>8,426,100</td><td>5,428 (2016)</td></tr>
       </table>
       <table class="spec-table">
@@ -6167,8 +5888,7 @@ module.exports = {
         <li>Banking</li>
         <li>Pharmacy</li>
       </ul>
-      <p>PositionSalary range in Hanoi US$Salary range in Ho Chi Minh City US$</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Position</th><th>Salary range in Hanoi US$Salary range in Ho Chi Minh City US$</th></tr>">
         <tr><td>Head of Marketing / Marketing Director (Consumer Goods - Sales & Marketing)</td><td>5000 - 12000</td><td>5000 - 12000</td></tr>
       </table>
       <table class="spec-table">
@@ -6186,15 +5906,7 @@ module.exports = {
       <h3>Living costs</h3>
       <h2>Doing business in more than one region in Vietnam</h2>
       <p>registering a branch in Vietnam</p>
-      <p>hereShare thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Choosing a Business Location in Vietnam: Districts of Ho Chi Minh Explained</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Here&#x27;s why expats leaving Vietnam should consider a temporary move to Bali</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>here</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6235,15 +5947,7 @@ module.exports = {
       <h2>How does company search work in Vietnam?</h2>
       <p>The Companies House Vietnam registry search tool is easy to use and you will receive requested profiles within 3 business days. All you need to do is enter the registered business name in the search bar and select the specific type of report that you would like to download.</p>
       <p>It is also possible to request custom due diligence reports based on your specific criteria comprised of the data points you need. Examples of this include criminal record check history, media analysis, and additional research within specific industries.</p>
-      <p>If you have additional questions regarding setting up a company in Vietnam and navigating local compliance, contact TTH Business via the form below and one of our local experts will get in touch!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Start a Foreign-Owned Travel Company in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>If you have additional questions regarding setting up a company in Vietnam and navigating local compliance, contact TTH Business via the form below and one of our local experts will get in touch!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6309,20 +6013,16 @@ module.exports = {
       <p>Ready to establish your IT company in Vietnam? Reach out via the form below to get started!</p>
       <p>##</p>
       <h2>Frequently asked questions</h2>
-      <p>1. Can foreigners fully own an IT company in Vietnam?</p>
-      <p>Yes, Vietnam allows 100% foreign ownership in most IT sub-sectors, including previously restricted sectors such as cloud services and data centers. This is following the revised Telecommunications Law effective July 1, 2024.2. What are the advantages of setting up an IT company in Vietnam?</p>
-      <p>On top of its strategic location in Southeast Asia, Vietnam offers robust government incentives, a skilled workforce, and access to premium digital infrastructure. This environment has attracted international tech giants like Google and Amazon to establish operations and invest in local partnerships in the country.3. Are there specific licenses IT companies must obtain?</p>
-      <p>Yes, IT companies will need additional licenses related to data protection, cybersecurity, and specific operational activities depending on their business model. If you’re unsure if your intended activities require additional licensing and approvals, our experts can help you evaluate and secure all requirements accordingly.4. Are there government incentives for IT companies in Vietnam?</p>
-      <p>Yes, incentives include tax holidays, reduced corporate income tax rates, and exemptions from import duties on certain IT equipment to encourage foreign investment.5. Why is Vietnam a strategic location for IT companies?</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Vietnam attracts more foreign Investment in Q2 2022</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p><strong>1. Can foreigners fully own an IT company in Vietnam?</strong></p>
+      <p>Yes, Vietnam allows 100% foreign ownership in most IT sub-sectors, including previously restricted sectors such as cloud services and data centers.</p>
+      <p><strong>This is following the revised Telecommunications Law effective July 1, 2024.2. What are the advantages of setting up an IT company in Vietnam?</strong></p>
+      <p>On top of its strategic location in Southeast Asia, Vietnam offers robust government incentives, a skilled workforce, and access to premium digital infrastructure. This environment has attracted international tech giants like Google and Amazon to establish operations and invest in local partnerships in the country.</p>
+      <p><strong>3. Are there specific licenses IT companies must obtain?</strong></p>
+      <p>Yes, IT companies will need additional licenses related to data protection, cybersecurity, and specific operational activities depending on their business model. If you’re unsure if your intended activities require additional licensing and approvals, our experts can help you evaluate and secure all requirements accordingly.</p>
+      <p><strong>4. Are there government incentives for IT companies in Vietnam?</strong></p>
+      <p>Yes, incentives include tax holidays, reduced corporate income tax rates, and exemptions from import duties on certain IT equipment to encourage foreign investment.</p>
+      <p><strong>5. Why is Vietnam a strategic location for IT companies?</strong></p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6389,19 +6089,15 @@ module.exports = {
       <p>What is the difference between the Investment Registration Certificate (IRC) and the Enterprise Registration Certificate (ERC)?</p>
       <p>The Investment Registration Certificate (IRC) approves the foreign investment project, detailing the investor, project scope, location, and capital. It’s issued by the Department of Finance.</p>
       <p>The Enterprise Registration Certificate (ERC) establishes the legal company that will carry out the project. It includes details like the company name, legal representative, and charter capital, and is issued by the Business Registration Office.</p>
-      <p>The IRC approves the project; the ERC registers the company. Both are required for foreign-invested businesses in Vietnam.How do I know if my business line is restricted?</p>
-      <p>Certain business lines are restricted or conditional for foreign investors under Vietnam’s Investment Law. Check the latest government list or consult with the Department of Finance or a legal expert to confirm. If your sector is restricted, you may need extra licenses, a local partner, or special approvals to proceed.What language must company documents be in?</p>
-      <p>Official company registration documents and applications must be submitted in Vietnamese. Supporting documents from foreign investors (such as passports, company charters, or certificates) must be translated into Vietnamese and notarised or legalised according to Vietnamese regulations.Can I change the company’s business scope later?</p>
-      <p>Yes, you can change or expand the company’s business scope after its establishment. This requires submitting an application to amend the Enterprise Registration Certificate with the Business Registration Office and, if applicable, updating the Investment Registration Certificate with the Department of Finance. The amendment process involves approval from the authorities and may take several weeks, depending on the nature of the changes.What happens if I fail to contribute the charter capital on time?</p>
+      <p>The IRC approves the project; the ERC registers the company.</p>
+      <p><strong>Both are required for foreign-invested businesses in Vietnam. How do I know if my business line is restricted?</strong></p>
+      <p>Certain business lines are restricted or conditional for foreign investors under Vietnam’s Investment Law. Check the latest government list or consult with the Department of Finance or a legal expert to confirm.</p>
+      <p><strong>If your sector is restricted, you may need extra licenses, a local partner, or special approvals to proceed. What language must company documents be in?</strong></p>
+      <p>Official company registration documents and applications must be submitted in Vietnamese. Supporting documents from foreign investors (such as passports, company charters, or certificates) must be translated into Vietnamese and notarised or legalised according to Vietnamese regulations.</p>
+      <p><strong>Can I change the company’s business scope later?</strong></p>
+      <p>Yes, you can change or expand the company’s business scope after its establishment. This requires submitting an application to amend the Enterprise Registration Certificate with the Business Registration Office and, if applicable, updating the Investment Registration Certificate with the Department of Finance. The amendment process involves approval from the authorities and may take several weeks, depending on the nature of the changes.</p>
+      <p><strong>What happens if I fail to contribute the charter capital on time?</strong></p>
       <p>The law requires foreign investors to contribute the registered charter capital within a specified timeframe, usually 90 days from the date of the Enterprise Registration Certificate issuance. Failure to contribute the charter capital on time can lead to administrative sanctions, including fines and potential suspension or revocation of the Investment Registration Certificate.</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Mergers and Acquisitions in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6492,18 +6188,12 @@ module.exports = {
       <p>Want to set up a company in Vietnam? Contact us via the form below and our local company registration experts will be in touch with you as soon as possible!</p>
       <h2>Frequently asked questions</h2>
       <p>How do I choose the right business lines for my company?</p>
-      <p>Vietnam uses a system of industry codes (VSIC codes) to classify business activities. You should register all business lines you intend to conduct. It&#x27;s important to be specific, as any activity not listed on your license is not permitted. TTH Business can help you define and register the correct business lines for your company.What is the difference between Charter Capital and Total Investment Capital?</p>
-      <p>Charter Capital is the amount of capital the owners commit to contribute to the company. Total Investment Capital can include the charter capital plus other sources like loans. Both must be registered with the licensing authority.How do I transfer capital into Vietnam?</p>
-      <p>After your company is established, you must open a specific "Direct Investment Capital Account" (DICA) in a licensed bank in Vietnam. This special account is used to transfer your investment capital into the country and to transfer profits out later.Share thisX / TwitterLinkedInLink copiedAbout the authorSohaib ArshadHead of Marketing</p>
-      <p>Sohaib leads marketing at TTH Business. He writes about the regulatory work our country partners handle across our markets, working closely with the local teams to keep the writing grounded in current practice.More from Sohaib→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Business Opportunities in Da Nang: Investment and Company Setup</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>How to Start Your Craft Beer Business in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>Vietnam uses a system of industry codes (VSIC codes) to classify business activities. You should register all business lines you intend to conduct. It&#x27;s important to be specific, as any activity not listed on your license is not permitted. TTH Business can help you define and register the correct business lines for your company.</p>
+      <p><strong>What is the difference between Charter Capital and Total Investment Capital?</strong></p>
+      <p>Charter Capital is the amount of capital the owners commit to contribute to the company. Total Investment Capital can include the charter capital plus other sources like loans.</p>
+      <p><strong>Both must be registered with the licensing authority. How do I transfer capital into Vietnam?</strong></p>
+      <p>After your company is established, you must open a specific "Direct Investment Capital Account" (DICA) in a licensed bank in Vietnam. This special account is used to transfer your investment capital into the country and to transfer profits out later.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6515,8 +6205,7 @@ module.exports = {
       <h3>Key Differences Between Local and Foreign-Owned Companies</h3>
       <p>In Vietnam, both local and foreign-owned companies follow the same corporate structures, typically as a Limited Liability Company (LLC) or a Joint Stock Company (JSC). However, ownership percentage determines the regulatory framework they must comply with.</p>
       <p>A company is considered foreign-owned if foreign investors hold at least  51% of its shares, subjecting it to additional licensing and restrictions. A locally owned company, on the other hand, limits foreign shares at 49%, generally resulting in a more simplified compliance process. Here’s a side-by-side comparison of each structure:</p>
-      <p>CriteriaLocal CompanyForeign-Owned Company</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Criteria</th><th>Local Company</th><th>Foreign-Owned Company</th></tr>">
         <tr><td>Ownership Restrictions</td><td>Must be at least 51% Vietnamese-owned.</td><td>Up to 100% foreign ownership in many sectors; excluding regulated industries under the Law on Investment 2020.</td></tr>
       </table>
       <table class="spec-table">
@@ -6586,24 +6275,19 @@ module.exports = {
       <p>Looking to establish a local company in Vietnam? Fill out the form below and we’ll put you in touch with one of our experts in the country!</p>
       <p>##</p>
       <h2>Frequently asked questions</h2>
-      <p>1. What are the minimum capital requirements for local and foreign companies in Vietnam?</p>
+      <p><strong>1. What are the minimum capital requirements for local and foreign companies in Vietnam?</strong></p>
       <p>Foreign-owned companies (FOCs) must demonstrate sufficient financial capacity, especially in sectors like trading, consulting, and services. Additionally, regulated industries such as real estate and finance have specific capital thresholds.</p>
-      <p>TTH Business experts in Vietnam can help you determine the appropriate capital structure for your business based on industry requirements and operational needs.2. Which company structure is best for my business in Vietnam?</p>
+      <p>TTH Business experts in Vietnam can help you determine the appropriate capital structure for your business based on industry requirements and operational needs.</p>
+      <p><strong>2. Which company structure is best for my business in Vietnam?</strong></p>
       <p>A local company is ideal if you want faster market entry, access to restricted sectors, and simpler tax compliance. It allows you to operate in industries where foreign ownership is limited and benefits from fewer legal hurdles.</p>
       <p>On the other hand, a foreign-owned company (FOC) is better if you need full ownership control and the ability to repatriate profits internationally. However, it requires additional licensing, longer approval times, and is restricted from certain industries.</p>
-      <p>If you’re unsure which structure suits your business best, TTH Business can assess your business goals and recommend the best option.3. Are there specific industries where foreign ownership is more common in Vietnam?</p>
+      <p>If you’re unsure which structure suits your business best, TTH Business can assess your business goals and recommend the best option.</p>
+      <p><strong>3. Are there specific industries where foreign ownership is more common in Vietnam?</strong></p>
       <p>Foreign ownership is common in:</p>
-      <p>However, industries like retail, logistics, and real estate have foreign ownership restrictions or require additional permits. Reach out to TTH Business experts for more detailed insights into these regulations.4. How is setting up a foreign-owned company different from setting up a local company in Vietnam?</p>
+      <p>However, industries like retail, logistics, and real estate have foreign ownership restrictions or require additional permits. Reach out to TTH Business experts for more detailed insights into these regulations.</p>
+      <p><strong>4. How is setting up a foreign-owned company different from setting up a local company in Vietnam?</strong></p>
       <p>A foreign-owned company (FOC) requires an Investment Registration Certificate (IRC) and, in some cases, a Trading License or special permits. It is completely restricted from certain industries unless structured as a local company or through special arrangements. The setup process is also more complex and can take several months, depending on the industry.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Audited Financial Statements in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6614,8 +6298,7 @@ module.exports = {
       <p>In order to stay fully compliant with Vietnam’s labor laws, you need to ensure that your payroll structure includes all the mandated requirements, such as:</p>
       <h3>A. Regional Minimum Wage in Vietnam</h3>
       <p>The minimum wage in Vietnam is divided into four regions based on the geographic and economic conditions of the area. As an employer, you are required to pay your employees the applicable minimum wage based on their work location as follows:</p>
-      <p>RegionMonthly Minimum Wage (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Monthly Minimum Wage (VND)</th></tr>">
         <tr><td>Region I</td><td>VND 4,960,000</td></tr>
       </table>
       <table class="spec-table">
@@ -6630,8 +6313,7 @@ module.exports = {
       <p>Keep in mind that you should make adjustments to your employees’ wages accordingly, especially if you are hiring for jobs that require vocational skills or are set in hazardous conditions.</p>
       <h3>B. Vietnamese Statutory Contributions</h3>
       <p>Contributions are calculated based on your employee's salary. Social Insurance, Health Insurance, and Trade Union contributions are capped at 20 times the base salary, while Unemployment Insurance is capped at 20 times the regional minimum wage.</p>
-      <p>Insurance TypeEmployer ContributionEmployee Contribution</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Insurance Type</th><th>Employer Contribution</th><th>Employee Contribution</th></tr>">
         <tr><td>Social Insurance</td><td>17.5%</td><td>8%</td></tr>
       </table>
       <table class="spec-table">
@@ -6651,8 +6333,7 @@ module.exports = {
       <h3>C. Personal Income Tax (PIT)</h3>
       <p>The Personal Income Tax (PIT) in Vietnam follows a progressive tax system for its tax residents. This means that the more your employee earns, the higher the tax rate they’ll fall under. As the employer, you are responsible for calculating, withholding, and filing PIT on behalf of your employees each month.</p>
       <p>Here’s a breakdown of the rates:</p>
-      <p>Monthly Taxable Income (VND)Tax Rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Taxable Income (VND)</th><th>Tax Rate</th></tr>">
         <tr><td>Up to 5,000,000</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -6729,18 +6410,14 @@ module.exports = {
       <h2>FAQs on Payroll in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>What is a Trade Union, and is contribution mandatory?</p>
-      <p>A Trade Union is a voluntary socio-political organization in Vietnam that protects workers’ rights. Employee membership and contributions are voluntary, but employer contributions are mandatory. The employer must contribute 2% of the total wage fund (payroll) to the Trade Union Fund.What identification is used for tax filings?</p>
-      <p>For payroll and Personal Income Tax (PIT) filings, employees use Personal Identification Numbers (PINS) instead of traditional Tax Identification Numbers (TINs).Do part-time employees have to pay social insurance?</p>
-      <p>Part-time employees must pay social insurance only if their labor contract meets the threshold for mandatory insurance participation (e.g., contracts 1 month or longer, certain minimum working hours).What documents are needed to process payroll?</p>
-      <p>The documents required usually include the employment contract, employee identification, work permit (if foreign), bank account details, and any allowances or bonus agreements based on their employment contract.Can employers provide non-cash benefits?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>The Essential Guide To Payroll Management in Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Import to Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>A Trade Union is a voluntary socio-political organization in Vietnam that protects workers’ rights. Employee membership and contributions are voluntary, but employer contributions are mandatory.</p>
+      <p><strong>The employer must contribute 2% of the total wage fund (payroll) to the Trade Union Fund. What identification is used for tax filings?</strong></p>
+      <p>For payroll and Personal Income Tax (PIT) filings, employees use Personal Identification Numbers (PINS) instead of traditional Tax Identification Numbers (TINs).</p>
+      <p><strong>Do part-time employees have to pay social insurance?</strong></p>
+      <p>Part-time employees must pay social insurance only if their labor contract meets the threshold for mandatory insurance participation (e.g., contracts 1 month or longer, certain minimum working hours).</p>
+      <p><strong>What documents are needed to process payroll?</strong></p>
+      <p>The documents required usually include the employment contract, employee identification, work permit (if foreign), bank account details, and any allowances or bonus agreements based on their employment contract.</p>
+      <p><strong>Can employers provide non-cash benefits?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6816,15 +6493,7 @@ module.exports = {
         <li>Corporate tax compliance– advisory and filing services for tax obligations such as registration and reporting.</li>
         <li>Regulatory Compliance Update– guidance and notifications on changes to labor or tax laws, ensuring payroll systems remain up-to-date.</li>
       </ul>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Joint Venture in Vietnam: How to Establish and Key Requirements</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Travel to Vietnam During COVID - My Experience</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -6834,8 +6503,7 @@ module.exports = {
       <p>In this Vietnam salary guide, we’ll give you a clear overview of the minimum wage, statutory contributions, and compliance essentials for you to understand your responsibilities as an employer in Vietnam.</p>
       <h2>Understanding Vietnam’s Labor and Salary Framework</h2>
       <p>Vietnam applies a region-based minimum wage system, which means that salary requirements vary depending on the location of employment. As an employer planning to hire employees in Vietnam, you must ensure that salaries meet or exceed the applicable minimum wage as stipulated below:</p>
-      <p>RegionCoverageMonthly Minimum Wage (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Coverage</th><th>Monthly Minimum Wage (VND)</th></tr>">
         <tr><td>Region I</td><td>Urban districts of Hanoi and Ho Chi Minh City.</td><td>VND 4,680,000</td></tr>
       </table>
       <table class="spec-table">
@@ -6858,8 +6526,7 @@ module.exports = {
       <p>It is essential to have a clear understanding of average salary rates when planning to hire in Vietnam. This enables you to remain competitive in attracting and retaining talent, ensuring your compensation packages align with market expectations across industries, regions, and experience levels.</p>
       <p>The following tables provide insight into how salaries in Vietnam vary by industry, region, experience level, and roles, giving you a practical reference point for structuring your salary packages when hiring in Vietnam:</p>
       <h3>A. Average Salary in Vietnam by Industry</h3>
-      <p>IndustryAverage Salary Range (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Industry</th><th>Average Salary Range (VND)</th></tr>">
         <tr><td>Technology and IT</td><td>VND 15,000,000 to VND 30,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -6881,8 +6548,7 @@ module.exports = {
         <tr><td>Engineering and Construction</td><td>VND 18,000,000 to VND 30,000,000</td></tr>
       </table>
       <h3>B. Average Salary in Vietnam by Region</h3>
-      <p>RegionAverage Salary Range (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Average Salary Range (VND)</th></tr>">
         <tr><td>Ho Chi Minh City</td><td>VND 12,000,000 to VND 25,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -6895,8 +6561,7 @@ module.exports = {
         <tr><td>Rural Areas</td><td>VND 5,000,000 to VND 8,000,000</td></tr>
       </table>
       <h3>C. Average Salary in Vietnam by Experience Level</h3>
-      <p>Experience LevelAverage Salary Range (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Experience Level</th><th>Average Salary Range (VND)</th></tr>">
         <tr><td>Entry-Level</td><td>VND 7,000,000 to VND 15,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -6909,8 +6574,7 @@ module.exports = {
         <tr><td>Manager or Executive</td><td>VND 50,000,000 to VND 80,000,000</td></tr>
       </table>
       <h3>D. Average Salary in Vietnam by Role</h3>
-      <p>RoleAverage Salary (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Role</th><th>Average Salary (VND)</th></tr>">
         <tr><td>Software Engineer</td><td>VND 22,700,000</td></tr>
       </table>
       <table class="spec-table">
@@ -6991,18 +6655,14 @@ module.exports = {
       <h2>FAQs on Average Salary in  Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>Who is considered a tax resident in Vietnam?</p>
-      <p>An individual is a tax resident if they have stayed in Vietnam for 183 days or more within 12 months, or have a permanent residence in Vietnam.What payroll records must employers keep in Vietnam?</p>
-      <p>Employers must maintain detailed payroll records, including contracts, payslips, tax withholdings, and insurance contributions for at least 10 years. These may be inspected during labor or tax audits.Can employers offer stock options or equity to employees in Vietnam?</p>
-      <p>Yes, but stock options and equity-based compensation are less common and more complex. They are generally taxed as personal income at the time of exercise or sale. Employers should seek legal and tax advice before structuring any equity schemes.How is severance pay calculated in Vietnam?</p>
-      <p>Employees with at least 12 months of service who resign or are terminated (not for misconduct) will receive severance pay equal to half a month’s salary for each year of service, based on average earnings from the last six months.How is payroll handled for part-time employees?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Hire Employees in Vietnam</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>An individual is a tax resident if they have stayed in Vietnam for 183 days or more within 12 months, or have a permanent residence in Vietnam.</p>
+      <p><strong>What payroll records must employers keep in Vietnam?</strong></p>
+      <p>Employers must maintain detailed payroll records, including contracts, payslips, tax withholdings, and insurance contributions for at least 10 years.</p>
+      <p><strong>These may be inspected during labor or tax audits. Can employers offer stock options or equity to employees in Vietnam?</strong></p>
+      <p>Yes, but stock options and equity-based compensation are less common and more complex. They are generally taxed as personal income at the time of exercise or sale.</p>
+      <p><strong>Employers should seek legal and tax advice before structuring any equity schemes. How is severance pay calculated in Vietnam?</strong></p>
+      <p>Employees with at least 12 months of service who resign or are terminated (not for misconduct) will receive severance pay equal to half a month’s salary for each year of service, based on average earnings from the last six months.</p>
+      <p><strong>How is payroll handled for part-time employees?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -7013,8 +6673,7 @@ module.exports = {
       <p>Vietnam is one of Asia&#x27;s most attractive places to build a team: a young, fast-growing workforce, deep engineering talent, and costs well below the regional average. The question for a foreign company is rarely whether to hire here, but how to do it legally. There are three routes, and they trade off speed, cost, and risk very differently.</p>
       <p>Setting up your own entity, a foreign-owned company, gives you full control and makes sense once you have a real local operation, but it runs into months of investment and enterprise registration, charter capital, and an ongoing compliance burden before you can put a single person on payroll. Engaging people as independent contractors is fast, but it carries real misclassification risk: if someone works set hours under your direction, Vietnamese authorities will treat them as an employee, and the back-pay and penalties land on you.</p>
       <p>The middle route, and the one most companies start with, is an employer of record. A licensed local company employs your team on your behalf and handles the contracts, payroll, insurance, and tax, while you direct the day-to-day work. You hire compliantly in about a week, with no entity of your own.</p>
-      <p>ContractorsYour own entityEmployer of record</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Contractors</th><th>Your own entity</th><th>Employer of record</th></tr>">
         <tr><td>Setup time</td><td>Immediate</td><td>Months</td><td>About a week</td></tr>
       </table>
       <table class="spec-table">
@@ -7024,7 +6683,7 @@ module.exports = {
         <tr><td>Upfront cost</td><td>Low, with exposure</td><td>High: capital, licensing</td><td>A flat monthly fee</td></tr>
       </table>
       <table class="spec-table">
-        <tr><td>Best for</td><td>Short, independent projects</td><td>Large or permanent teams</td><td>Hiring now, entity later</td><td>TTH Business is an employer of record in Vietnam. We employ your team under our entity, run payroll and the statutory contributions, and bill you a flat fee, so you can hire without setting up your own company. See how our Vietnam EOR works →02 · The agreement</td></tr>
+        <tr><td>Best for</td><td>Short, independent projects</td><td>Large or permanent teams</td><td>Hiring now, entity later</td><td>TTH Business is an employer of record in Vietnam. We employ your team under our entity, run payroll and the statutory contributions, and bill you a flat fee, so you can hire without setting up your own company. 02 · The agreement</td></tr>
       </table>
       <h2>Employment contracts in Vietnam</h2>
       <p>Every employee in Vietnam must have a written employment contract, signed before they start, in Vietnamese (a bilingual version is fine alongside it). The Labor Code 2019 recognizes two types, and which one you use shapes how the relationship can end later.</p>
@@ -7035,8 +6694,7 @@ module.exports = {
       </ul>
       <h3>Probation</h3>
       <p>Probation is agreed separately or written into the contract, and the maximum length depends on the role:</p>
-      <p>RoleMaximum probation</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Role</th><th>Maximum probation</th></tr>">
         <tr><td>Enterprise managers</td><td>180 days</td></tr>
       </table>
       <table class="spec-table">
@@ -7055,8 +6713,7 @@ module.exports = {
       <p>Overtime is voluntary and capped. An employee may work no more than 40 overtime hours in a month and 200 in a year, rising to 300 a year only in specific industries and with the right notifications. Going over these limits is a violation, not a gray area, so for a team that regularly runs long, the answer is more headcount, not more overtime.</p>
       <h3>Overtime pay rates</h3>
       <p>Overtime is paid as a multiple of the normal hourly wage, and the multiple depends on when the work happens:</p>
-      <p>When the overtime fallsRate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>When the overtime falls</th><th>Rate</th></tr>">
         <tr><td>A normal working day</td><td>At least 150%</td></tr>
       </table>
       <table class="spec-table">
@@ -7081,8 +6738,7 @@ module.exports = {
       <p>Leave grows with tenure: one extra day for every five years of continuous service with the same employer. Someone with under a year of service accrues leave pro rata. Carry-over is possible by agreement, but it is limited, so leave is meant to be taken within the year rather than banked indefinitely.</p>
       <h3>Public holidays</h3>
       <p>There are 11 paid public holidays a year under Article 112. The Tet (Lunar New Year) holiday is the centrepiece at five days, and the government often adds bridge days by decree, so the practical Tet shutdown is usually longer than the statutory count.</p>
-      <p>HolidayDays</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Holiday</th><th>Days</th></tr>">
         <tr><td>New Year&#x27;s Day (1 January)</td><td>1</td></tr>
       </table>
       <table class="spec-table">
@@ -7103,8 +6759,7 @@ module.exports = {
       <p>If a holiday falls on an employee&#x27;s weekly rest day, they get a day off in lieu. An employee who works a public holiday is paid at least 300% for the hours worked, on top of their normal holiday pay.</p>
       <h3>Sick leave</h3>
       <p>Sick leave is funded by the Social Insurance fund, not the employer, provided the employee is insured and submits a medical certificate. The annual entitlement depends on how long they have contributed:</p>
-      <p>Social insurance contributionsPaid sick days per year</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Social insurance contributions</th><th>Paid sick days per year</th></tr>">
         <tr><td>Under 15 years</td><td>30 days</td></tr>
       </table>
       <table class="spec-table">
@@ -7121,12 +6776,11 @@ module.exports = {
         <li>Marriage: 3 paid days for the employee&#x27;s own marriage, 1 day for a child&#x27;s marriage.</li>
         <li>Bereavement: 3 paid days on the death of a parent, parent-in-law, spouse, or child.</li>
         <li>Menstrual leave: female employees may take 30 minutes off a day, for at least three days a month, on full pay.</li>
-        <li>Unpaid leave is available by agreement; the Code sets no maximum, and social-insurance contributions pause during it.Tracking accruals, day-in-lieu, and the split between employer-paid and insurance-paid leave is where Vietnamese payroll gets fiddly. As your employer of record, TTH Business administers all of it. See our Vietnam EOR →05 · Pay</li>
+        <li>Unpaid leave is available by agreement; the Code sets no maximum, and social-insurance contributions pause during it. Tracking accruals, day-in-lieu, and the split between employer-paid and insurance-paid leave is where Vietnamese payroll gets fiddly. As your employer of record, TTH Business administers all of it. 05 · Pay</li>
       </ul>
       <h2>Salaries, bonuses and 13th-month pay in Vietnam</h2>
       <p>Salaries are paid monthly, in Vietnamese dong, and must meet the regional minimum wage for where the employee works. Vietnam sets four regional minimums, with the highest in the major cities. The figures below took effect on 1 January 2026 under Decree 293/2025.</p>
-      <p>RegionWhereMonthly minimum</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Where</th><th>Monthly minimum</th></tr>">
         <tr><td>Region I</td><td>Hanoi and Ho Chi Minh City urban districts</td><td>VND 5,310,000</td></tr>
       </table>
       <table class="spec-table">
@@ -7145,8 +6799,7 @@ module.exports = {
       <p>Two things come out of every payroll in Vietnam: the social-insurance contributions, split between employer and employee, and personal income tax, withheld from the employee. The employer also pays a trade-union contribution.</p>
       <h3>Social, health, and unemployment insurance</h3>
       <p>Three compulsory funds, plus the trade-union fee, make up the contribution structure for a Vietnamese employee:</p>
-      <p>ContributionEmployerEmployee</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Contribution</th><th>Employer</th><th>Employee</th></tr>">
         <tr><td>Social insurance</td><td>17.5%</td><td>8%</td></tr>
       </table>
       <table class="spec-table">
@@ -7168,8 +6821,7 @@ module.exports = {
       <p>Vietnam is not an at-will country. An employer can only end a contract on grounds the Labor Code allows, such as the employee repeatedly failing to perform, a genuine restructuring or redundancy, or the contract reaching its term. Dismiss someone outside those grounds or without the right process, and you are exposed to a reinstatement order and back pay.</p>
       <h3>Notice periods</h3>
       <p>When a contract is ended lawfully by either side, statutory notice applies:</p>
-      <p>Contract typeNotice</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Contract type</th><th>Notice</th></tr>">
         <tr><td>Indefinite-term</td><td>At least 45 days</td></tr>
       </table>
       <table class="spec-table">
@@ -7181,7 +6833,7 @@ module.exports = {
       <h3>Severance and job-loss allowances</h3>
       <p>An employee who leaves after at least 12 months of regular service is generally entitled to severance pay equal to half a month of salary for each year of service, less any period covered by unemployment insurance. Where the termination is due to a restructuring, technology change, or economic difficulty, a higher "job-loss" allowance applies instead: at least one month of salary per year of service, with a two-month minimum. The salary used is the average of the six months before the end. Severance does not apply on termination for serious misconduct, and the calculation is run through final payroll alongside any outstanding leave.</p>
       <h3>Final settlement and documents</h3>
-      <p>On the last working day, the employer settles the final salary, accrued and unused leave, any 13th-month or bonus owed, and severance. The employer also returns the social-insurance book, deregisters the employee from the three insurance funds, and issues a labor-contract termination decision. Social insurance entitlements (including any pending unemployment benefit) follow the employee to their next employer.Terminations in Vietnam are where small process errors cause big liabilities. As your employer of record, TTH Business runs the notice, the documentation, and the final calculations, so the separation lands cleanly. See our Vietnam EOR →Common questions</p>
+      <p>On the last working day, the employer settles the final salary, accrued and unused leave, any 13th-month or bonus owed, and severance. The employer also returns the social-insurance book, deregisters the employee from the three insurance funds, and issues a labor-contract termination decision. Social insurance entitlements (including any pending unemployment benefit) follow the employee to their next employer. Terminations in Vietnam are where small process errors cause big liabilities. As your employer of record, TTH Business runs the notice, the documentation, and the final calculations, so the separation lands cleanly.</p>
       <h2>Hiring in Vietnam: FAQs</h2>
       <p>The questions companies most often ask before putting their first Vietnamese employee on payroll.</p>
       <h3>Do I need a local company to hire someone in Vietnam?</h3>
@@ -7207,9 +6859,10 @@ module.exports = {
       <p>Contractors are paid for outputs and carry their own taxes; employees are paid for time, with the employer covering social insurance, health insurance, unemployment insurance, the trade-union fee, and statutory leave. Authorities are increasingly strict about misclassification, and &#x27;I called them a contractor&#x27; is not a defense when the working pattern looks like employment. An EOR puts the relationship on the right side of that line from day one.</p>
       <h3>How long does it take to onboard someone in Vietnam through an EOR?</h3>
       <p>+</p>
-      <p>When you already have your candidate, about a week, covering the contract, social-insurance registration, and start date. If you also want us to recruit the person, add roughly two weeks at the front for sourcing and interviews. Either way, it is far faster than the months a foreign-owned company needs before it can legally employ anyone.Hiring in Vietnam?</p>
+      <p>When you already have your candidate, about a week, covering the contract, social-insurance registration, and start date. If you also want us to recruit the person, add roughly two weeks at the front for sourcing and interviews.</p>
+      <p><strong>Either way, it is far faster than the months a foreign-owned company needs before it can legally employ anyone. Hiring in Vietnam?</strong></p>
       <h2>Talk to our Ho Chi Minh City team</h2>
-      <p>A free, no-obligation call: thirty minutes with our Ho Chi Minh City team to scope the role, model the cost on real numbers, and map a realistic start date for your first hire.Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
+      <p>A free, no-obligation call: thirty minutes with our Ho Chi Minh City team to scope the role, model the cost on real numbers, and map a realistic start date for your first hire. Emailvietnam@TTH Business.comWhatsApp+62 817 9999 444Office1bis Phạm Ngọc Thạch</p>
       <p>Sài Gòn, Hồ Chí Minh, Vietnam</p>
     </div></div></section>`,
   "art:foreign-teacher-work-permit-vietnam": `<section class="section"><div class="wrap"><div class="prose">
@@ -7271,15 +6924,7 @@ module.exports = {
         <li>Director-level work permit: There are no special requirements provided that your name is in the sponsor company’s business registration certificate as a legal representative.</li>
       </ul>
       <p>TTH Business can assist you with finding a sponsor for obtaining a work permit in Vietnam, as well as manage your application in coordination with the sponsoring organization. We can also advise you on how to complete the preliminary steps, such as undergoing criminal record checks and preparing a certificate of work experience.</p>
-      <p>If you are interested in relocating to work in Vietnam, contact us via the form below! One of our experts will get in touch and help you plan your move based on your specific situation.Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Buying Property in Vietnam As a Foreigner</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>If you are interested in relocating to work in Vietnam, contact us via the form below! One of our experts will get in touch and help you plan your move based on your specific situation.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -7441,18 +7086,11 @@ module.exports = {
       <p>What are the advantages of pursuing merger and acquisition for foreign investors in Vietnam?</p>
       <p>Here are the advantages of pursuing mergers and acquisitions for foreign investors in Vietnam, presented concisely:Can Joint Ventures be classified as mergers under Vietnamese law?</p>
       <p>Yes, joint ventures can be classified as "economic concentrations" subject to merger control under Vietnamese law. The 2018 Competition Law defines a joint venture broadly, encompassing all types of joint ventures between two or more enterprises, including greenfield joint ventures.</p>
-      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.How do I prepare for potential post-merger integration challenges?</p>
+      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.</p>
+      <p><strong>How do I prepare for potential post-merger integration challenges?</strong></p>
       <p>Preparing for potential post-merger integration challenges involves several key strategies:</p>
-      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -7614,18 +7252,11 @@ module.exports = {
       <p>What are the advantages of pursuing merger and acquisition for foreign investors in Vietnam?</p>
       <p>Here are the advantages of pursuing mergers and acquisitions for foreign investors in Vietnam, presented concisely:Can Joint Ventures be classified as mergers under Vietnamese law?</p>
       <p>Yes, joint ventures can be classified as "economic concentrations" subject to merger control under Vietnamese law. The 2018 Competition Law defines a joint venture broadly, encompassing all types of joint ventures between two or more enterprises, including greenfield joint ventures.</p>
-      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.How do I prepare for potential post-merger integration challenges?</p>
+      <p>If a joint venture meets certain notification thresholds related to assets, turnover, transaction value, or combined market share, a merger filing is obligatory. However, a joint venture will not be subject to merger control if it only exists contractually and does not assume legal personality.</p>
+      <p><strong>How do I prepare for potential post-merger integration challenges?</strong></p>
       <p>Preparing for potential post-merger integration challenges involves several key strategies:</p>
-      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>By addressing these areas proactively, organizations can navigate the complexities of post-merger integration more effectively, maximizing the value of the merger.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -7665,8 +7296,7 @@ module.exports = {
       <h3>Establishing a Joint Stock manufacturing company in Vietnam (JSC)</h3>
       <p>A Joint Stock Company (JSC) requires at least 3 founding shareholders and supports an unlimited number of subsequent shareholders. It allows you to issue different classes of shares and is the only structure that can list publicly.</p>
       <p>JSCs are more common for trading and financial services than for manufacturing, but they make sense for large-scale facilities with multiple investors or where future public listing is part of the plan.</p>
-      <p>FeatureLLCJSC</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Feature</th><th>LLCJSC</th></tr>">
         <tr><td>Minimum members/shareholders</td><td>1 (single-member) or 2-50 (multi-member)</td><td>At least 3 founding shareholders</td></tr>
       </table>
       <table class="spec-table">
@@ -7712,7 +7342,7 @@ module.exports = {
       <h3>Step 3: Obtain the Investment Registration Certificate (IRC)</h3>
       <p>The IRC formally approves your investment project under the Law on Investment 2025. It records project name, location, business scope, investment capital, project term, and any applicable incentives or conditions.</p>
       <p>The authority handling your application depends on where your factory is located:</p>
-      <p>AuthorityProjects</p>
+      <p>Authority | Projects</p>
       <p> Management Board of the relevant zone | - Projects within industrial parks, export processing zones, high-tech parks, digital technology zones, or economic zones.</p>
       <ul>
         <li>Covers the majority of foreign manufacturing setups. |</li>
@@ -7738,7 +7368,7 @@ module.exports = {
         <li>An import license, for bringing in foreign-produced raw materials or manufacturing components</li>
       </ul>
       <p>The scope of these requirements depends on what you manufacture, not just how your company is structured. Some sectors carry specific facility, personnel, and quality standards that apply regardless of company size, for example:</p>
-      <p>IndustryKey Requirements</p>
+      <p>Industry | Key Requirements</p>
       <p> Cosmetics production | – The product manager must have a degree in either Chemistry, Biology, Pharmaceutical Science or in another relevant major</p>
       <p>– Separate areas for storing flammable and explosive matters, highly toxic substances, discharged or returned products</p>
       <p>– Raw materials must meet the quality standards adopted by the manufacturer |</p>
@@ -7773,19 +7403,14 @@ module.exports = {
       <p>Talk to our consultants about your manufacturing plans in Vietnam. We can run an initial assessment, identify the right zone for your sector, and walk you through the full setup timeline before you commit.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign investor own 100% of a manufacturing company in Vietnam?</p>
-      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.Do I still need an IRC under Vietnam’s new investment law?</p>
-      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate. The IRC is still required and is processed in parallel with your entity setup.Is there a minimum capital requirement for manufacturing companies in Vietnam?</p>
-      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital. Registering insufficient capital can delay approvals and create compliance risks.Do I need to be inside an industrial zone to manufacture in Vietnam?</p>
+      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.</p>
+      <p><strong>Do I still need an IRC under Vietnam’s new investment law?</strong></p>
+      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate.</p>
+      <p><strong>The IRC is still required and is processed in parallel with your entity setup. Is there a minimum capital requirement for manufacturing companies in Vietnam?</strong></p>
+      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital.</p>
+      <p><strong>Registering insufficient capital can delay approvals and create compliance risks. Do I need to be inside an industrial zone to manufacture in Vietnam?</strong></p>
       <p>You don’t need to operate within an industrial zone to start manufacturing in Vietnam but it is highly recommended. If you set up outside a designated zone, you will need to obtain construction permits, fire safety approvals, and environmental impact assessments separately.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>Nitrile Gloves in Bulk: How to get a Supplier during COVID</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -7805,7 +7430,7 @@ module.exports = {
       <p>3. Export Processing Zones (EPZs): Specialized industrial zones dedicated to manufacturing products for export, offering additional tax incentives and customs benefits.</p>
       <h3>Benefits of Operating Your Company in a Special Economic Zone</h3>
       <p>Operating in an SEZ offers unique advantages tailored for foreign investors, but it also comes with its own set of challenges. The following is a comparison between advantages of operating your business in one of Vietnam’s special economic zones and common challenges foreign businesses tend to face:</p>
-      <p>Aspects of SEZs in VietnamBenefitsCommon Challenges</p>
+      <p>Aspects of SEZs in Vietnam | Benefits | Common Challenges</p>
       <p> Market Entry | - Simplified administration process and customs procedures.</p>
       <ul>
         <li>Offers one-stop shops for licensing.</li>
@@ -7823,7 +7448,7 @@ module.exports = {
         <li>Situated near major ports, airports, and transport networks.</li>
         <li>Some SEZs come pre-equipped with world-class facilities and equipment, which can be appealing to large-scale or high-tech manufacturers. | - Not all SEZs in Vietnam are equally developed.</li>
         <li>Quality and types of infrastructure available also vary between zones.</li>
-        <li>Limited land availability in prime locations.Higher costs for better-located zones. |</li>
+        <li>Limited land availability in prime locations. Higher costs for better-located zones. |</li>
       </ul>
       <table class="spec-table">
         <tr><td>Skilled Labor</td><td>- Access to a young, skilled labor pool with opportunities to partner with local top universities especially in priority industries.</td><td>- Shortage of highly specialized skills, particularly in competitive industries and more remotely located SEzs.</td></tr>
@@ -7888,15 +7513,7 @@ module.exports = {
         <li>Taxes and Logistical Support: Optimizing your business operations for tax compliance while providing tailored solutions for import or export activities.</li>
       </ul>
       <p>Partnering with TTH Business gives you access to a suite of end-to-end corporate services led by professionals who are well-versed with Vietnamese regulations. Our team will ensure ongoing compliance for your company in Vietnam, and can offer logistical support for importing goods to the country through our Importer of Record service.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Starting A Marketing Agency in Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Vietnam&#x27;s E-visa is now valid for 90 days - List of Eligible countries</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -7907,7 +7524,7 @@ module.exports = {
       <h2>Understanding key import regulations in Vietnam</h2>
       <h3>What are the required certificates to import to Vietnam?</h3>
       <p>Before you can import goods into Vietnam, you must secure several licenses based on the intended purpose of the goods being imported. If you are importing strictly for B2B wholesale activities, then you will require less licensing than for B2C retail activities. Below is an overview of the essential certificates required to import to Vietnam:</p>
-      <p>Type of license/certificateIssuing authorityPurposeTimeframe</p>
+      <p>Type of license/certificate | Issuing authority | Purpose | Timeframe</p>
       <p> Investment Registration Certificate (IRC) | Department of Planning and Investment (DPI)</p>
       <p>Or</p>
       <table class="spec-table">
@@ -7969,15 +7586,7 @@ module.exports = {
       <p>In general, there is no minimum capital requirement for setting up a trading company in Vietnam. However, the capital you inject must comply with your planned expenses. TTH Business can assist you in establishing a company in Vietnam for import purposes. We will take care of all the paperwork and communicate with the authorities on your behalf.</p>
       <h3>Designate an Importer of Record as an alternative to company registration</h3>
       <p>If you don’t want to set up a legal entity in Vietnam or wish to test the market by importing a few shipments, you can use an Importer of Record (IOR) instead. As your consignee throughout the import process, TTH Business will import your goods through our licensed logistics networks.</p>
-      <p>Are you interested in partnering with TTH Business’s Importer of Record service, or do you want to set up a trading company in Vietnam? Contact us via the form below to get in touch with one of our local experts who will assist you in getting the process started!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Calculating Tax and Import Duties in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Secure an Import License in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Guide to Food Product Registration in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>Are you interested in partnering with TTH Business’s Importer of Record service, or do you want to set up a trading company in Vietnam? Contact us via the form below to get in touch with one of our local experts who will assist you in getting the process started!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -8017,8 +7626,7 @@ module.exports = {
       <h3>Establishing a Joint Stock manufacturing company in Vietnam (JSC)</h3>
       <p>A Joint Stock Company (JSC) requires at least 3 founding shareholders and supports an unlimited number of subsequent shareholders. It allows you to issue different classes of shares and is the only structure that can list publicly.</p>
       <p>JSCs are more common for trading and financial services than for manufacturing, but they make sense for large-scale facilities with multiple investors or where future public listing is part of the plan.</p>
-      <p>FeatureLLCJSC</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Feature</th><th>LLCJSC</th></tr>">
         <tr><td>Minimum members/shareholders</td><td>1 (single-member) or 2-50 (multi-member)</td><td>At least 3 founding shareholders</td></tr>
       </table>
       <table class="spec-table">
@@ -8064,7 +7672,7 @@ module.exports = {
       <h3>Step 3: Obtain the Investment Registration Certificate (IRC)</h3>
       <p>The IRC formally approves your investment project under the Law on Investment 2025. It records project name, location, business scope, investment capital, project term, and any applicable incentives or conditions.</p>
       <p>The authority handling your application depends on where your factory is located:</p>
-      <p>AuthorityProjects</p>
+      <p>Authority | Projects</p>
       <p> Management Board of the relevant zone | - Projects within industrial parks, export processing zones, high-tech parks, digital technology zones, or economic zones.</p>
       <ul>
         <li>Covers the majority of foreign manufacturing setups. |</li>
@@ -8090,7 +7698,7 @@ module.exports = {
         <li>An import license, for bringing in foreign-produced raw materials or manufacturing components</li>
       </ul>
       <p>The scope of these requirements depends on what you manufacture, not just how your company is structured. Some sectors carry specific facility, personnel, and quality standards that apply regardless of company size, for example:</p>
-      <p>IndustryKey Requirements</p>
+      <p>Industry | Key Requirements</p>
       <p> Cosmetics production | – The product manager must have a degree in either Chemistry, Biology, Pharmaceutical Science or in another relevant major</p>
       <p>– Separate areas for storing flammable and explosive matters, highly toxic substances, discharged or returned products</p>
       <p>– Raw materials must meet the quality standards adopted by the manufacturer |</p>
@@ -8125,19 +7733,14 @@ module.exports = {
       <p>Talk to our consultants about your manufacturing plans in Vietnam. We can run an initial assessment, identify the right zone for your sector, and walk you through the full setup timeline before you commit.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign investor own 100% of a manufacturing company in Vietnam?</p>
-      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.Do I still need an IRC under Vietnam’s new investment law?</p>
-      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate. The IRC is still required and is processed in parallel with your entity setup.Is there a minimum capital requirement for manufacturing companies in Vietnam?</p>
-      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital. Registering insufficient capital can delay approvals and create compliance risks.Do I need to be inside an industrial zone to manufacture in Vietnam?</p>
+      <p>Vietnam&#x27;s Investment Law 2025 allows 100% foreign ownership across the majority of manufacturing activities, including electronics, textiles, food processing, and consumer goods. Restrictions apply in specific regulated industries such as media, telecommunications, and certain areas of transport.</p>
+      <p><strong>Do I still need an IRC under Vietnam’s new investment law?</strong></p>
+      <p>Under the amended Investment Law effective March 1, 2026, you can now establish your legal entity and obtain the ERC before the IRC. Previously, the IRC had to come first, adding one to three months before you could even incorporate.</p>
+      <p><strong>The IRC is still required and is processed in parallel with your entity setup. Is there a minimum capital requirement for manufacturing companies in Vietnam?</strong></p>
+      <p>There is no statutory minimum for most manufacturing sectors. However, your registered capital must be realistic relative to your planned operations. The Department of Planning and Investment generally expects it to cover your first-year costs, including rent, equipment, and working capital.</p>
+      <p><strong>Registering insufficient capital can delay approvals and create compliance risks. Do I need to be inside an industrial zone to manufacture in Vietnam?</strong></p>
       <p>You don’t need to operate within an industrial zone to start manufacturing in Vietnam but it is highly recommended. If you set up outside a designated zone, you will need to obtain construction permits, fire safety approvals, and environmental impact assessments separately.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>Nitrile Gloves in Bulk: How to get a Supplier during COVID</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -8170,8 +7773,7 @@ module.exports = {
       <p>Sectors such as education and health will receive corporate income tax rate of 10% for the life of the project.</p>
       <h3>Personal Income Tax</h3>
       <p>Vietnam personal income tax rates are progressive for both local and foreign residents. Non residents are subject to 20% flat personal income tax.</p>
-      <p>Monthly Income (VND)Tax Rate (%)To Be Paid (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Income (VND)</th><th>Tax Rate (%)</th><th>To Be Paid (VND)</th></tr>">
         <tr><td>Up to 5,000,000</td><td>5</td><td>Income x 5%</td></tr>
       </table>
       <table class="spec-table">
@@ -8328,15 +7930,7 @@ module.exports = {
       <p>Under IAS 2 only weighted average and First-in-First Out (FIFO) method is allowed to be used, (Last-In First-Out) LIFO is prohibited to use (IAS 2 revised December 2003) while under VAS it is allowed to use any methods, however, when using LIFO the company should disclose of the effect of using LIFO in comparison to FIFO or weighted average.</p>
       <h3>Setting up Accounting Software</h3>
       <p>Since Vietnam uses its own accounting standards many of the global accounting softwares cannot be directly used. However, as long as the accounting software can be modified TTH Business will be able to configure it to follow the VAS standards.</p>
-      <p> Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Getting started with importing aquafeed into Vietnam</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
+      <p> </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -8369,8 +7963,7 @@ module.exports = {
       <p>Sectors such as education and health will receive corporate income tax rate of 10% for the life of the project.</p>
       <h3>Personal Income Tax</h3>
       <p>Vietnam personal income tax rates are progressive for both local and foreign residents. Non residents are subject to 20% flat personal income tax.</p>
-      <p>Monthly Income (VND)Tax Rate (%)To Be Paid (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Income (VND)</th><th>Tax Rate (%)</th><th>To Be Paid (VND)</th></tr>">
         <tr><td>Up to 5,000,000</td><td>5</td><td>Income x 5%</td></tr>
       </table>
       <table class="spec-table">
@@ -8527,15 +8120,7 @@ module.exports = {
       <p>Under IAS 2 only weighted average and First-in-First Out (FIFO) method is allowed to be used, (Last-In First-Out) LIFO is prohibited to use (IAS 2 revised December 2003) while under VAS it is allowed to use any methods, however, when using LIFO the company should disclose of the effect of using LIFO in comparison to FIFO or weighted average.</p>
       <h3>Setting up Accounting Software</h3>
       <p>Since Vietnam uses its own accounting standards many of the global accounting softwares cannot be directly used. However, as long as the accounting software can be modified TTH Business will be able to configure it to follow the VAS standards.</p>
-      <p> Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Getting started with importing aquafeed into Vietnam</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
+      <p> </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -8546,8 +8131,7 @@ module.exports = {
       <h2>Taxes Companies Pay in Vietnam</h2>
       <p>Foreign-owned companies face many of the same tax obligations as locally owned businesses. However, overseas transactions and ownership structures can affect which rates and reporting requirements apply.</p>
       <p>The main taxes are:</p>
-      <p>TaxApplicable ratesWho it applies to</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Tax</th><th>Applicable rates</th><th>Who it applies to</th></tr>">
         <tr><td>Corporate income tax (CIT)</td><td>20% standard; 15% or 17% for qualifying smaller enterprises</td><td>Companies earning taxable profits</td></tr>
       </table>
       <table class="spec-table">
@@ -8570,8 +8154,7 @@ module.exports = {
       <p>Companies established under Vietnamese law are subject to corporate income tax on their worldwide taxable income. Foreign companies can also have Vietnamese CIT obligations on income sourced from Vietnam, depending on their activities and tax presence.</p>
       <h3>Corporate Income Tax Rates</h3>
       <p>Vietnam's standard corporate income tax rate is 20%. However, the 2025 law introduced lower rates for qualifying companies based on their annual revenue.</p>
-      <p>Previous-year revenueCorporate income tax rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Previous-year revenue</th><th>Corporate income tax rate</th></tr>">
         <tr><td>Up to VND 3 billion</td><td>15%</td></tr>
       </table>
       <table class="spec-table">
@@ -8590,8 +8173,7 @@ module.exports = {
       <h3>Example: Calculating Corporate Income Tax</h3>
       <p>Consider an independently owned Vietnamese company with VND 30 billion in revenue in the previous year and VND 2 billion in taxable profit this year.</p>
       <p>Assuming it meets the eligibility conditions, the company qualifies for the 17% rate.</p>
-      <p>CalculationAmount</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Calculation</th><th>Amount</th></tr>">
         <tr><td>Taxable profit</td><td>VND 2,000,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -8638,8 +8220,7 @@ module.exports = {
       <p>Vietnam's Law on Tax Administration No. 108/2025/QH15 and Decree No. 252/2026/ND-CP took effect on July 1, 2026.</p>
       <p>Article 24 of Decree 252/2026 provides that provisional CIT is payable by the last day of the first month of the following quarter. Before the new framework took effect, the deadline was the 30th of that month.</p>
       <p>For a company using the calendar year, the applicable 2026 deadlines are:</p>
-      <p>QuarterPayment deadline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Quarter</th><th>Payment deadline</th></tr>">
         <tr><td>Q1: January–March</td><td>April 30, 2026</td></tr>
       </table>
       <table class="spec-table">
@@ -8664,8 +8245,7 @@ module.exports = {
       <p>Vietnam's VAT Law No. 48/2024/QH15 took effect on July 1, 2025.</p>
       <p>The standard VAT rate is 10%, but Resolution No. 204/2025/QH15 introduced a temporary 8% rate for qualifying goods and services. The reduction currently runs until December 31, 2026.</p>
       <h3>VAT Rates in Vietnam</h3>
-      <p>VAT rateApplicable supplies</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>VAT rate</th><th>Applicable supplies</th></tr>">
         <tr><td>10%</td><td>Standard rate and supplies excluded from the temporary reduction</td></tr>
       </table>
       <table class="spec-table">
@@ -8689,8 +8269,7 @@ module.exports = {
       <p>The calculation is:</p>
       <p>VAT payable = Output VAT − Deductible Input VAT</p>
       <p>For example, assume a company sells services for VND 100 million, excluding VAT, at the temporary 8% rate.</p>
-      <p>ItemAmount</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Item</th><th>Amount</th></tr>">
         <tr><td>Sales before VAT</td><td>VND 100,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -8720,8 +8299,7 @@ module.exports = {
       <p>Foreign contractor tax commonly consists of a VAT component and a CIT component calculated using prescribed percentages of taxable revenue.</p>
       <h3>Foreign Contractor Tax Rates</h3>
       <p>Under the deemed method, common reference rates include:</p>
-      <p>Payment typeVAT componentCIT component</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Payment type</th><th>VAT component</th><th>CIT component</th></tr>">
         <tr><td>Consulting, management, and general services</td><td>5%</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -8757,8 +8335,7 @@ module.exports = {
       <p>Vietnam introduced new PIT rules for the 2026 tax year, including higher family deductions and a simplified five-bracket schedule.</p>
       <h3>Personal Income Tax Rates</h3>
       <p>For resident employees, the progressive rates apply to taxable income after eligible deductions.</p>
-      <p>Monthly taxable income (VND)Tax rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly taxable income (VND)</th><th>Tax rate</th></tr>">
         <tr><td>Up to 10 million</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -8791,8 +8368,7 @@ module.exports = {
       <p>Companies no longer declare or pay this annual fee for 2026 onward, and the previous January 30 payment deadline no longer applies. Outstanding obligations from 2025 or earlier years remain payable where applicable.</p>
       <h2>Vietnam Tax Filing Calendar</h2>
       <p>The following are the main tax filing and payment deadlines under the rules applicable as of October 2026.</p>
-      <p>Tax obligationFrequencyGeneral deadline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Tax obligation</th><th>Frequency</th><th>General deadline</th></tr>">
         <tr><td>VAT</td><td>Monthly, where applicable</td><td>20th of the following month</td></tr>
       </table>
       <table class="spec-table">
@@ -8833,20 +8409,15 @@ module.exports = {
       <p>Learn more about our accounting and tax services in Vietnam, or talk to our local team about your company's tax obligations.</p>
       <h2>Frequently asked questions</h2>
       <p>What happens if I pay less than 80% of my total CIT via quarterly provisional payments?</p>
-      <p>You will be charged a late payment interest penalty of 0.03% per day on the difference between the amount paid and the 80% threshold. This interest is calculated from the day following the Q4 payment deadline until the date the tax is fully paid.Is the 2% VAT reduction (from 10% to 8%) permanent?</p>
+      <p>You will be charged a late payment interest penalty of 0.03% per day on the difference between the amount paid and the 80% threshold. This interest is calculated from the day following the Q4 payment deadline until the date the tax is fully paid.</p>
+      <p><strong>Is the 2% VAT reduction (from 10% to 8%) permanent?</strong></p>
       <p>No. This is a temporary stimulus measure. Under Resolution 204/2025/QH15, the reduction is currently scheduled to expire on December 31, 2026, after which rates are expected to return to the standard 10%.How do I handle expenses that don&#x27;t have a red invoice (VAT invoice)?</p>
-      <p>In Vietnam, "no invoice = no deduction." Expenses without a valid E-invoice are generally treated as non-deductible for CIT purposes. Furthermore, remember that any payment over VND 20 million must be made via bank transfer; cash payments for large invoices will also lead to disqualification of the expense.Does a foreign parent company providing IT support to its Vietnam branch trigger FCT?</p>
-      <p>Yes. Services provided by a foreign entity (even a parent company) to a Vietnamese entity are subject to Foreign Contractor Tax. This typically includes a VAT component (usually 5%) and a CIT component (usually 5% for services), which must be withheld before the payment is sent abroad.Can individual staff members finalize their own PIT, or must the company do it?</p>
-      <p>If an employee has only one source of income and authorizes the company, the business handles the finalization. However, if they have multiple income sources (e.g., rental income or secondary employment), they are legally required to finalize their own tax directly with the authorities.Share thisX / TwitterLinkedInLink copiedAbout the authorSohaib ArshadHead of Marketing</p>
-      <p>Sohaib leads marketing at TTH Business. He writes about the regulatory work our country partners handle across our markets, working closely with the local teams to keep the writing grounded in current practice.More from Sohaib→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam’s Tax Incentives for IT Companies: Criteria and Application Process</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Calculating Tax and Import Duties in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Starting a Business in Vietnam’s Special Economic Zones</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>In Vietnam, "no invoice = no deduction." Expenses without a valid E-invoice are generally treated as non-deductible for CIT purposes. Furthermore, remember that any payment over VND 20 million must be made via bank transfer; cash payments for large invoices will also lead to disqualification of the expense.</p>
+      <p><strong>Does a foreign parent company providing IT support to its Vietnam branch trigger FCT?</strong></p>
+      <p>Yes. Services provided by a foreign entity (even a parent company) to a Vietnamese entity are subject to Foreign Contractor Tax. This typically includes a VAT component (usually 5%) and a CIT component (usually 5% for services), which must be withheld before the payment is sent abroad.</p>
+      <p><strong>Can individual staff members finalize their own PIT, or must the company do it?</strong></p>
+      <p>If an employee has only one source of income and authorizes the company, the business handles the finalization. However, if they have multiple income sources (e.g., rental income or secondary employment), they are legally required to finalize their own tax directly with the authorities.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -8868,8 +8439,7 @@ module.exports = {
       <p>For individuals working in Vietnam, the PIT rules differ significantly based on residency. If you're a tax resident, you'll be taxed on your worldwide income, while non-residents are only taxed on income earned in Vietnam at a flat rate.</p>
       <p>Moreover, in Vietnam, personal income tax (PIT) follows a progressive system. Meaning the more you earn, the higher the rate you'll have to pay. The rates range from 5% to 35%, depending on your income bracket.</p>
       <p>Here’s a breakdown of the progressive PIT rates for resident individuals in Vietnam:</p>
-      <p>Monthly Taxable Income (VND)PIT Rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Taxable Income (VND)</th><th>PIT Rate</th></tr>">
         <tr><td>Up to 5 million</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -8953,16 +8523,10 @@ module.exports = {
       <p>However, navigating the tax system can be complex. As such, engaging in TTH Business’s services to provide expert guidance on tax compliance, filing, and strategic tax planning can help you fully leverage available incentives.</p>
       <h2>Frequently asked questions</h2>
       <p>Do foreign employees have to contribute to social insurance?</p>
-      <p>While hiring a tax agent is not mandatory, it is highly recommended. A local tax consultant can help ensure your tax filings are accurate, comply with Vietnam’s regulations, and meet critical deadlines. They can also assist in identifying tax incentives, minimizing liabilities, and avoiding penalties for non-compliance, which can save your business time and resources in the long run.What are the tax incentives available for foreign investors in Vietnam?</p>
-      <p>Foreign investors in Vietnam can access various tax incentives, including CIT exemptions for up to 4 years and preferential rates of 10% for sectors like healthcare, education, and high-tech. They may also qualify for import duty exemptions, land rent reductions, and sector-specific incentives for areas like renewable energy and agriculture. Additionally, projects in economic zones or disadvantaged regions benefit from enhanced tax holidays and favorable rates.Does Vietnam have double taxation agreements (DTAs)?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Start a Wholesale and Retail Business in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>While hiring a tax agent is not mandatory, it is highly recommended. A local tax consultant can help ensure your tax filings are accurate, comply with Vietnam’s regulations, and meet critical deadlines. They can also assist in identifying tax incentives, minimizing liabilities, and avoiding penalties for non-compliance, which can save your business time and resources in the long run.</p>
+      <p><strong>What are the tax incentives available for foreign investors in Vietnam?</strong></p>
+      <p>Foreign investors in Vietnam can access various tax incentives, including CIT exemptions for up to 4 years and preferential rates of 10% for sectors like healthcare, education, and high-tech. They may also qualify for import duty exemptions, land rent reductions, and sector-specific incentives for areas like renewable energy and agriculture. Additionally, projects in economic zones or disadvantaged regions benefit from enhanced tax holidays and favorable rates.</p>
+      <p><strong>Does Vietnam have double taxation agreements (DTAs)?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`,
@@ -8973,8 +8537,7 @@ module.exports = {
       <p>In order to stay fully compliant with Vietnam’s labor laws, you need to ensure that your payroll structure includes all the mandated requirements, such as:</p>
       <h3>A. Regional Minimum Wage in Vietnam</h3>
       <p>The minimum wage in Vietnam is divided into four regions based on the geographic and economic conditions of the area. As an employer, you are required to pay your employees the applicable minimum wage based on their work location as follows:</p>
-      <p>RegionMonthly Minimum Wage (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Monthly Minimum Wage (VND)</th></tr>">
         <tr><td>Region I</td><td>VND 4,960,000</td></tr>
       </table>
       <table class="spec-table">
@@ -8989,8 +8552,7 @@ module.exports = {
       <p>Keep in mind that you should make adjustments to your employees’ wages accordingly, especially if you are hiring for jobs that require vocational skills or are set in hazardous conditions.</p>
       <h3>B. Vietnamese Statutory Contributions</h3>
       <p>Contributions are calculated based on your employee's salary. Social Insurance, Health Insurance, and Trade Union contributions are capped at 20 times the base salary, while Unemployment Insurance is capped at 20 times the regional minimum wage.</p>
-      <p>Insurance TypeEmployer ContributionEmployee Contribution</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Insurance Type</th><th>Employer Contribution</th><th>Employee Contribution</th></tr>">
         <tr><td>Social Insurance</td><td>17.5%</td><td>8%</td></tr>
       </table>
       <table class="spec-table">
@@ -9010,8 +8572,7 @@ module.exports = {
       <h3>C. Personal Income Tax (PIT)</h3>
       <p>The Personal Income Tax (PIT) in Vietnam follows a progressive tax system for its tax residents. This means that the more your employee earns, the higher the tax rate they’ll fall under. As the employer, you are responsible for calculating, withholding, and filing PIT on behalf of your employees each month.</p>
       <p>Here’s a breakdown of the rates:</p>
-      <p>Monthly Taxable Income (VND)Tax Rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Taxable Income (VND)</th><th>Tax Rate</th></tr>">
         <tr><td>Up to 5,000,000</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -9088,18 +8649,14 @@ module.exports = {
       <h2>FAQs on Payroll in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>What is a Trade Union, and is contribution mandatory?</p>
-      <p>A Trade Union is a voluntary socio-political organization in Vietnam that protects workers’ rights. Employee membership and contributions are voluntary, but employer contributions are mandatory. The employer must contribute 2% of the total wage fund (payroll) to the Trade Union Fund.What identification is used for tax filings?</p>
-      <p>For payroll and Personal Income Tax (PIT) filings, employees use Personal Identification Numbers (PINS) instead of traditional Tax Identification Numbers (TINs).Do part-time employees have to pay social insurance?</p>
-      <p>Part-time employees must pay social insurance only if their labor contract meets the threshold for mandatory insurance participation (e.g., contracts 1 month or longer, certain minimum working hours).What documents are needed to process payroll?</p>
-      <p>The documents required usually include the employment contract, employee identification, work permit (if foreign), bank account details, and any allowances or bonus agreements based on their employment contract.Can employers provide non-cash benefits?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>The Essential Guide To Payroll Management in Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Import to Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>A Trade Union is a voluntary socio-political organization in Vietnam that protects workers’ rights. Employee membership and contributions are voluntary, but employer contributions are mandatory.</p>
+      <p><strong>The employer must contribute 2% of the total wage fund (payroll) to the Trade Union Fund. What identification is used for tax filings?</strong></p>
+      <p>For payroll and Personal Income Tax (PIT) filings, employees use Personal Identification Numbers (PINS) instead of traditional Tax Identification Numbers (TINs).</p>
+      <p><strong>Do part-time employees have to pay social insurance?</strong></p>
+      <p>Part-time employees must pay social insurance only if their labor contract meets the threshold for mandatory insurance participation (e.g., contracts 1 month or longer, certain minimum working hours).</p>
+      <p><strong>What documents are needed to process payroll?</strong></p>
+      <p>The documents required usually include the employment contract, employee identification, work permit (if foreign), bank account details, and any allowances or bonus agreements based on their employment contract.</p>
+      <p><strong>Can employers provide non-cash benefits?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
     </div></div></section>`

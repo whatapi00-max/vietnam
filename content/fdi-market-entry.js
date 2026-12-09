@@ -210,7 +210,7 @@ module.exports = [
   h1: `Is Hanoi or HCMC a better business location in Vietnam?`,
   lead: `Find more information in our previous article about business opportunities in Da Nang.`,
   body: `
-      <p>Grace PatelUpdated January 13, 2021</p>
+      <p></p>
       <h2>Where and why to set up business in Vietnam?</h2>
       <ul>
         <li>Ease of access on infrastructure</li>
@@ -220,8 +220,7 @@ module.exports = [
         <li>Average monthly wages in the area</li>
         <li>High-speed internet availability</li>
       </ul>
-      <p>CityPopulation in 2017GDP per capita US$</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>City</th><th>Population in 2017GDP per capita US$</th></tr>">
         <tr><td>Ho Chi Minh City</td><td>8,426,100</td><td>5,428 (2016)</td></tr>
       </table>
       <table class="spec-table">
@@ -283,8 +282,7 @@ module.exports = [
         <li>Banking</li>
         <li>Pharmacy</li>
       </ul>
-      <p>PositionSalary range in Hanoi US$Salary range in Ho Chi Minh City US$</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Position</th><th>Salary range in Hanoi US$Salary range in Ho Chi Minh City US$</th></tr>">
         <tr><td>Head of Marketing / Marketing Director (Consumer Goods - Sales & Marketing)</td><td>5000 - 12000</td><td>5000 - 12000</td></tr>
       </table>
       <table class="spec-table">
@@ -302,15 +300,7 @@ module.exports = [
       <h3>Living costs</h3>
       <h2>Doing business in more than one region in Vietnam</h2>
       <p>registering a branch in Vietnam</p>
-      <p>hereShare thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Choosing a Business Location in Vietnam: Districts of Ho Chi Minh Explained</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Here&#x27;s why expats leaving Vietnam should consider a temporary move to Bali</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>here</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -327,7 +317,7 @@ module.exports = [
   h1: `Guide to Buying Property in Vietnam As a Foreigner`,
   lead: `Vietnam&#x27;s property ownership rules for foreigners were significantly updated under the 2023 Housing Law and 2024 Land Law.`,
   body: `
-      <p>Vietnam&#x27;s property ownership rules for foreigners were significantly updated under the 2023 Housing Law and 2024 Land Law. A practical guide to what foreigners can buy, the ownership caps, and the expanded rights for overseas Vietnamese.Sohaib ArshadHead of MarketingMay 27, 2026Updated June 28, 2026</p>
+      <p>Vietnam&#x27;s property ownership rules for foreigners were significantly updated under the 2023 Housing Law and 2024 Land Law. A practical guide to what foreigners can buy, the ownership caps, and the expanded rights for overseas Vietnamese.</p>
       <p>A foreigner buying an apartment in Ho Chi Minh City and the Vietnamese citizen buying the unit next door are not acquiring the same thing, even when the paperwork looks identical. Vietnam treats all land as collectively owned, so a foreign buyer holds a 50-year leasehold on housing inside approved projects rather than the indefinite land use rights a local enjoys.</p>
       <p>The 2023 Housing Law and 2024 Land Law reshaped how this works in practice. They confirmed what foreigners can buy and where, kept the caps that limit how much of any development can go to foreign owners, and significantly expanded the rights of overseas Vietnamese who hold a Vietnamese passport.</p>
       <h2>How Land Ownership Works in Vietnam</h2>
@@ -355,8 +345,7 @@ module.exports = [
       <p>The caps apply to the development or area, not to individual buyers. A foreign individual can own multiple properties within their allocation, subject to the lease term and renewal rules.</p>
       <h2>Owning Property as a Foreigner in Vietnam</h2>
       <p>There are three main routes for foreigners to hold property in Vietnam, each with different rights, durations, and restrictions:</p>
-      <p>RouteProperty AccessDurationBest For</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Route</th><th>Property Access</th><th>Duration</th><th>Best For</th></tr>">
         <tr><td>Foreign individual buyer</td><td>Apartments and landed houses in foreign-related projects only</td><td>50 years, with one 50-year renewal</td><td>Personal residence, long-term investment</td></tr>
       </table>
       <table class="spec-table">
@@ -427,21 +416,17 @@ module.exports = [
       <p>For investors building or developing in Vietnam, we cover the company setup, land lease negotiations with State or industrial park authorities, and the Real Estate Business Law licensing required for property development activities.</p>
       <h2>Frequently asked questions</h2>
       <p>Can foreigners own land in Vietnam?</p>
-      <p>Under the Land Law 2024, foreigners cannot hold land use rights directly. What foreigners can own is housing (apartments and certain landed houses) within approved foreign-related projects, on a 50-year leasehold basis. The underlying land remains with the Vietnamese State.How long can foreigners own property in Vietnam?</p>
-      <p>The standard ownership term for foreign individuals is 50 years, with one renewal of up to 50 additional years permitted under the Housing Law 2023. Total maximum ownership is 100 years through the initial term plus one extension. Foreign-invested companies hold property for the duration of their investment certificate.What&#x27;s a foreign-related project?</p>
-      <p>A foreign-related project is a commercial residential development specifically approved by the relevant provincial People&#x27;s Committee for sale to foreign buyers. Not all commercial projects qualify. The Ministry of Defense and Ministry of Public Security identify areas restricted for national security or defense reasons; provincial People&#x27;s Committees then determine which projects in non-restricted areas can sell to foreigners.Can I buy property in Vietnam through a Vietnamese friend or family member?</p>
-      <p>This is a nominee arrangement, and it doesn&#x27;t work legally. The registered owner is the legal owner under Vietnamese law, and any side agreement between you and the Vietnamese registered owner is not enforceable against the property. If the Vietnamese individual dies, sells, or simply changes their mind, you have no claim on the property itself.Can I rent out the property I buy in Vietnam?</p>
+      <p>Under the Land Law 2024, foreigners cannot hold land use rights directly. What foreigners can own is housing (apartments and certain landed houses) within approved foreign-related projects, on a 50-year leasehold basis.</p>
+      <p><strong>The underlying land remains with the Vietnamese State. How long can foreigners own property in Vietnam?</strong></p>
+      <p>The standard ownership term for foreign individuals is 50 years, with one renewal of up to 50 additional years permitted under the Housing Law 2023. Total maximum ownership is 100 years through the initial term plus one extension.</p>
+      <p><strong>Foreign-invested companies hold property for the duration of their investment certificate. What&#x27;s a foreign-related project?</strong></p>
+      <p>A foreign-related project is a commercial residential development specifically approved by the relevant provincial People&#x27;s Committee for sale to foreign buyers. Not all commercial projects qualify. The Ministry of Defense and Ministry of Public Security identify areas restricted for national security or defense reasons; provincial People&#x27;s Committees then determine which projects in non-restricted areas can sell to foreigners.</p>
+      <p><strong>Can I buy property in Vietnam through a Vietnamese friend or family member?</strong></p>
+      <p>This is a nominee arrangement, and it doesn&#x27;t work legally. The registered owner is the legal owner under Vietnamese law, and any side agreement between you and the Vietnamese registered owner is not enforceable against the property.</p>
+      <p><strong>If the Vietnamese individual dies, sells, or simply changes their mind, you have no claim on the property itself. Can I rent out the property I buy in Vietnam?</strong></p>
       <p>Foreign owners of residential property in Vietnam can rent it out, subject to declaring rental income and paying applicable taxes. There are no special permissions required for foreign individuals to lease residential property to tenants.</p>
-      <p>If you plan to operate the property as a business (short-term rentals, hospitality), you will need to secure additional licenses.Share thisX / TwitterLinkedInLink copiedAbout the authorSohaib ArshadHead of Marketing</p>
-      <p>Sohaib leads marketing at TTH Business. He writes about the regulatory work our country partners handle across our markets, working closely with the local teams to keep the writing grounded in current practice.More from Sohaib→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Start a Business in Vietnam as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Complete Guide to Cosmetic Product Registration in Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>If you plan to operate the property as a business (short-term rentals, hospitality), you will need to secure additional licenses.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -458,7 +443,7 @@ module.exports = [
   h1: `Choosing a Business Location in Vietnam: Districts of Ho Chi Minh Explained`,
   lead: `Get to know the districts of Ho Chi Minh City explained. Make informed choices for your office setup in this economic hub.`,
   body: `
-      <p>Get to know the districts of Ho Chi Minh City explained. Make informed choices for your office setup in this economic hub.Updated July 15, 2025</p>
+      <p>Get to know the districts of Ho Chi Minh City explained. Make informed choices for your office setup in this economic hub.</p>
       <p>Ho Chi Minh City (HCMC), otherwise known as Saigon, is Vietnam’s largest economic hub. In 2022, the city’s GDP reached VND 1,371 trillion (~ USD 59.5 billion), accounting for 22% of Vietnam's total GDP. As the center of trade, economy, and technology, many businesses want to set up an office within its boundaries.</p>
       <p>But before you contact a property agent in Vietnam to rent an office, knowing the specific characteristics of districts in the city can help you align your location with your target market, operational requirements, and desired company image. This guide will help you get to know the most common locations in Ho Chi Minh for starting an office.</p>
       <h2>An Overview of the most common Business Districts in Ho Chi Minh for business expansion</h2>
@@ -510,8 +495,7 @@ module.exports = [
       <h3>Cost of Office Rental in Ho Chi Minh</h3>
       <p>In Ho Chi Minh City, office rental lease terms typically range from 2 to 5 years, with some landlords offering flexibility depending on your needs. The average rental rates vary significantly based on the office grade and location. The overall occupancy rate for office spaces in the city is high, hovering around 88-90%, indicating strong demand for quality office environments.</p>
       <p>Buildings in Vietnam are rated into tiers depending on the quality of the architecture, infrastructure, and management services to maintain the building. Here’s how much it would cost on average to rent an office space in Ho Chi Minh:</p>
-      <p>Type of Office SpaceAverage Cost Per Square Feet Per Month (USD)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Type of Office Space</th><th>Average Cost Per Square Feet Per Month (USD)</th></tr>">
         <tr><td>Grade A</td><td>USD 35-50</td></tr>
       </table>
       <table class="spec-table">
@@ -528,18 +512,12 @@ module.exports = [
       <h2>Frequently asked questions</h2>
       <p>What are key factors to consider when choosing an office location in Vietnam?</p>
       <p>When choosing an office location in Vietnam, accessibility is crucial; selecting a site near public transportation and major roads can enhance convenience for employees and clients alike. Additionally, the surrounding environment plays a significant role in shaping the company&#x27;s image and employee satisfaction, making it important to choose a safe and well-facilitated area that includes amenities like restaurants and healthcare services.</p>
-      <p>Furthermore, evaluating the local talent pool is essential, as proximity to skilled workers can greatly benefit recruitment efforts. The cost of doing business, including rent, utilities, and taxes, must also be factored in to maintain financial viability. Lastly, consider the potential for future growth; selecting a location that allows for expansion can save costs and disruptions associated with relocating as the business scales.What are the advantages of setting up a company in industrial zones?</p>
-      <p>Setting up a company in Vietnam&#x27;s Industrial Zones (IZs) has incentives including tax breaks, reduced land rental fees, and streamlined administrative procedures, which can significantly lower the costs of doing business. The infrastructure and utilities near these zones are typically well-developed, including transportation networks, utilities, and communication services, ensuring efficient operations.Why is it important to check zoning regulations when setting up an office in Vietnam?</p>
-      <p>Checking zoning regulations is crucial when setting up an office in Vietnam because these regulations dictate how the land can be used and what types of businesses are permitted in specific areas. Compliance with zoning laws ensures that the business operates legally and avoids potential fines or shutdowns due to unauthorized activities. Additionally, understanding zoning can help businesses select a location that aligns with their operational needs, such as proximity to suppliers, customers, and necessary infrastructure, ultimately supporting their long-term success and growth in the local market.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Is Hanoi or HCMC a better business location in Vietnam?</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Furthermore, evaluating the local talent pool is essential, as proximity to skilled workers can greatly benefit recruitment efforts. The cost of doing business, including rent, utilities, and taxes, must also be factored in to maintain financial viability. Lastly, consider the potential for future growth; selecting a location that allows for expansion can save costs and disruptions associated with relocating as the business scales.</p>
+      <p><strong>What are the advantages of setting up a company in industrial zones?</strong></p>
+      <p>Setting up a company in Vietnam&#x27;s Industrial Zones (IZs) has incentives including tax breaks, reduced land rental fees, and streamlined administrative procedures, which can significantly lower the costs of doing business. The infrastructure and utilities near these zones are typically well-developed, including transportation networks, utilities, and communication services, ensuring efficient operations.</p>
+      <p><strong>Why is it important to check zoning regulations when setting up an office in Vietnam?</strong></p>
+      <p>Checking zoning regulations is crucial when setting up an office in Vietnam because these regulations dictate how the land can be used and what types of businesses are permitted in specific areas. Compliance with zoning laws ensures that the business operates legally and avoids potential fines or shutdowns due to unauthorized activities. Additionally, understanding zoning can help businesses select a location that aligns with their operational needs, such as proximity to suppliers, customers, and necessary infrastructure, ultimately supporting their long-term success and growth in the local market.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -556,7 +534,7 @@ module.exports = [
   h1: `Invest in Vietnam: The Dos and Don&#x27;ts for Foreign Investors`,
   lead: `Learn about the common mistakes to avoid when setting up a new company in Vietnam as a foreign investor and ensure successful incorporation.`,
   body: `
-      <p>Learn about the common mistakes to avoid when setting up a new company in Vietnam as a foreign investor and ensure successful incorporation.Sarah Paul</p>
+      <p>Learn about the common mistakes to avoid when setting up a new company in Vietnam as a foreign investor and ensure successful incorporation.</p>
       <p>Foreign investment in Vietnam has been on the rise in recent years, with many foreign businesses looking to tap into the country’s growing economy and favorable investment climate. However, investing in Vietnam can be challenging, and foreign investors must navigate a complex regulatory environment, cultural differences, and other potential pitfalls.</p>
       <p>This article highlights common mistakes foreign investors make when expanding to Vietnam. We'll share practical 'dos and don'ts' to help you avoid pitfalls and ensure your venture is set up for success.</p>
       <h2>1. Not Understanding the Legal Landscape</h2>
@@ -616,18 +594,13 @@ module.exports = [
       <p>Looking to expand your business in Vietnam while avoiding common regulatory pitfalls? Fill out the form below to get expert guidance on your business setup.</p>
       <h2>Frequently asked questions</h2>
       <p>What are the popular industries for foreign investment in Vietnam?</p>
-      <p>Popular sectors for foreign investment in Vietnam include manufacturing, technology, renewable energy, real estate, e-commerce, and tourism.Can I own land in Vietnam as a foreign investor?</p>
-      <p>Foreigners cannot own land outright but can lease land from the government or private entities for up to 50 years, with possible extensions.Do I need special permits to operate in Vietnam?</p>
-      <p>Certain industries, such as finance, education, and healthcare, require additional licenses beyond company registration.Can I hire foreign employees for my business in Vietnam?</p>
-      <p>Yes, but foreign employees need work permits, and companies must prioritize hiring Vietnamese workers unless specialized skills are required.Share thisX / TwitterLinkedInLink copiedAbout the authorSarah PaulContent WriterMore from Sarah→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>A Guide to Employee Termination in Vietnam</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>Popular sectors for foreign investment in Vietnam include manufacturing, technology, renewable energy, real estate, e-commerce, and tourism.</p>
+      <p><strong>Can I own land in Vietnam as a foreign investor?</strong></p>
+      <p>Foreigners cannot own land outright but can lease land from the government or private entities for up to 50 years, with possible extensions.</p>
+      <p><strong>Do I need special permits to operate in Vietnam?</strong></p>
+      <p>Certain industries, such as finance, education, and healthcare, require additional licenses beyond company registration.</p>
+      <p><strong>Can I hire foreign employees for my business in Vietnam?</strong></p>
+      <p>Yes, but foreign employees need work permits, and companies must prioritize hiring Vietnamese workers unless specialized skills are required.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -644,7 +617,7 @@ module.exports = [
   h1: `Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process`,
   lead: `Foreign investors can own 100 percent of a solar or wind generation company in Vietnam, but not the grid that carries the power.`,
   body: `
-      <p>Foreign investors can own 100 percent of a solar or wind generation company in Vietnam, but not the grid that carries the power. Decree 243/2026 reopened the direct power purchase rules in June 2026, removing the tariff cap and the buyer eligibility thresholds. Here is where foreign ownership stops and starts.Sohaib ArshadHead of MarketingAugust 4, 2026</p>
+      <p>Foreign investors can own 100 percent of a solar or wind generation company in Vietnam, but not the grid that carries the power. Decree 243/2026 reopened the direct power purchase rules in June 2026, removing the tariff cap and the buyer eligibility thresholds. Here is where foreign ownership stops and starts.</p>
       <p>Vietnam is planning for a steep rise in electricity demand through 2030, and the revised Power Development Plan 8 raised the national solar and wind targets to match. Meanwhile, the exporters, manufacturers, and data centre operators already based in the country are under growing pressure to buy clean power.</p>
       <p>If you are a foreign investors looking to build for that demand, you can setup a fully foreign owned company in Vietnam.</p>
       <h2>Foreign ownership rules in Vietnam's power sector</h2>
@@ -655,8 +628,7 @@ module.exports = [
       <p>In practice, the split runs through the business classification codes you register.</p>
       <p>Electric power generation is VSIC 3511 and carries no foreign ownership restriction. Electricity transmission and distribution is VSIC 3512, and it stays with EVN.</p>
       <p>If you register the wrong code, or write an overly broad activity description, it can stall your business setup.</p>
-      <p>ActivityVSIC codeForeign ownershipWho you sell to</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Activity</th><th>VSIC code</th><th>Foreign ownership</th><th>Who you sell to</th></tr>">
         <tr><td>Solar or wind power generation</td><td>3511</td><td>100%</td><td>EVN, or a large buyer under a DPPA</td></tr>
       </table>
       <table class="spec-table">
@@ -670,7 +642,7 @@ module.exports = [
       </table>
       <p>One change to note if you are structuring now. The Law on Investment 143/2025/QH15 took effect on 1 March 2026, along with Decree 96/2026, which revised the list of conditional business lines. Certificates issued before that date remain valid on their existing terms, but any material amendment, such as adding a business line or restructuring ownership, is assessed under the new regime. If your project company was registered earlier and you are about to expand it, review the registration before you file anything.</p>
       <h2>Selling your electricity: the DPPA mechanism</h2>
-      <p>The Electricity Law 2024 took effect on 1 February 2025 and introduced direct power purchase agreements. Under a DPPA, a renewable generator sells its electricity to a large corporate buyer instead of selling everything to EVN. This is what allows a factory or a data centre to contract clean power from a specific project.Note</p>
+      <p>The Electricity Law 2024 took effect on 1 February 2025 and introduced direct power purchase agreements. Under a DPPA, a renewable generator sells its electricity to a large corporate buyer instead of selling everything to EVN. This is what allows a factory or a data centre to contract clean power from a specific project. Note</p>
       <p>The detailed rules sit in Decree 57/2025/ND-CP, issued in March 2025, which replaced Decree 80/2024 after only eight months. Decree 243/2026/ND-CP then amended it on 26 June 2026, with immediate effect.</p>
       <p>There are two ways to structure the arrangement:</p>
       <ul>
@@ -711,20 +683,16 @@ module.exports = [
       <p>If you are on the buying side and want to contract renewable power rather than build it, we can structure that arrangement too. Contact our Vietnam team to talk through your project.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign investor own 100 percent of a solar or wind company in Vietnam?</p>
-      <p>Electric power generation is open to full foreign ownership, so a foreign investor can hold the project company outright. Electricity transmission and distribution remain with the state utility and are not open to foreign ownership.What is a DPPA in Vietnam?</p>
-      <p>A direct power purchase agreement lets a renewable generator sell electricity to a large corporate buyer instead of only to EVN. There are two models: a physical DPPA over a private connection line, and a virtual DPPA through the national grid with EVN settling the difference.Who can buy power under a DPPA now?</p>
-      <p>Decree 243/2026 removed the previous consumption and voltage thresholds for buyers, and added data centres, EV charging operators, and electricity retailers in industrial parks and clusters as eligible participants.How much rooftop solar surplus can I sell to the grid?</p>
-      <p>Up to 50% of actual output, raised from 20% in June 2026. Until the end of 2030, the parties can agree a higher share if the local grid can take the power safely, and areas not connected to the national grid have no limit.Can a foreign company buy renewable power rather than generate it?</p>
-      <p>Yes, and it became easier in June 2026. Decree 243/2026 removed the consumption and voltage thresholds for buyers and named data centers and EV charging stations as eligible participants. Energy-intensive foreign investors can now contract clean power directly through the DPPA mechanism, though the arrangement still needs to be structured correctly to qualify.Share thisX / TwitterLinkedInLink copiedAbout the authorSohaib ArshadHead of Marketing</p>
-      <p>Sohaib leads marketing at TTH Business. He writes about the regulatory work our country partners handle across our markets, working closely with the local teams to keep the writing grounded in current practice.More from Sohaib→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to work in Vietnam as a foreigner: The comprehensive guide</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>Electric power generation is open to full foreign ownership, so a foreign investor can hold the project company outright.</p>
+      <p><strong>Electricity transmission and distribution remain with the state utility and are not open to foreign ownership. What is a DPPA in Vietnam?</strong></p>
+      <p>A direct power purchase agreement lets a renewable generator sell electricity to a large corporate buyer instead of only to EVN. There are two models: a physical DPPA over a private connection line, and a virtual DPPA through the national grid with EVN settling the difference.</p>
+      <p><strong>Who can buy power under a DPPA now?</strong></p>
+      <p>Decree 243/2026 removed the previous consumption and voltage thresholds for buyers, and added data centres, EV charging operators, and electricity retailers in industrial parks and clusters as eligible participants.</p>
+      <p><strong>How much rooftop solar surplus can I sell to the grid?</strong></p>
+      <p>Up to 50% of actual output, raised from 20% in June 2026. Until the end of 2030, the parties can agree a higher share if the local grid can take the power safely, and areas not connected to the national grid have no limit.</p>
+      <p><strong>Can a foreign company buy renewable power rather than generate it?</strong></p>
+      <p>Yes, and it became easier in June 2026. Decree 243/2026 removed the consumption and voltage thresholds for buyers and named data centers and EV charging stations as eligible participants. Energy-intensive foreign investors can now contract clean power directly through the DPPA mechanism, though the arrangement still needs to be structured correctly to qualify.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -741,7 +709,7 @@ module.exports = [
   h1: `Starting a Business in Vietnam’s Special Economic Zones`,
   lead: `From key requirements to essential considerations, discover all you need to know to establish and legally operate a foreign-run company in one of Vietnam&#x27;s Special Economic Zones.`,
   body: `
-      <p>From key requirements to essential considerations, discover all you need to know to establish and legally operate a foreign-run company in one of Vietnam&#x27;s Special Economic Zones.Amira Jeffrey</p>
+      <p>From key requirements to essential considerations, discover all you need to know to establish and legally operate a foreign-run company in one of Vietnam&#x27;s Special Economic Zones.</p>
       <p>Vietnam’s Special Economic Zones (SEZs) offer significant advantages for foreign investors, particularly in the manufacturing and import sectors. This guide will explain what are Special Economic Zones in Vietnam, their key locations, and the process of setting up operations within these zones as a foreign investor.</p>
       <h2>Overview of Vietnam’s Special Economic Zones</h2>
       <h3>What are Special Economic Zones in Vietnam?</h3>
@@ -756,7 +724,7 @@ module.exports = [
       <p>3. Export Processing Zones (EPZs): Specialized industrial zones dedicated to manufacturing products for export, offering additional tax incentives and customs benefits.</p>
       <h3>Benefits of Operating Your Company in a Special Economic Zone</h3>
       <p>Operating in an SEZ offers unique advantages tailored for foreign investors, but it also comes with its own set of challenges. The following is a comparison between advantages of operating your business in one of Vietnam’s special economic zones and common challenges foreign businesses tend to face:</p>
-      <p>Aspects of SEZs in VietnamBenefitsCommon Challenges</p>
+      <p>Aspects of SEZs in Vietnam | Benefits | Common Challenges</p>
       <p> Market Entry | - Simplified administration process and customs procedures.</p>
       <ul>
         <li>Offers one-stop shops for licensing.</li>
@@ -774,7 +742,7 @@ module.exports = [
         <li>Situated near major ports, airports, and transport networks.</li>
         <li>Some SEZs come pre-equipped with world-class facilities and equipment, which can be appealing to large-scale or high-tech manufacturers. | - Not all SEZs in Vietnam are equally developed.</li>
         <li>Quality and types of infrastructure available also vary between zones.</li>
-        <li>Limited land availability in prime locations.Higher costs for better-located zones. |</li>
+        <li>Limited land availability in prime locations. Higher costs for better-located zones. |</li>
       </ul>
       <table class="spec-table">
         <tr><td>Skilled Labor</td><td>- Access to a young, skilled labor pool with opportunities to partner with local top universities especially in priority industries.</td><td>- Shortage of highly specialized skills, particularly in competitive industries and more remotely located SEzs.</td></tr>
@@ -839,16 +807,8 @@ module.exports = [
         <li>Taxes and Logistical Support: Optimizing your business operations for tax compliance while providing tailored solutions for import or export activities.</li>
       </ul>
       <p>Partnering with TTH Business gives you access to a suite of end-to-end corporate services led by professionals who are well-versed with Vietnamese regulations. Our team will ensure ongoing compliance for your company in Vietnam, and can offer logistical support for importing goods to the country through our Importer of Record service.</p>
-      <p>Ready to set up a company in one of Vietnam’s special economic zones? Reach out via the form below and we’ll connect you with one of our local experts!Share thisX / TwitterLinkedInLink copiedAbout the authorAmira JeffreyContent Writer</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Guide to Starting A Marketing Agency in Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Vietnam&#x27;s E-visa is now valid for 90 days - List of Eligible countries</h3>
-      <p>Marlissa Dessy→Local team in Vietnam</p>
+      <p>Ready to set up a company in one of Vietnam’s special economic zones? Reach out via the form below and we’ll connect you with one of our local experts!</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -865,7 +825,7 @@ module.exports = [
   h1: `14 Insider Tips for Making the Most Out of Living and Doing Business in Vietnam`,
   lead: `There are many articles that share advice for living and doing business in Vietnam. However, other people’s experiences often tend to be better teachers.`,
   body: `
-      <p>There are many articles that share advice for living and doing business in Vietnam. However, other people’s experiences often tend to be better teachers.Grace PatelUpdated June 20, 2026</p>
+      <p>There are many articles that share advice for living and doing business in Vietnam. However, other people’s experiences often tend to be better teachers.</p>
       <p>How many of us have ever thought “I wish I had known</p>
       <p>that</p>
       <p> before moving to Vietnam or starting a business here”? We have written many articles that share advice for living and doing business in Vietnam (for example,</p>
@@ -971,15 +931,7 @@ module.exports = [
       <p> or leave your details in the form below. TTH Business can be your partner in Vietnam, help you arrange</p>
       <p>business meetings</p>
       <p> or connect you with the necessary contacts.</p>
-      <p>Cover photo by Priscilla Du Preez on UnsplashShare thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Living in Da Nang as a Digital Nomad: A Guide for Foreigners</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>5 Ways to Take Money Out of Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Cover photo by Priscilla Du Preez on Unsplash</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -996,7 +948,7 @@ module.exports = [
   h1: `Vietnam Business Culture: Conducting Business in Vietnam Successfully`,
   lead: `Always keep in mind - show respect and genuine interest while staying humble.`,
   body: `
-      <p>Grace PatelUpdated June 22, 2026</p>
+      <p></p>
       <h2>Understanding business culture in Vietnam</h2>
       <h3>How to build trust in Vietnam</h3>
       <p>Always keep in mind - show respect and genuine interest while staying humble.</p>
@@ -1021,15 +973,7 @@ module.exports = [
       <h3>Table manners</h3>
       <p>In fact, what keeps you in the safe zone is making as little noise as possible with bowls, chopsticks and food.</p>
       <h3>Body language</h3>
-      <p>company registration pageShare thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Successfully Launch a Franchise in Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Why Manufacturers are Moving from China to Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>company registration page</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1096,7 +1040,7 @@ module.exports = [
       <h2>How to Buy a Condo in Vietnam</h2>
       <h3>Setting up a Legal Entity in Vietnam</h3>
       <p>The most common way to buy a condo in Vietnam is to set up a legal entity in the country. You can establish a foreign-owned Limited Liability Company or a Joint Venture with a Vietnamese partner:</p>
-      <p>Legal StructureDetailsRequirements</p>
+      <p>Legal Structure | Details | Requirements</p>
       <p> Foreign-owned LLC | - 100% foreign ownership in most sectors.</p>
       <ul>
         <li>Can acquire leasehold rights for up to 50 years with the possibility of renewal. If you’re a sole owner, you have complete authority over your company’s operations and decisions regarding property management.  | - Investment Registration Certificate (IRC)</li>
@@ -1140,20 +1084,14 @@ module.exports = [
       <p>Whether it's for your accommodation or business, buying a condo in Vietnam requires intricate knowledge of the legal landscape. Fill out the form below and get ready to buy your dream home!</p>
       <h2>Frequently asked questions</h2>
       <p>Can I buy a condo in Vietnam with cash?</p>
-      <p>You can buy a condo in Vietnam with cash. Foreigners have the option to make cash payments directly into the seller&#x27;s bank account or deposit the funds into their own Vietnamese bank account before transferring them to the seller. However, it&#x27;s important to note that if you bring more than $5,000 in cash into Vietnam, you must declare it upon entry to comply with local regulations.What happens if I want to sell my condo later?</p>
+      <p>You can buy a condo in Vietnam with cash. Foreigners have the option to make cash payments directly into the seller&#x27;s bank account or deposit the funds into their own Vietnamese bank account before transferring them to the seller. However, it&#x27;s important to note that if you bring more than $5,000 in cash into Vietnam, you must declare it upon entry to comply with local regulations.</p>
+      <p><strong>What happens if I want to sell my condo later?</strong></p>
       <p>If you decide to sell your condo in Vietnam while still under a leasehold, you need to make sure you have all the necessary documentation. This involves proof of ownership or “pink book” or a Sales and Purchase agreement, along with your valid passport. You also need to obtain a tax code from the local tax office to execute the property transfer legally.</p>
-      <p>After negotiating new terms, the ownership transfer must be conducted at a local notary office, where the transaction is officially recorded. After notarization, it&#x27;s essential to submit the transfer confirmation to the property developer for their records. Keep in mind that selling property in Vietnam as a foreigner may involve certain taxes, including a personal income tax on the sale price and potential notary fees.Can I rent out my condo as a foreigner?</p>
+      <p>After negotiating new terms, the ownership transfer must be conducted at a local notary office, where the transaction is officially recorded. After notarization, it&#x27;s essential to submit the transfer confirmation to the property developer for their records. Keep in mind that selling property in Vietnam as a foreigner may involve certain taxes, including a personal income tax on the sale price and potential notary fees.</p>
+      <p><strong>Can I rent out my condo as a foreigner?</strong></p>
       <p>As a foreigner, you can rent out your condo in Vietnam. It is important to notify the relevant local authorities about the rental agreement and to pay any applicable taxes on the rental income.</p>
-      <p>When renting out your condo, it&#x27;s advisable to draft a clear lease agreement that outlines the terms of the rental, including duration, payment schedules, and maintenance responsibilities. While notarization of the lease contract is no longer mandatory, both parties must register the rental agreement with local authorities within 24 hours of signing.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Living in Da Nang as a Digital Nomad: A Guide for Foreigners</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Vietnam Salary Guide and Average Salary Insights for Employers</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>When renting out your condo, it&#x27;s advisable to draft a clear lease agreement that outlines the terms of the rental, including duration, payment schedules, and maintenance responsibilities. While notarization of the lease contract is no longer mandatory, both parties must register the rental agreement with local authorities within 24 hours of signing.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1180,8 +1118,7 @@ module.exports = [
       </ul>
       <h3>Pillar 1: Real Estate Business (Developers and Traders)</h3>
       <p>For companies that deploy capital directly into physical property, your equity level dictates your legal scope. The law uses a 50% ownership threshold to determine your legal categorization:</p>
-      <p>Ownership structureTreatment under the lawScope of activities</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Ownership structure</th><th>Treatment under the law</th><th>Scope of activities</th></tr>">
         <tr><td>Foreign ownership of 50% or less</td><td>Treated as a domestic company</td><td>Full scope, including buying existing properties for resale, land subdivision, and secondary trading</td></tr>
       </table>
       <table class="spec-table">
@@ -1191,8 +1128,7 @@ module.exports = [
       <p>The 50% threshold replaced a previous rule that treated any company with even 1% foreign capital as foreign-invested. This reform opened the market considerably for joint ventures with Vietnamese partners.</p>
       <h3>Pillar 2: Real Estate Service (Brokerages, PMCs, and Consultancies)</h3>
       <p>For service businesses, foreign ownership is completely unrestricted. You can hold 100% of a real estate service company across four activities the law recognizes:</p>
-      <p>Service activityWhat it covers</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Service activity</th><th>What it covers</th></tr>">
         <tr><td>Real estate brokerage</td><td>Connecting buyers, sellers, lessors, and lessees, and representing parties in transactions</td></tr>
       </table>
       <table class="spec-table">
@@ -1207,8 +1143,7 @@ module.exports = [
       <p>This sector, however, faces strict regulatory licensing under the current Law on Real Estate Business, which completely abolished independent, freelance brokers. All brokers must hold state-certified practising licenses and operate within a registered agency.</p>
       <h2>The Legal Framework Behind Real Estate Business in Vietnam</h2>
       <p>Three laws govern the real estate sector together. They came into effect on August 1, 2024, after the government brought their effective dates forward from January 1, 2025.</p>
-      <p>LawNumberFunction</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Law</th><th>Number</th><th>Function</th></tr>">
         <tr><td>Law on Real Estate Business</td><td>No. 29/2023/QH15</td><td>Defines the scope of activities your company can carry out, from development to leasing</td></tr>
       </table>
       <table class="spec-table">
@@ -1234,8 +1169,7 @@ module.exports = [
       <p>For developers and project transferees, the IRC capital check is the first hurdle. The project-specific rules below apply once your company takes on an actual real estate project.</p>
       <h3>2. Equity Ratios for Project Developers</h3>
       <p>If your company acts as the project owner of a commercial housing development, your owner equity must clear a minimum threshold relative to the project's total investment capital:</p>
-      <p>Project sizeMinimum owner equity</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Project size</th><th>Minimum owner equity</th></tr>">
         <tr><td>Under 20 hectares of land</td><td>20% of total investment capital</td></tr>
       </table>
       <table class="spec-table">
@@ -1251,8 +1185,7 @@ module.exports = [
       <p>This caps how heavily you can leverage a single project. Authorities check your financial capacity at the licensing stage, so prepare evidence of equity and debt position early in your planning.</p>
       <h3>4. Buyer Installment Limits for Primary-Market Sellers</h3>
       <p>The law caps how much money you can collect from buyers at each stage of a primary-market sale. The structure protects buyers from overpaying before a developer hands over the property.</p>
-      <p>StageMaximum you can collect</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Stage</th><th>Maximum you can collect</th></tr>">
         <tr><td>Deposit, after the property is certified eligible for business</td><td>5% of the sale or lease-purchase price</td></tr>
       </table>
       <table class="spec-table">
@@ -1382,21 +1315,16 @@ module.exports = [
       <p>Whether you are a developer, a service business, or a private investor, our support starts with mapping the right entry structure and getting your company incorporated. Once that is in place, we can also handle your licensing, financial documentation, and ongoing compliance.</p>
       <p>Get in touch with our local consultants to learn more about how we can support you in Vietnam.</p>
       <h2>Frequently asked questions</h2>
-      <p>1. Can a 100% foreign-owned company do real estate business in Vietnam?</p>
-      <p>A wholly foreign-owned company can conduct real estate business in Vietnam within a defined scope. It can develop projects for sale or lease, receive project transfers, and lease property or serviced land for sublease. It cannot, however, buy existing properties purely for resale, as that activity requires foreign ownership of 50% or less.2. What is the minimum capital for a real estate company under the Law on Real Estate Business?</p>
-      <p>The current law sets no fixed minimum charter capital for real estate companies. Project developers must instead hold equity of at least 20% of total investment capital for projects under 20 hectares, or 15% for larger projects, alongside caps on debt relative to equity.3. Can foreigners own land in Vietnam?</p>
-      <p>Land in Vietnam belongs to the state. Therefore, no foreign individual or company can hold a freehold title. Foreign-invested companies generally access land through leases tied to their investment projects, usually for 50 years, and they can own the buildings constructed on that land.4. Does Resolution 171 apply to foreign-invested developers?</p>
+      <p><strong>1. Can a 100% foreign-owned company do real estate business in Vietnam?</strong></p>
+      <p>A wholly foreign-owned company can conduct real estate business in Vietnam within a defined scope. It can develop projects for sale or lease, receive project transfers, and lease property or serviced land for sublease. It cannot, however, buy existing properties purely for resale, as that activity requires foreign ownership of 50% or less.</p>
+      <p><strong>2. What is the minimum capital for a real estate company under the Law on Real Estate Business?</strong></p>
+      <p>The current law sets no fixed minimum charter capital for real estate companies. Project developers must instead hold equity of at least 20% of total investment capital for projects under 20 hectares, or 15% for larger projects, alongside caps on debt relative to equity.</p>
+      <p><strong>3. Can foreigners own land in Vietnam?</strong></p>
+      <p>Land in Vietnam belongs to the state. Therefore, no foreign individual or company can hold a freehold title. Foreign-invested companies generally access land through leases tied to their investment projects, usually for 50 years, and they can own the buildings constructed on that land.</p>
+      <p><strong>4. Does Resolution 171 apply to foreign-invested developers?</strong></p>
       <p>Resolution 171/2024/QH15 is a pilot scheme that allows commercial housing projects to be developed on non-residential land acquired through voluntary agreements. It took effect on April 1, 2025 and runs for five years.</p>
       <p>Before this scheme, developers could only build commercial housing on land already designated for residential use, which made urban project assembly in cities like Hanoi and Ho Chi Minh City extremely difficult.</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>How to Retire in Vietnam As A Foreign Expat</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1428,8 +1356,7 @@ module.exports = [
       <p>Accommodation establishments recorded nearly 9.8 million guest arrivals during that six-month period, up 22.5% year on year. These figures help explain investor interest, although a consumer business still needs to assess demand in its particular neighborhood and customer segment.</p>
       <h2>Main Business Opportunities in Da Nang</h2>
       <p>The opportunities differ considerably between the urban center, established industrial locations and newly designated investment zones. Start with the customers you plan to serve, then compare the premises, workforce and licenses your operation needs.</p>
-      <p>SectorPotential business activitiesLocation considerations</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Sector</th><th>Potential business activities</th><th>Location considerations</th></tr>">
         <tr><td>Software and technology services</td><td>Software development, engineering teams and business-to-business technology services</td><td>Office locations, recruitment access and connectivity</td></tr>
       </table>
       <table class="spec-table">
@@ -1464,8 +1391,7 @@ module.exports = [
       <p>Its framework comes from Resolution 136/2024/QH15, as amended by Resolution 259/2025/QH15. The newer resolution introduced additional tax incentives, making the zone more than an extension of the ordinary economic zone regime.</p>
       <h3>Corporate income tax and land rent incentives</h3>
       <p>Income from new investment projects in the zone receives different incentives according to the activity:</p>
-      <p>Project categoryPreferential corporate income tax rateTax exemption and reduction</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Project category</th><th>Preferential corporate income tax rate</th><th>Tax exemption and reduction</th></tr>">
         <tr><td>Listed priority activities, including specified technology, research, manufacturing and logistics projects</td><td>10% for 30 years</td><td>Four-year exemption, followed by nine years at a 50% reduction</td></tr>
       </table>
       <table class="spec-table">
@@ -1484,8 +1410,7 @@ module.exports = [
       <p>Joining the center involves a separate membership process. Registering an ordinary company in Da Nang does not itself give the company financial center status or permission to provide regulated financial services.</p>
       <h3>Tax incentives for member projects</h3>
       <p>Resolution 222/2025/QH15 and Decree 324/2025/NĐ-CP provide the following treatment for income from new projects in the center:</p>
-      <p>IncentivePriority sectorsOther sectors</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Incentive</th><th>Priority sectors</th><th>Other sectors</th></tr>">
         <tr><td>Corporate income tax rate</td><td>10% for 30 years</td><td>15% for 15 years</td></tr>
       </table>
       <table class="spec-table">
@@ -1500,8 +1425,7 @@ module.exports = [
       <p>Individuals can also receive an exemption on certain transfers of shares or capital interests in members until the end of 2030. Public-company share transactions and property-linked disposals have separate rules, so this is not a blanket exemption for every investment sale.</p>
       <h2>Other Investment Incentives in Da Nang</h2>
       <p>Outside the free trade zone and financial center, incentives depend on the project’s activity and precise location. An ordinary industrial park is no longer enough on its own to establish location-based corporate income tax eligibility for new projects under the current rules.</p>
-      <p>Project or locationCorporate income tax treatment</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Project or location</th><th>Corporate income tax treatment</th></tr>">
         <tr><td>Business without a preferential rate</td><td>Standard rate of 20%</td></tr>
       </table>
       <table class="spec-table">
@@ -1543,8 +1467,7 @@ module.exports = [
       <p>Check the employee’s role, qualifications and exemption position before preparing the application. Their work visa and residence arrangements also need to match the planned work in Vietnam.</p>
       <h2>Hiring and Labor Costs in Da Nang</h2>
       <p>Central Da Nang falls in wage Region II. From 1 January 2026, the monthly minimum wage there is VND 4,730,000, while other parts of the expanded municipality fall into Regions III and IV.</p>
-      <p>Wage regionCovered locationsMonthly minimum wage</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Wage region</th><th>Covered locations</th><th>Monthly minimum wage</th></tr>">
         <tr><td>Region II</td><td>Listed central wards, including Hai Chau, Thanh Khe, Son Tra and Lien Chieu, plus listed Hoi An, Tam Ky and other areas</td><td>VND 4,730,000</td></tr>
       </table>
       <table class="spec-table">
@@ -1579,19 +1502,14 @@ module.exports = [
       <p>Contact our Vietnam team to discuss your business activity, preferred location and setup plans.</p>
       <h2>Frequently asked questions</h2>
       <p>Can foreigners own 100% of a company in Da Nang?</p>
-      <p>Yes, where the business activity permits full foreign ownership. Some sectors have ownership caps, partnership requirements or other market access conditions, so eligibility depends on the company’s registered activities.Do I need an investment registration certificate before incorporating?</p>
-      <p>Foreign investors can use the company-first route and obtain the investment registration certificate within 12 months. However, the company cannot implement its investment project before completing that procedure, and the free trade zone has a separate formation framework.What tax incentives does the Da Nang Free Trade Zone offer?</p>
+      <p>Yes, where the business activity permits full foreign ownership. Some sectors have ownership caps, partnership requirements or other market access conditions, so eligibility depends on the company’s registered activities.</p>
+      <p><strong>Do I need an investment registration certificate before incorporating?</strong></p>
+      <p>Foreign investors can use the company-first route and obtain the investment registration certificate within 12 months. However, the company cannot implement its investment project before completing that procedure, and the free trade zone has a separate formation framework.</p>
+      <p><strong>What tax incentives does the Da Nang Free Trade Zone offer?</strong></p>
       <p>New projects receive a preferential corporate income tax rate of 10% for either 30 or 15 years, depending on the activity. The framework also provides tax exemptions and reductions, while designated categories of highly qualified workers can receive a personal income tax reduction.</p>
-      <p>Land rent exemptions apply for the lease term, except for housing projects and projects on commercial or service land. The ten-year policy pilot is separate from individual projects’ incentive periods.How much capital do I need to start a company in Da Nang?</p>
-      <p>Most activities do not have a universal statutory minimum, but regulated sectors can impose specific capital requirements. The planned amount must also support the actual business, including premises, equipment, staffing and operating costs.Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>The Rise of Green Investments: Opportunities for Sustainable Investment in Vietnam</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Starting A Marketing Agency in Vietnam</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>Land rent exemptions apply for the lease term, except for housing projects and projects on commercial or service land.</p>
+      <p><strong>The ten-year policy pilot is separate from individual projects’ incentive periods. How much capital do I need to start a company in Da Nang?</strong></p>
+      <p>Most activities do not have a universal statutory minimum, but regulated sectors can impose specific capital requirements. The planned amount must also support the actual business, including premises, equipment, staffing and operating costs.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1682,16 +1600,10 @@ module.exports = [
       <p>Want to set up a sustainable investment in Vietnam? Fill out the form below to get in touch with one of our local experts!</p>
       <h2>Frequently asked questions</h2>
       <p>Can foreign investors fully own a green business in Vietnam?</p>
-      <p>Yes, in many sectors, foreign investors can establish a wholly foreign-owned enterprise (WFOE), but some industries require joint ventures with local partners.Are there special investment zones for green businesses in Vietnam?</p>
-      <p>Investors can follow updates from the Ministry of Planning and Investment (MPI), Vietnam Chamber of Commerce and Industry (VCCI), and industry associations focused on sustainability.How can foreign investors benefit from Vietnam’s free trade agreements (FTAs) for green investments?</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Business Opportunities in Da Nang: Investment and Company Setup</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Understanding Vietnam’s Negative Investment List</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Close a Business in Vietnam: Company Dissolution Guide</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Yes, in many sectors, foreign investors can establish a wholly foreign-owned enterprise (WFOE), but some industries require joint ventures with local partners.</p>
+      <p><strong>Are there special investment zones for green businesses in Vietnam?</strong></p>
+      <p>Investors can follow updates from the Ministry of Planning and Investment (MPI), Vietnam Chamber of Commerce and Industry (VCCI), and industry associations focused on sustainability.</p>
+      <p><strong>How can foreign investors benefit from Vietnam’s free trade agreements (FTAs) for green investments?</strong></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1809,15 +1721,7 @@ module.exports = [
       <p>reasons to invest in Vietnam</p>
       <p> and</p>
       <p>common mistakes to avoid when setting up a company in Vietnam</p>
-      <p>. Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>M&A Deals in Vietnam in 2018</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Foreign Entrepreneurs Guide to Shipping to Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>. </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1904,8 +1808,7 @@ module.exports = [
       <p>The Vietnamese government also allocates about 20% of its annual budget towards education. As such, Vietnam has a young and highly educated workforce.</p>
       <h2>#10 Competitive labor costs</h2>
       <p>Despite yearly increases to minimum wage rates, Vietnam still has one of the lowest labor costs in Southeast Asia’s top emerging markets. In addition to that, minimum wage rates in Vietnam remain less than half of what the wages are in China.</p>
-      <p>CountryMonthly minimum wage</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Country</th><th>Monthly minimum wage</th></tr>">
         <tr><td>China</td><td>USD 363</td></tr>
       </table>
       <table class="spec-table">
@@ -1927,15 +1830,7 @@ module.exports = [
       <h2>#12 Swift government response to COVID-19</h2>
       <p>Thanks to the government’s swift response to COVID-19, Vietnam was able to keep the economy open. Government regulations to contain the virus have kept infection numbers low in Vietnam.</p>
       <p>These measures made it possible for Vietnam’s businesses to reopen by April following a lockdown in March. Being able to bounce back quickly has made Vietnam even more attractive to investors. The government of Vietnam has shown that it has the ability to handle crises. Economic expansion slowed in the second quarter of 2020, but Vietnam was still able to show some slight growth, unlike many other countries.</p>
-      <p>These are just some of the reasons why you should invest in Vietnam. As with all investments, it’s important to assess every aspect of your planned business. With the help of local experts like TTH Business, you can start a business in Vietnam easily. Get in touch with our consultants by filling out the form below or send an email to vietnam@TTH Business.com. Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Invest in Vietnam: The Dos and Don&#x27;ts for Foreign Investors</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>These are just some of the reasons why you should invest in Vietnam. As with all investments, it’s important to assess every aspect of your planned business. With the help of local experts like TTH Business, you can start a business in Vietnam easily. Get in touch with our consultants by filling out the form below or send an email to vietnam@TTH Business.com. </p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,

@@ -349,8 +349,7 @@ module.exports = [
       <p>This article walks through what foreign companies need to know about audited financial statements in Vietnam. We cover who needs an audit, what the statements must include, key filing deadlines, and the penalties for non-compliance.</p>
       <h2>Who Needs an Audit in Vietnam?</h2>
       <p>The audit obligation depends on whether the company has foreign ownership. For foreign companies, it is absolutely necessary to audit financial statements. Domestic companies are still required to audit financial statements, but it depends on the scale.</p>
-      <p>Entity typeAudit required</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Entity type</th><th>Audit required</th></tr>">
         <tr><td>Foreign-invested enterprise (any % of foreign capital)</td><td>Yes, every year, no exceptions</td></tr>
       </table>
       <table class="spec-table">
@@ -371,8 +370,7 @@ module.exports = [
       <p>The General Department of Taxation (GDT) and the Department of Planning and Investment (DPI) share an integrated digital database linked by your enterprise tax code. If your company fails to upload its completed independent audit report, the system flags the company. This triggers penalties and can block subsequent corporate updates, such as amending your business license or adding new business activities.</p>
       <h3>2. Certain Domestic Companies</h3>
       <p>Domestic Vietnamese companies face more relaxed requirements. Under Decree 90/2025/ND-CP, a domestic enterprise only needs a mandatory audit if it meets at least two of the following three criteria:</p>
-      <p>CriteriaThreshold</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Criteria</th><th>Threshold</th></tr>">
         <tr><td>Average number of employees participating in social insurance per year</td><td>More than 200</td></tr>
       </table>
       <table class="spec-table">
@@ -381,7 +379,7 @@ module.exports = [
       <table class="spec-table">
         <tr><td>Total assets</td><td>More than VND 100 billion (~USD 4 million)</td></tr>
       </table>
-      <p>If an enterprise drops below these thresholds for two consecutive years, it is temporarily exempt until the criteria are met again.Foreign-owned businesses do not benefit from these thresholds.</p>
+      <p>If an enterprise drops below these thresholds for two consecutive years, it is temporarily exempt until the criteria are met again. Foreign-owned businesses do not benefit from these thresholds.</p>
       <h2>What Audited Financial Statements in Vietnam Must Include</h2>
       <p>Under Article 29 of the Accounting Law 2015 (Law No. 88/2015/QH13), the annual audited financial statements must contain four key components. These give a complete picture of the company's financial position and performance for the year.</p>
       <ul>
@@ -401,7 +399,7 @@ module.exports = [
       <p>Most foreign-invested enterprises apply Circular 99, since many will exceed the SME thresholds or need the more detailed reporting structure for group consolidation purposes.</p>
       <h3>The Functional Currency Rule</h3>
       <p>The standard reporting currency in Vietnam is the Vietnamese Dong (VND). If your business conducts the majority of its transactions in a foreign currency, such as US Dollars or Euros, the Ministry of Finance allows you to select that foreign currency as your functional accounting currency.</p>
-      <p>However, you must meet strict conditions and obtain formal clearance. Even if you receive approval to maintain your daily ledger in USD, the law still requires you to translate your final annual financial statements into VND before submitting them to the regulatory bodies. This translation must follow the official exchange rate from your primary bank at the end of the reporting period.Note</p>
+      <p>However, you must meet strict conditions and obtain formal clearance. Even if you receive approval to maintain your daily ledger in USD, the law still requires you to translate your final annual financial statements into VND before submitting them to the regulatory bodies. This translation must follow the official exchange rate from your primary bank at the end of the reporting period. Note</p>
       <p>A change in functional currency can only take place at the start of a new fiscal year, and only for a significant business reason. If your company's revenue mix shifts toward or away from VND, review your currency selection before the year-end.</p>
       <h2>How to Prepare Your Audit Documentation: Step-by-Step Process</h2>
       <p>The audit follows a fixed sequence from engagement to final submission. At every stage, there are specific requirements and deadlines that, if missed, create bottlenecks during the January-to-March peak season. Our team in Vietnam coordinates the full cycle, from preparing your books to filing the final reports with all three agencies.</p>
@@ -413,13 +411,12 @@ module.exports = [
       <p>At the end of the process, the audit produces two key outputs:</p>
       <ul>
         <li>The audit opinion: A formal statement on whether the financial statements are free from material misstatements. This opinion is attached to your statements when you file them with the authorities.</li>
-        <li>The management letter: Highlights control weaknesses, compliance risks, and recommended improvements. This is not submitted to the authorities, but it is valuable for identifying operational or tax issues internally.Note</li>
+        <li>The management letter: Highlights control weaknesses, compliance risks, and recommended improvements. This is not submitted to the authorities, but it is valuable for identifying operational or tax issues internally. Note</li>
       </ul>
       <p>Many audit issues come from gaps that accumulate over the year. Running consistent monthly closing routines and conducting an internal review at least 60 days before your fiscal year-end significantly reduces follow-up requests from the auditor.</p>
       <h3>Step 3: File With the Local Authorities</h3>
       <p>Once the audit is complete and your legal representative and chief accountant have approved the financial statements, you must submit them to the respective government bodies.</p>
-      <p>AgencySubmission PackageDeadline (for Dec 31 Year-End)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Agency</th><th>Submission Package</th><th>Deadline (for Dec 31 Year-End)</th></tr>">
         <tr><td>Provincial or City Tax Authority</td><td>Audited financial statements + CIT finalization return (Form 03/TNDN) + PIT finalization (Form 05/QTT-TNCN)</td><td>The last day of the third month after year-end (March 31)</td></tr>
       </table>
       <table class="spec-table">
@@ -432,8 +429,7 @@ module.exports = [
       <p>The CIT and PIT finalization returns share the same March 31 deadline (for a December 31 year-end). Your audited financial statements form the basis for the CIT finalization, so the audit must be completed before tax finalization can happen.</p>
       <h2>Annual Filing Timeline in Vietnam</h2>
       <p>Below is the full annual sequence for a company with a standard December 31 fiscal year-end:</p>
-      <p>StepDeadline</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Step</th><th>Deadline</th></tr>">
         <tr><td>Sign engagement contract with licensed audit firm</td><td>At least 30 days before year-end (by November 30)</td></tr>
       </table>
       <table class="spec-table">
@@ -453,8 +449,7 @@ module.exports = [
       </table>
       <h3>Penalties for Non-Compliance in Audit</h3>
       <p>Vietnam imposes strict financial penalties for late filing, failure to file, and failure to undergo a mandatory audit. The penalty framework is set out in Decree 41/2018/ND-CP for accounting violations and Decree 125/2020/ND-CP for tax violations.</p>
-      <p>ViolationFine (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Violation</th><th>Fine (VND)</th></tr>">
         <tr><td>Filing financial statements less than 3 months late</td><td>5,000,000 to 10,000,000</td></tr>
       </table>
       <table class="spec-table">
@@ -469,28 +464,24 @@ module.exports = [
       <table class="spec-table">
         <tr><td>Failing to undergo the mandatory audit</td><td>40,000,000 to 50,000,000</td></tr>
       </table>
-      <p>Late tax payments attract a separate interest penalty of 0.03% per day on the unpaid tax amount. Under Decree 125/2020/ND-CP, filing your CIT finalization more than 90 days late can be reclassified from an administrative delay to tax evasion if there is tax payable outstanding. This carries penalties of 1 to 3 times the unpaid tax.The fines above apply to organizations.</p>
+      <p>Late tax payments attract a separate interest penalty of 0.03% per day on the unpaid tax amount. Under Decree 125/2020/ND-CP, filing your CIT finalization more than 90 days late can be reclassified from an administrative delay to tax evasion if there is tax payable outstanding. This carries penalties of 1 to 3 times the unpaid tax. The fines above apply to organizations.</p>
       <p>For individual violations attributed to the chief accountant or legal representative, the fine amounts are generally halved. However, both the company and individual can be penalized for the same breach.</p>
       <h2>Streamline Your Financial Audits with TTH Business</h2>
       <p>The annual audit in Vietnam essentially ties your financial reporting to your tax finalization and your ability to move profits out of the country. A late or incomplete audit does not only carry fines. It blocks your CIT finalization, delays profit repatriation, and can trigger additional scrutiny from the tax authority on your future filings.</p>
       <p>TTH Business's Ho Chi Minh City team can prepare your books to VAS standards and coordinate the audit with a licensed Vietnamese firm. We can file the completed statements with the tax authority, DPI, and GSO before the deadline and keep your compliance up to date.</p>
       <h2>Frequently asked questions</h2>
       <p>Does every foreign-invested company need an audit in Vietnam?</p>
-      <p>Every foreign-invested enterprise in Vietnam must have its annual financial statements audited by a licensed independent audit firm, regardless of its revenue, profit, or level of activity during the year. This requirement is established under Article 37 of the Law on Independent Audit 2011 and Decree 17/2012/ND-CP. There is no exemption based on company size.Does a dormant company need an audit in Vietnam?</p>
-      <p>Even if your company has suspended its business activities, is in "dormant" status, or registered zero financial transactions for the entire fiscal year, it remains legally active on the national business registration portal. As long as the company has foreign ownership and has not been officially dissolved, a statutory annual audit is still mandatory.When is the deadline for submitting audited financial statements?</p>
-      <p>For tax finalization purposes, the deadline is the last day of the third month following the end of the fiscal year (which is March 31 for a December 31 year-end). Under the Law on Tax Administration, the CIT finalization return and the audited financial statements must be submitted together by this date. For submissions to the DPI and GSO, the deadline is within 90 days of the fiscal year-end.How often must we rotate our signing auditors or audit firms in Vietnam?</p>
+      <p>Every foreign-invested enterprise in Vietnam must have its annual financial statements audited by a licensed independent audit firm, regardless of its revenue, profit, or level of activity during the year. This requirement is established under Article 37 of the Law on Independent Audit 2011 and Decree 17/2012/ND-CP. There is no exemption based on company size.</p>
+      <p><strong>Does a dormant company need an audit in Vietnam?</strong></p>
+      <p>Even if your company has suspended its business activities, is in "dormant" status, or registered zero financial transactions for the entire fiscal year, it remains legally active on the national business registration portal. As long as the company has foreign ownership and has not been officially dissolved, a statutory annual audit is still mandatory.</p>
+      <p><strong>When is the deadline for submitting audited financial statements?</strong></p>
+      <p>For tax finalization purposes, the deadline is the last day of the third month following the end of the fiscal year (which is March 31 for a December 31 year-end). Under the Law on Tax Administration, the CIT finalization return and the audited financial statements must be submitted together by this date.</p>
+      <p><strong>For submissions to the DPI and GSO, the deadline is within 90 days of the fiscal year-end. How often must we rotate our signing auditors or audit firms in Vietnam?</strong></p>
       <p>The Ministry of Finance enforces a strict auditor rotation policy to maintain independence. Under Decree 90/2025/ND-CP (amending Decree 17/2012/ND-CP), practicing auditors may not sign audit reports for the same audited unit for more than 5 consecutive years (an increase from the previous 3-year limit).</p>
-      <p>For the auditing firm itself, public-interest entities and financial institutions must rotate the actual audit firm after 5 consecutive years. Standard foreign-invested enterprises can maintain the same audit firm as long as they rotate the specific signing CPAs every 5 years.Can my company repatriate profits without an audit?</p>
-      <p>A foreign-invested enterprise can only remit profits abroad after it has completed its annual audit, finalized all taxes (including CIT and PIT), and fulfilled all financial obligations to the Vietnamese government. The company must also have no accumulated losses from previous years and must notify its local tax office at least 7 working days before making the remittance.Share thisX / TwitterLinkedInLink copiedAbout the authorAmira JeffreyContent Writer</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Types of Companies in Vietnam for Foreign Investors</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Calculating Tax and Import Duties in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Entrepreneur&#x27;s Handbook: Setting Up a Startup in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>For the auditing firm itself, public-interest entities and financial institutions must rotate the actual audit firm after 5 consecutive years. Standard foreign-invested enterprises can maintain the same audit firm as long as they rotate the specific signing CPAs every 5 years.</p>
+      <p><strong>Can my company repatriate profits without an audit?</strong></p>
+      <p>A foreign-invested enterprise can only remit profits abroad after it has completed its annual audit, finalized all taxes (including CIT and PIT), and fulfilled all financial obligations to the Vietnamese government. The company must also have no accumulated losses from previous years and must notify its local tax office at least 7 working days before making the remittance.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -507,22 +498,20 @@ module.exports = [
   h1: `5 Ways to Take Money Out of Vietnam`,
   lead: `Taking money out of Vietnam is thought to be difficult.`,
   body: `
-      <p>Taking money out of Vietnam is thought to be difficult. In reality, it is not that complicated if you know the possibilities and have the paperwork preparedGrace PatelUpdated June 22, 2026</p>
+      <p>Taking money out of Vietnam is thought to be difficult. In reality, it is not that complicated if you know the possibilities and have the paperwork prepared</p>
       <p>A general understanding is that taking money out of Vietnam is difficult.</p>
       <p>In reality, it is not that complicated if you are familiar with the possibilities and have the relevant paperwork prepared. For this reason, we have put together the following article to present you the 5 ways of taking money out of a company registered in Vietnam.</p>
       <h2>#1 Dividend payments</h2>
       <p>Dividends are paid to owners out of the profit available after the deduction of the corporate income tax, other expenses, and previous losses if there are any.</p>
       <p>Investors will receive dividend payments according to the percentage of their capital contribution.</p>
       <p>Dividends are subject to personal income tax (PIT) which rates depend on how many owners the company has.</p>
-      <p>One OwnerDividend Tax Rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>One Owner</th><th>Dividend Tax Rate</th></tr>">
         <tr><td>Corporate investor (e.g parent company), either domestic or foreign</td><td>0%</td></tr>
       </table>
       <table class="spec-table">
         <tr><td>Foreign or resident individual investor</td><td>0%</td></tr>
       </table>
-      <p>Two or More OwnersTax Rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Two or More Owners</th><th>Tax Rate</th></tr>">
         <tr><td>Resident</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -548,7 +537,8 @@ module.exports = [
       </ul>
       <p>Sometimes the bank may also ask for an additional document, such as an invoice. Note that service agreements are also subject to value-added tax at a rate of 10%.</p>
       <h2>#3 Loan from the parent company</h2>
-      <p>There can be several expenses before the capital contribution that, nevertheless, need to be covered. Where to get resources for these costs?</p>
+      <p>There can be several expenses before the capital contribution that, nevertheless, need to be covered.</p>
+      <p><strong>Where to get resources for these costs?</strong></p>
       <p>These expenses are most commonly covered by the parent company or the founder. This type of funding can be recorded as a loan. It also enables you to access foreign funds without losing any money.</p>
       <p>You will need an authorization from the parent company to cover the expenses that occur before the capital contribution. You can take the loan for construction, renovation, leasing, etc.</p>
       <p>The key is to register the loan from the parent company as an obligation which the company must repay to the investors. Terms are stipulated in a loan agreement.</p>
@@ -614,14 +604,6 @@ module.exports = [
       </ul>
       <h2>Closing thoughts</h2>
       <p>Taking money out of a company in Vietnam is not difficult if you know the possible ways. Preparation and relevant documentation play essential roles in doing so.</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>14 Insider Tips for Making the Most Out of Living and Doing Business in Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Vietnam’s Remote Work Visa for Digital Nomads</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -638,14 +620,13 @@ module.exports = [
   h1: `Guide to Payroll in Vietnam`,
   lead: `Ensure your business operates smoothly with knowledge of payroll in Vietnam, including wage requirements and tax regulations.`,
   body: `
-      <p>Ensure your business operates smoothly with knowledge of payroll in Vietnam, including wage requirements and tax regulations.Sarah PaulUpdated July 1, 2026</p>
+      <p>Ensure your business operates smoothly with knowledge of payroll in Vietnam, including wage requirements and tax regulations.</p>
       <p>If you’re planning to expand your team to Vietnam, payroll compliance is a crucial part of ensuring your business operations run smoothly. From understanding minimum wage to handling insurance and taxes for your hires, this guide covers the essentials of payroll in Vietnam to manage your business with confidence.</p>
       <h2>Key Considerations for Your Payroll in Vietnam</h2>
       <p>In order to stay fully compliant with Vietnam’s labor laws, you need to ensure that your payroll structure includes all the mandated requirements, such as:</p>
       <h3>A. Regional Minimum Wage in Vietnam</h3>
       <p>The minimum wage in Vietnam is divided into four regions based on the geographic and economic conditions of the area. As an employer, you are required to pay your employees the applicable minimum wage based on their work location as follows:</p>
-      <p>RegionMonthly Minimum Wage (VND)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Region</th><th>Monthly Minimum Wage (VND)</th></tr>">
         <tr><td>Region I</td><td>VND 4,960,000</td></tr>
       </table>
       <table class="spec-table">
@@ -660,8 +641,7 @@ module.exports = [
       <p>Keep in mind that you should make adjustments to your employees’ wages accordingly, especially if you are hiring for jobs that require vocational skills or are set in hazardous conditions.</p>
       <h3>B. Vietnamese Statutory Contributions</h3>
       <p>Contributions are calculated based on your employee's salary. Social Insurance, Health Insurance, and Trade Union contributions are capped at 20 times the base salary, while Unemployment Insurance is capped at 20 times the regional minimum wage.</p>
-      <p>Insurance TypeEmployer ContributionEmployee Contribution</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Insurance Type</th><th>Employer Contribution</th><th>Employee Contribution</th></tr>">
         <tr><td>Social Insurance</td><td>17.5%</td><td>8%</td></tr>
       </table>
       <table class="spec-table">
@@ -681,8 +661,7 @@ module.exports = [
       <h3>C. Personal Income Tax (PIT)</h3>
       <p>The Personal Income Tax (PIT) in Vietnam follows a progressive tax system for its tax residents. This means that the more your employee earns, the higher the tax rate they’ll fall under. As the employer, you are responsible for calculating, withholding, and filing PIT on behalf of your employees each month.</p>
       <p>Here’s a breakdown of the rates:</p>
-      <p>Monthly Taxable Income (VND)Tax Rate</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Monthly Taxable Income (VND)</th><th>Tax Rate</th></tr>">
         <tr><td>Up to 5,000,000</td><td>5%</td></tr>
       </table>
       <table class="spec-table">
@@ -758,19 +737,15 @@ module.exports = [
       <h2>FAQs on Payroll in Vietnam</h2>
       <h2>Frequently asked questions</h2>
       <p>What is a Trade Union, and is contribution mandatory?</p>
-      <p>A Trade Union is a voluntary socio-political organization in Vietnam that protects workers’ rights. Employee membership and contributions are voluntary, but employer contributions are mandatory. The employer must contribute 2% of the total wage fund (payroll) to the Trade Union Fund.What identification is used for tax filings?</p>
-      <p>For payroll and Personal Income Tax (PIT) filings, employees use Personal Identification Numbers (PINS) instead of traditional Tax Identification Numbers (TINs).Do part-time employees have to pay social insurance?</p>
-      <p>Part-time employees must pay social insurance only if their labor contract meets the threshold for mandatory insurance participation (e.g., contracts 1 month or longer, certain minimum working hours).What documents are needed to process payroll?</p>
-      <p>The documents required usually include the employment contract, employee identification, work permit (if foreign), bank account details, and any allowances or bonus agreements based on their employment contract.Can employers provide non-cash benefits?</p>
-      <p>Yes, employers can provide non-cash benefits such as housing, travel, or training. Many non-cash benefits are considered taxable income unless specifically exempted under Vietnamese tax law.Share thisX / TwitterLinkedInLink copiedAbout the authorSarah PaulContent WriterMore from Sarah→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>The Essential Guide To Payroll Management in Vietnam</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Import to Vietnam</h3>
-      <p>Colin Young→Local team in Vietnam</p>
+      <p>A Trade Union is a voluntary socio-political organization in Vietnam that protects workers’ rights. Employee membership and contributions are voluntary, but employer contributions are mandatory.</p>
+      <p><strong>The employer must contribute 2% of the total wage fund (payroll) to the Trade Union Fund. What identification is used for tax filings?</strong></p>
+      <p>For payroll and Personal Income Tax (PIT) filings, employees use Personal Identification Numbers (PINS) instead of traditional Tax Identification Numbers (TINs).</p>
+      <p><strong>Do part-time employees have to pay social insurance?</strong></p>
+      <p>Part-time employees must pay social insurance only if their labor contract meets the threshold for mandatory insurance participation (e.g., contracts 1 month or longer, certain minimum working hours).</p>
+      <p><strong>What documents are needed to process payroll?</strong></p>
+      <p>The documents required usually include the employment contract, employee identification, work permit (if foreign), bank account details, and any allowances or bonus agreements based on their employment contract.</p>
+      <p><strong>Can employers provide non-cash benefits?</strong></p>
+      <p>Yes, employers can provide non-cash benefits such as housing, travel, or training. Many non-cash benefits are considered taxable income unless specifically exempted under Vietnamese tax law.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -834,8 +809,7 @@ module.exports = [
       <h3>#2 Tax declarations and payments for Q4 of 2018</h3>
       <p>By 30 January 2019</p>
       <p>, companies in Vietnam also need to declare and pay taxes for the last quarter of 2018:</p>
-      <p>Type of TaxDeclaration and payment due</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Type of Tax</th><th>Declaration and payment due</th></tr>">
         <tr><td>Value-added Tax (VAT)</td><td>30 January 2019</td></tr>
       </table>
       <table class="spec-table">
@@ -870,15 +844,7 @@ module.exports = [
         <li>Monthly, quarterly, and yearly tax reporting</li>
         <li>Payroll payments</li>
       </ul>
-      <p>Contact us by filling in the form below and let us know how we can help you do better business in Vietnam.Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Start a Manufacturing Company in Vietnam: What Foreign Investors Need to Know</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Audited Financial Statements in Vietnam: Guide for Foreign Companies</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Case Study: Finding And Managing Tech Talent In Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>Contact us by filling in the form below and let us know how we can help you do better business in Vietnam.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -947,14 +913,6 @@ module.exports = [
       <h2>Staying Compliant with TTH Business’s Tax Services</h2>
       <p>Staying compliant with the local taxation laws in Vietnam can be challenging. Failure to comply may result in heavy fines or suspension of your business operations. As such, our team at TTH Business can make sure you stay compliant and in line with the local law regulations.</p>
       <p>TTH Business’s team of local consultants can assist with your business tax needs from registering with the local authorities to calculating and filing the taxes on your behalf. Our tax service includes VAT, audited financial statements, business license tax, and corporate income tax for Vietnam.</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>How to Start a Manufacturing Company in Vietnam: What Foreign Investors Need to Know</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,

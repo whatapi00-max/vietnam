@@ -10,7 +10,7 @@ module.exports = [
   h1: `Guide to Setting up a Business in E-commerce in Vietnam`,
   lead: `Learn about key requirements and steps to setting up an e-Commerce business in Vietnam as a foreigner.`,
   body: `
-      <p>Learn about key requirements and steps to setting up an e-Commerce business in Vietnam as a foreigner.Amira JeffreyUpdated June 5, 2026</p>
+      <p>Learn about key requirements and steps to setting up an e-Commerce business in Vietnam as a foreigner.</p>
       <p>Vietnam runs one of the fastest-growing digital economies in Southeast Asia. Online shopping reached around US$25 billion in 2025 and grew close to 17% in a single year. This growth continues to draw in foreign founders today.</p>
       <p>If you are looking to start e-commerce operations in the country, there are two ways in. You can set up a local company in Vietnam and build your own operation, or you can sell from abroad as a cross-border merchant. Which route fits depends on what you sell, how much control you want, and how long you plan to stay in the market.</p>
       <p>This guide walks you through the essentials of starting an e-commerce business in Vietnam, including legal structures, licenses, product registration, and taxes that apply.</p>
@@ -25,8 +25,7 @@ module.exports = [
       <h2>Types of Online Businesses in Vietnam</h2>
       <p>The Law on E-Commerce 2025, which takes effect on July 1, 2026, replaces older decree-based rules with a unified statutory framework. This law officially classifies online activities into four platform types.</p>
       <p>The table below breaks down these four categories, their key requirements under the new framework, and how they directly shape your operational duties.</p>
-      <p>Platform TypeBusiness ModelRequirementsWhat It Means for Your Business</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Platform Type</th><th>Business Model</th><th>Requirements</th><th>What It Means for Your Business</th></tr>">
         <tr><td>1. Direct Platforms</td><td>Single-brand digital shops selling their own inventory directly to consumers.</td><td>Submit an online notification to the MoIT</td><td>Lightest filing path. You notify the MOIT rather than register a full platform, though a foreign-owned store still needs its retail Trading License.</td></tr>
       </table>
       <table class="spec-table">
@@ -41,8 +40,7 @@ module.exports = [
       <p>Most foreign brands entering the market run a direct platform: a single-brand store on their own site or a seller account on the existing marketplaces. The heavier categories apply if you are building the marketplace itself.</p>
       <h2>What Products Can You Sell in Vietnam?</h2>
       <p>Vietnam allows a wide range of goods to be sold online, but the rules divide products into three categories:</p>
-      <p>Product CategoryCommon ExamplesCompliance Requirement</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Product Category</th><th>Common Examples</th><th>Compliance Requirement</th></tr>">
         <tr><td>General Goods</td><td>Apparel, footwear, home decor, and standard consumer electronics.</td><td>No pre-market registration required. You can import and sell these products immediately after standard customs clearance.</td></tr>
       </table>
       <table class="spec-table">
@@ -54,8 +52,7 @@ module.exports = [
       <p>For regulated products, the registration must be filed by a licensed local entity, as covered above. Our team can handle both the import and the product registrations if you are selling without an entity, with your goods delivered directly to local fulfillment centers.</p>
       <h2>Should You Set Up a Company in Vietnam or Sell Cross-Border?</h2>
       <p>Settle this question before anything else, because the two routes come with different storefronts, different license holders, and different tax treatment.</p>
-      <p>Your own Vietnamese companyCross-border selling</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Your own Vietnamese company</th><th>Cross-border selling</th></tr>">
         <tr><td>Where you sell</td><td>Your own branded website plus local marketplaces</td><td>Marketplace cross-border programs only</td></tr>
       </table>
       <table class="spec-table">
@@ -129,8 +126,7 @@ module.exports = [
       <h2>Taxes for E-commerce Sellers in Vietnam</h2>
       <p>Your business model dictates your legal relationship with the General Department of Taxation (GDT). If you sell through a local Vietnamese corporate entity, you manage your domestic tax filings directly and are exempt from platform withholding.</p>
       <p>On the other hand, selling as a non-resident cross-border merchant triggers distinct compliance pathways depending on whether you operate as an individual or an international corporate entity.</p>
-      <p>Tax CategoryWithout Local Entity (Cross-Border Sellers)With Local Entity (Direct Selling/Local Incorporation)</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Tax Category</th><th>Without Local Entity (Cross-Border Sellers)</th><th>With Local Entity (Direct Selling/Local Incorporation)</th></tr>">
         <tr><td>Value-Added Tax (VAT)</td><td>Platforms automatically withhold 1% VAT at payment confirmation for individual merchants. Foreign corporate suppliers must declare and pay VAT via the GDT Foreign Supplier Portal.</td><td>Standard 10% VAT collected on consumer transactions, offset by company input VAT credits.</td></tr>
       </table>
       <table class="spec-table">
@@ -156,20 +152,15 @@ module.exports = [
       </ul>
       <p>TTH Business can help you eliminate these risks as your local partner. We can handle your incorporation, scope drafting, licensing, and ongoing tax compliance. On the other hand, our Importer of Record service also handles your import processes to the point of delivery.</p>
       <h2>Frequently asked questions</h2>
-      <p>1. Which products need registration before I can sell them online in Vietnam?</p>
-      <p>Any regulated consumer goods require formal product registration or notification before they can be imported and sold. This category includes cosmetics, dietary supplements, food and beverages, medical equipment, and electronics. These applications must be submitted to the relevant ministries by a legally registered business in Vietnam.2. What are the key requirements to start an e-Commerce business in Vietnam as a foreigner?</p>
-      <p>To start a local company, you must secure a physical office address, appoint a resident legal representative, and register realistic charter capital to cover your initial setup costs. If you do not want to set up a local company, you can sell cross-border on established marketplaces. However, you must prepare for automatic tax withholding and manage the customs requirements for imported goods.3. How long does it take to register a foreign-owned e-commerce business in Vietnam?</p>
-      <p>The entire process generally takes between 3 and 5 months, provided your paperwork is in order. This timeline includes obtaining your Investment Registration Certificate (IRC), securing your Enterprise Registration Certificate (ERC), and applying for your retail Trading License. Note that registering your website with the MoIT typically takes an additional 2 to 3 weeks once your company is fully set up.4. Can I sell on Shopee or Lazada in Vietnam without setting up a company?</p>
-      <p>You can register as an international seller on these platforms through their cross-border merchant programs. You can do this as either a foreign-registered company or as a foreign individual seller. However, your shipments must clear customs and will face immediate import duties and VAT. Under Decree 117/2025/ND-CP, the platforms will also automatically deduct your taxes from your sales revenue before sending your payments.Share thisX / TwitterLinkedInLink copiedAbout the authorAmira JeffreyContent Writer</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Cloud Computing Company in Vietnam: Foreign Ownership, Structures, and Setup</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Vietnam Corporate Tax Guide: Rates and Compliance for Companies</h3>
-      <p>Sohaib Arshad→Local team in Vietnam</p>
+      <p><strong>1. Which products need registration before I can sell them online in Vietnam?</strong></p>
+      <p>Any regulated consumer goods require formal product registration or notification before they can be imported and sold. This category includes cosmetics, dietary supplements, food and beverages, medical equipment, and electronics. These applications must be submitted to the relevant ministries by a legally registered business in Vietnam.</p>
+      <p><strong>2. What are the key requirements to start an e-Commerce business in Vietnam as a foreigner?</strong></p>
+      <p>To start a local company, you must secure a physical office address, appoint a resident legal representative, and register realistic charter capital to cover your initial setup costs. If you do not want to set up a local company, you can sell cross-border on established marketplaces. However, you must prepare for automatic tax withholding and manage the customs requirements for imported goods.</p>
+      <p><strong>3. How long does it take to register a foreign-owned e-commerce business in Vietnam?</strong></p>
+      <p>The entire process generally takes between 3 and 5 months, provided your paperwork is in order. This timeline includes obtaining your Investment Registration Certificate (IRC), securing your Enterprise Registration Certificate (ERC), and applying for your retail Trading License. Note that registering your website with the MoIT typically takes an additional 2 to 3 weeks once your company is fully set up.</p>
+      <p><strong>4. Can I sell on Shopee or Lazada in Vietnam without setting up a company?</strong></p>
+      <p>You can register as an international seller on these platforms through their cross-border merchant programs. You can do this as either a foreign-registered company or as a foreign individual seller. However, your shipments must clear customs and will face immediate import duties and VAT. Under Decree 117/2025/ND-CP, the platforms will also automatically deduct your taxes from your sales revenue before sending your payments.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -186,12 +177,12 @@ module.exports = [
   h1: `How to Successfully Launch a Franchise in Vietnam`,
   lead: `Discover the potential of franchising in Vietnam. Explore the opportunities and benefits of starting a franchise in this thriving market.`,
   body: `
-      <p>Discover the potential of franchising in Vietnam. Explore the opportunities and benefits of starting a franchise in this thriving market.Sarah PaulUpdated June 22, 2026</p>
+      <p>Discover the potential of franchising in Vietnam. Explore the opportunities and benefits of starting a franchise in this thriving market.</p>
       <p>Did you know foreign franchises can expand into Vietnam’s increasingly strong consumer market? With the right approach, this can be a strategic approach to build a strong presence in this dynamic market.</p>
       <p>However, setting up a franchise in Vietnam requires careful navigation of local regulations. This guide outlines key legal requirements and practical steps to help you confidently establish and grow your franchise.</p>
       <h2>Regulatory Framework for Operating a Franchise in Vietnam</h2>
       <p>Before launching a franchise in Vietnam, you must comply with the country’s legal framework, which governs registration, contracts, and operational requirements. Remember that there are several laws in Thailand that contain clauses overseeing the operations of a franchise:</p>
-      <p>LegislationKey Points</p>
+      <p>Legislation | Key Points</p>
       <p> Commercial Law of 2005 | - Provides the basic legal framework for franchising</p>
       <ul>
         <li>Defines franchising and basic requirements for franchise agreements |</li>
@@ -284,19 +275,15 @@ module.exports = [
       <p>Ready to launch your franchise in Vietnam? Complete the form below to get started with one of our local experts and begin the application process.</p>
       <h2>Frequently asked questions</h2>
       <p>Is there a prohibited list of products and services for franchising in Vietnam?</p>
-      <p>Yes, certain products and services are prohibited, including organized gambling, weapons, adoption broker services, and toxic minerals.How long does the franchise registration process typically take?</p>
-      <p>The registration process usually takes about 3-4 weeks if all documents are in order.Are there any specific requirements for sub-franchising in Vietnam?</p>
-      <p>Yes, for sub-franchising, the master franchise must be operational in Vietnam for at least one year.Can a foreign franchisor terminate a franchise agreement at will in Vietnam?</p>
-      <p>The termination clauses must be clearly defined in the franchise agreement and should comply with Vietnamese law.Are there any specific industry requirements for franchising in Vietnam?</p>
-      <p>Yes, certain industries, particularly in the Food & Beverage sector, may require additional sub-licenses and certifications.Share thisX / TwitterLinkedInLink copiedAbout the authorSarah PaulContent WriterMore from Sarah→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Vietnam Business Culture: Conducting Business in Vietnam Successfully</h3>
-      <p>Grace Patel→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>The Complete Guide to Medical Device Registration in Vietnam (Updated)</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>Yes, certain products and services are prohibited, including organized gambling, weapons, adoption broker services, and toxic minerals.</p>
+      <p><strong>How long does the franchise registration process typically take?</strong></p>
+      <p>The registration process usually takes about 3-4 weeks if all documents are in order.</p>
+      <p><strong>Are there any specific requirements for sub-franchising in Vietnam?</strong></p>
+      <p>Yes, for sub-franchising, the master franchise must be operational in Vietnam for at least one year.</p>
+      <p><strong>Can a foreign franchisor terminate a franchise agreement at will in Vietnam?</strong></p>
+      <p>The termination clauses must be clearly defined in the franchise agreement and should comply with Vietnamese law.</p>
+      <p><strong>Are there any specific industry requirements for franchising in Vietnam?</strong></p>
+      <p>Yes, certain industries, particularly in the Food & Beverage sector, may require additional sub-licenses and certifications.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -313,7 +300,7 @@ module.exports = [
   h1: `How to Start Your Accommodation Business in Vietnam`,
   lead: `Unlock the potential of Vietnam&#x27;s hospitality industry. Learn how to start your own accommodation business in this comprehensive guide.`,
   body: `
-      <p>Unlock the potential of Vietnam&#x27;s hospitality industry. Learn how to start your own accommodation business in this comprehensive guide.Updated June 22, 2026</p>
+      <p>Unlock the potential of Vietnam&#x27;s hospitality industry. Learn how to start your own accommodation business in this comprehensive guide.</p>
       <p>Vietnam is a vibrant tourist destination from the bustling cityscapes of Ho Chi Minh to the traditional atmosphere of Hanoi. In 2024, Vietnam welcomed 11.4 million tourists within the first eight months of the year according to the General Statistics Office (GSO).</p>
       <p>As tourists continue to pour in the country, the hospitality business presents many opportunities for both local and foreign investors. From budget accommodations like hostels and guesthouses to luxury hotels, many are jumping the bandwagon.</p>
       <p>In this article, we will talk about how you can start your own accommodation business in Vietnam. We will cover the legal framework, requirements, necessary licenses, and the online registration process for accommodation businesses in Vietnam.</p>
@@ -392,15 +379,7 @@ module.exports = [
       </ul>
       <p>To help you with taxes and accounting for your hospitality business in Vietnam, TTH Business provides tailored tax reporting services. From bookkeeping, payroll management, and financial statement preparation, TTH Business lets you focus on your core operations.</p>
       <p>This integrated approach not only simplifies financial management but also helps mitigate risks associated with non-compliance, allowing businesses to thrive in Vietnam's competitive hospitality market.</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Start a Business in Vietnam as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>M&A Deals in Vietnam in 2018</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -492,15 +471,7 @@ module.exports = [
         <li>License to Sell Tobacco Products: Necessary for selling tobacco products within your establishment.</li>
       </ul>
       <p>TTH Business’s local advisors can help you determine what licenses you will need based on your specific planned operations. We will also handle the application process, as well as assist you with other requirements for company registration and purchasing property.</p>
-      <p>Ready to open your restaurant in Vietnam? Fill out the form below and book a call with an TTH Business consultant!Share thisX / TwitterLinkedInLink copiedAbout the authorColin YoungMore from Colin→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Law on Real Estate Business in Vietnam: Guide for Foreign Investors</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Tax Incentives in Vietnam: Foreign Investors&#x27; Guide</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Vietnam Tax Guide: Tax Planning in Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>Ready to open your restaurant in Vietnam? Fill out the form below and book a call with an TTH Business consultant!</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -517,7 +488,7 @@ module.exports = [
   h1: `How to Set Up A Vietnam Construction Company`,
   lead: `Navigate the process of setting up a Vietnam construction company. Get insights into licensing, legal compliance, and local employment laws in this comprehensive guide.`,
   body: `
-      <p>Navigate the process of setting up a Vietnam construction company. Get insights into licensing, legal compliance, and local employment laws in this comprehensive guide.Sarah PaulUpdated May 7, 2025</p>
+      <p>Navigate the process of setting up a Vietnam construction company. Get insights into licensing, legal compliance, and local employment laws in this comprehensive guide.</p>
       <p>Setting up a Vietnam construction company involves obtaining proper licensing, navigating legal requirements, and understanding local employment laws. In this article, we will provide you with the necessary details to help you establish and operate your construction company in Vietnam in compliance with local laws.</p>
       <h2>Overview of the Construction Industry in Vietnam</h2>
       <p>The construction industry in Vietnam is estimated to reach USD 102.20 billion by 2028 with a growing CAGR rate of 8.10% from 2024 to 2028. Currently, the construction industry in Vietnam is segmented into 5 sections, each overseeing different construction activities and projects as follows:</p>
@@ -548,7 +519,7 @@ module.exports = [
         <li>Construction Practicing License: Mandatory for those holding special positions within the company which includes construction investment project managers, construction planning design managers, construction survey managers, etc. There are 3 ranks for this license, depending on experience and qualifications.</li>
         <li>Certificate of Eligibility for Construction Activities: Allows you to participate in construction projects. This license is broken down into three tiers which affect the project classification that you can participate in as detailed below:</li>
       </ul>
-      <p>TierProject ClassificationExperience & QualificationsIssuing Authority</p>
+      <p>Tier | Project Classification | Experience & Qualifications | Issuing Authority</p>
       <p> Rank I | Class I, Special Class</p>
       <p>(Large-scale, complex projects) | - Must have completed at least one Rank I or two Rank II projects of the same type.</p>
       <ul>
@@ -580,15 +551,7 @@ module.exports = [
       <h2>Set Up Your Vietnam Construction Company with TTH Business</h2>
       <p>Setting up a construction company in Vietnam requires you to have a thorough understanding of local regulations and other requirements to stay compliant with laws and regulations. Therefore, it is advisable to partner with local experts such as TTH Business who will prepare necessary documents and handle the entire company registration process on your behalf.</p>
       <p>Our local experts will assist you in obtaining the key licenses and permits as per your planned business activities. We will ensure you remain compliant with local laws and regulations, including obtaining work permits and filing taxes.</p>
-      <p>To reach us, fill out the form below and we’ll get in touch.Share thisX / TwitterLinkedInLink copiedAbout the authorSarah PaulContent WriterMore from Sarah→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>The Essential Guide To Payroll Management in Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>To reach us, fill out the form below and we’ll get in touch.</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -611,8 +574,7 @@ module.exports = [
       <h2>Can Foreigners Own an Education Business in Vietnam?</h2>
       <p>Under Vietnam's WTO commitments and Decree 86/2018/ND-CP (amended by Decree 124/2024/ND-CP), foreign investors can hold 100% equity of an educational institution. This  covers language centers, preschools, K-12 schools, and universities, with no local partner required.</p>
       <p>However, the regulatory environment places specific boundaries on how these businesses operate.</p>
-      <p>CategoryActivitiesWhat it means</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Category</th><th>Activities</th><th>What it means</th></tr>">
         <tr><td>Open</td><td>Higher education, adult training, vocational centers, language centers, digital apps, corporate training, and EdTech</td><td>100% foreign ownership allowed. No local partner required.</td></tr>
       </table>
       <table class="spec-table">
@@ -638,7 +600,7 @@ module.exports = [
       <ul>
         <li>Vocational training centers: Short courses in job-specific skills, including IT coding bootcamps, professional and hospitality academies, and corporate upskilling.</li>
         <li>Vocational intermediate schools: Multi-year institutions granting vocational diplomas.</li>
-        <li>Vocational colleges: Institutions granting associate-level technical and applied qualifications.Compliance Tip</li>
+        <li>Vocational colleges: Institutions granting associate-level technical and applied qualifications. Compliance Tip</li>
       </ul>
       <p>A language center and an IT coding bootcamp may look the same, but they answer to different frameworks with different capital floors and licensing conditions. TTH Business can verify your specific classification and map out the licensing route that applies to your intended activities.</p>
       <h2>Common Education Business Models for Foreign Investors in Vietnam</h2>
@@ -670,7 +632,7 @@ module.exports = [
       <ul>
         <li>E-Learning and Interactive Classrooms: Real‑time lessons with teachers via video, virtual classrooms, or interactive platforms. This is often treated as a form of short‑term training and may require an educational operating license, adapted for online delivery.</li>
         <li>Pre-Recorded Courses and Learning Apps: Host recorded lessons, micro‑learning modules, test prep courses, or self‑paced programs. These platforms may register under IT and e‑commerce services instead of as education institutions, as long as they meet content and consumer protection rules.</li>
-        <li>Hybrid Models: Combine a physical center with online delivery. For example, a language school that offers in‑person classes and online packages or a vocational center that runs theory lessons online and practices in a workshop.Note on IT Tax Benefits</li>
+        <li>Hybrid Models: Combine a physical center with online delivery. For example, a language school that offers in‑person classes and online packages or a vocational center that runs theory lessons online and practices in a workshop. Note on IT Tax Benefits</li>
       </ul>
       <p>Registering your EdTech platform as a software and technology developer can unlock highly favorable tax incentives. This includes a preferential 10% corporate income tax rate and software company tax holidays.</p>
       <p>TTH Business can help you build your corporate structure on solid footing and optimize it around incentives you qualify for. Talk to our experts to get started.</p>
@@ -678,8 +640,7 @@ module.exports = [
       <p>The setup generally follows the same process across institution types, with heavier scrutiny at the higher-education end. TTH Business serves as your compliance partner throughout the process. Our local experts handle the entire licensing process on your behalf.</p>
       <h3>Step 1: Choose Your Corporate Structure</h3>
       <p>Your legal setup depends entirely on your operational goals. Foreign investors typically choose between one of two forms:</p>
-      <p>StructureBest forKey point</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Structure</th><th>Best for</th><th>Key point</th></tr>">
         <tr><td>Limited liability company (LLC)</td><td>Language centers, vocational schools, and EdTech companies</td><td>Held by 1 to 50 members with no shares. Simpler to set up and keeps ownership tightly controlled.</td></tr>
       </table>
       <table class="spec-table">
@@ -706,8 +667,7 @@ module.exports = [
         <li>Legalized corporate and identity documents of the investor</li>
       </ul>
       <p>The table below outlines the capital floors for different educational models:</p>
-      <p>Model CategorySetup TypeMinimum Investment CapitalNotes</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Model Category</th><th>Setup Type</th><th>Minimum Investment Capital</th><th>Notes</th></tr>">
         <tr><td>Academic Track (DOET)</td><td>Physical Language Center</td><td>VND 20 million per trainee (approx. USD 800)</td><td>Calculated based on peak physical capacity. If leasing, this floor is reduced to 70% (VND 14 million per student).</td></tr>
       </table>
       <table class="spec-table">
@@ -726,13 +686,12 @@ module.exports = [
       <p>You can leverage two crucial rules to reduce these capital requirements:</p>
       <ul>
         <li>Leased Facility Reduction: If you lease physical facilities or use premises contributed by a local partner rather than constructing a new school, the state reduces your minimum investment rate to 70% of the standard rate. University branch campuses do not qualify for this reduction. A minimum 5-year lease agreement is also required.</li>
-        <li>The 50% Capital Realization Rule: Under Decree 124, you must physically deposit and realize at least 50% of your total committed investment capital by the time local authorities conduct their physical on-site appraisal of your school. You must fund the remaining balance within 5 years.Note</li>
+        <li>The 50% Capital Realization Rule: Under Decree 124, you must physically deposit and realize at least 50% of your total committed investment capital by the time local authorities conduct their physical on-site appraisal of your school. You must fund the remaining balance within 5 years. Note</li>
       </ul>
       <p>All registered investment capital must flow through a specialized bank account called a Direct Investment Capital Account (DICA). TTH Business can help you open this account at a licensed bank in Vietnam. If you transfer your start-up capital through a standard personal bank account, the state will not recognize your investment, and you will fail your annual financial audits.</p>
       <h3>Step 4: Obtain Your Operational Permits and License</h3>
       <p>To start teaching or selling services, you must secure your final operating approvals. Your licensing pathway depends entirely on how you deliver your programs. TTH Business manages the preparation and filing of each specific licensing dossier to ensure you pass regulatory reviews without delay.</p>
-      <p>Business ModelPrimary License RequiredKey Compliance Requirements</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Business Model</th><th>Primary License Required</th><th>Key Compliance Requirements</th></tr>">
         <tr><td>Academic Institutions (Preschool, K-12, Universities)</td><td>1. Establishment Decision (People's Committee/PM)2. Educational Operation Permit (DOET/MOET)</td><td>Minimum land and building area ratios; curriculum must be accredited in its home country for over 5 years; 50% enrollment cap on local students.</td></tr>
       </table>
       <table class="spec-table">
@@ -767,7 +726,7 @@ module.exports = [
       <ul>
         <li>Purely digital platforms and software services generally secure their approvals within 2 to 3 months.</li>
         <li>Standard physical centers and language schools require 3 to 4 months to account for fire safety and facility inspections.</li>
-        <li>Setting up a full-scale academic institution or K-12 school is a much longer process. Typically requires 12 to 18 months to navigate local planning permits and construction checks.Note on Ongoing Compliance</li>
+        <li>Setting up a full-scale academic institution or K-12 school is a much longer process. Typically requires 12 to 18 months to navigate local planning permits and construction checks. Note on Ongoing Compliance</li>
       </ul>
       <p>Once you are operational, you take on a string of recurring obligations. The clock starts with hiring. You have 30 days to enroll staff in compulsory social insurance. From there, payroll runs on e-invoicing under monthly personal income tax withholding. And at each year-end, you file audited financial statements under Vietnamese Accounting Standards within 90 days.</p>
       <h2>Start Your Education Business in Vietnam with TTH Business</h2>
@@ -776,20 +735,15 @@ module.exports = [
       <p>Ready to set up an education business in Vietnam? Fill out the form below, and our local consultants will help you navigate the right structure and licensing route.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreign investor fully own an education business in Vietnam?</p>
-      <p>Foreign investors can hold full ownership of most education businesses in Vietnam, including language centers, preschools, K-12 schools, and universities, under Vietnam&#x27;s WTO commitments and Decree 86. The main restriction applies to enrollment rather than ownership. International schools admitting Vietnamese students into foreign programs must keep them under 50% of the students per class.How much capital do I need to open a language center in Vietnam?</p>
-      <p>A language center registers as a short-term training institution and requires a minimum investment of VND 20 million per trainee, roughly USD 800, excluding land costs. The total minimum is calculated at your peak projected enrollment. If you lease your premises or use facilities contributed by a Vietnamese partner, the minimum drops to 70% of that figure.How long does it take to set up an education business in Vietnam?</p>
-      <p>Setup timelines depend heavily on the institution type. A short-term training center or company setup for education services can take a few weeks for the initial registration, though sub-licenses extend the total. A university involves Prime Minister investment approval and a VND 1 trillion commitment, which makes it a far longer and more demanding process.Can a foreign-invested company acquire an existing Vietnamese school?</p>
+      <p>Foreign investors can hold full ownership of most education businesses in Vietnam, including language centers, preschools, K-12 schools, and universities, under Vietnam&#x27;s WTO commitments and Decree 86. The main restriction applies to enrollment rather than ownership. International schools admitting Vietnamese students into foreign programs must keep them under 50% of the students per class.</p>
+      <p><strong>How much capital do I need to open a language center in Vietnam?</strong></p>
+      <p>A language center registers as a short-term training institution and requires a minimum investment of VND 20 million per trainee, roughly USD 800, excluding land costs. The total minimum is calculated at your peak projected enrollment. If you lease your premises or use facilities contributed by a Vietnamese partner, the minimum drops to 70% of that figure.</p>
+      <p><strong>How long does it take to set up an education business in Vietnam?</strong></p>
+      <p>Setup timelines depend heavily on the institution type. A short-term training center or company setup for education services can take a few weeks for the initial registration, though sub-licenses extend the total. A university involves Prime Minister investment approval and a VND 1 trillion commitment, which makes it a far longer and more demanding process.</p>
+      <p><strong>Can a foreign-invested company acquire an existing Vietnamese school?</strong></p>
       <p>Foreign investors can acquire shares in existing Vietnamese educational companies. This strategy allows you to skip the initial greenfield construction phase. However, your legal team must conduct thorough due diligence. This is to ensure the target company continues to meet all capital rates, facility standards, and curriculum compliance requirements established under the updated Decree 124/2024/ND-CP.Are there limits on the number of foreign teachers I can hire?</p>
-      <p>While there is no strict cap on the number of international teachers you can employ, you must justify your recruitment requirements to the local Department of Labor. Additionally, your school must always maintain a compliant student-to-teacher ratio. This is capped at a maximum of  25 students per teacher for short-term training centers.Share thisX / TwitterLinkedInLink copiedAbout the authorAmira JeffreyContent Writer</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Da Nang vs Bali: Where to Set Up a Business as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Tax Reporting in Vietnam: Essential Guide for Foreign Investors</h3>
-      <p>Sarah Paul→Local team in Vietnam</p>
+      <p>While there is no strict cap on the number of international teachers you can employ, you must justify your recruitment requirements to the local Department of Labor. Additionally, your school must always maintain a compliant student-to-teacher ratio. This is capped at a maximum of  25 students per teacher for short-term training centers.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -806,7 +760,7 @@ module.exports = [
   h1: `The Essential Foreign Investor’s Guide to Setting Up a Logistics Company in Vietnam`,
   lead: `Explore the essential steps and key insights for establishing a foreign-owned logistics company in Vietnam. Navigate the legal framework to ensure full compliance throughout your operations.`,
   body: `
-      <p>Explore the essential steps and key insights for establishing a foreign-owned logistics company in Vietnam. Navigate the legal framework to ensure full compliance throughout your operations.Amira JeffreyUpdated May 8, 2025</p>
+      <p>Explore the essential steps and key insights for establishing a foreign-owned logistics company in Vietnam. Navigate the legal framework to ensure full compliance throughout your operations.</p>
       <p>Vietnam’s strategic location in Southeast Asia and its extensive coastline on the South China Sea make it a popular destination for foreign investors looking to establish logistics operations. This guide outlines the key steps for setting up your logistics company in Vietnam, covering everything from ownership structures to mandatory licenses, and expert compliance insights.</p>
       <h2>Overview of Vietnam’s Logistics Industry</h2>
       <h3>Understanding Vietnam’s Logistics Sector</h3>
@@ -831,8 +785,7 @@ module.exports = [
       </ul>
       <h3>Popular Sectors for Foreign Investments in Vietnam’s Logistics Industry</h3>
       <p>According to the Law on Investment 2020 (LOI 2020), you are allowed to invest in the following categories of logistics services. The table below breaks down the specific foreign ownership limitations that apply to various logistics sectors in Vietnam according to Vietnam’s WTO commitments:</p>
-      <p>Logistics SectorsWTO Commitments</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Logistics Sectors</th><th>WTO Commitments</th></tr>">
         <tr><td>Market Access</td><td>Foreign Ownership Limit</td></tr>
       </table>
       <table class="spec-table">
@@ -889,16 +842,8 @@ module.exports = [
         <li>Joint Venture (JV): A collaboration between a foreign entity and a Vietnamese partner. It provides easier access to restricted sectors and the advantage of local insights, but comes with shared decision-making.</li>
       </ul>
       <p>It’s worth noting that the time required to set up a logistics company in Vietnam can range from 2 to 4 months, depending on the nature of your business and the successful submission of all mandatory documents. Our local experts can ensure timely submissions for all documents along with ensuring certified translations and proper attestations, which are critical to avoid delays or rejection during the application process.</p>
-      <p>Planning to incorporate a logistics company in Vietnam? Fill out the form below and we’ll connect you with one of our local experts!Share thisX / TwitterLinkedInLink copiedAbout the authorAmira JeffreyContent Writer</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Tax Reporting in Vietnam: Essential Guide for Foreign Investors</h3>
-      <p>Sarah Paul→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Set Up a Branch Office in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Planning to incorporate a logistics company in Vietnam? Fill out the form below and we’ll connect you with one of our local experts!</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -915,7 +860,7 @@ module.exports = [
   h1: `Guide to Starting A Marketing Agency in Vietnam`,
   lead: `Navigate the licensing and compliance landscape of Vietnam&#x27;s digital economy. Learn how to start a marketing agency in this vibrant country.`,
   body: `
-      <p>Navigate the licensing and compliance landscape of Vietnam&#x27;s digital economy. Learn how to start a marketing agency in this vibrant country.Sarah PaulUpdated May 8, 2025</p>
+      <p>Navigate the licensing and compliance landscape of Vietnam&#x27;s digital economy. Learn how to start a marketing agency in this vibrant country.</p>
       <p>With around 75 million social media users in the country, Vietnam’s rapidly growing digital economy creates unique opportunities for brands and agencies within the marketing industry. In this guide, we’ll break down the key licenses, regulations, and compliance requirements for starting a marketing agency in Vietnam.</p>
       <h2>Overview of the Vietnamese Marketing Industry</h2>
       <p>Before setting up your marketing agency, you must decide on your business plans and marketing services. It is also important to determine which type of agency you’re interested in setting up - one that caters to the local Vietnamese market or an outsourced services team for your international customer base.</p>
@@ -978,14 +923,6 @@ module.exports = [
         <li>Taxation Compliances: As a business, you have to pay corporate income tax, value-added tax (VAT) for your goods or services, and mandatory employee social contributions.</li>
         <li>Reporting Requirements: Local agencies partnering with foreign companies must submit annual reports to the MIC on their advertising activities. Local regulatory bodies may request additional reporting.</li>
       </ul>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Starting a Business in Vietnam’s Special Economic Zones</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Guide to Secure an Import License in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1002,7 +939,7 @@ module.exports = [
   h1: `How to Start a Foreign-Owned Travel Company in Vietnam`,
   lead: `Explore the essentials of starting a travel company in Vietnam as a foreign investor in this comprehensive guide.`,
   body: `
-      <p>Explore the essentials of starting a travel company in Vietnam as a foreign investor in this comprehensive guide.Amira JeffreyUpdated March 1, 2026</p>
+      <p>Explore the essentials of starting a travel company in Vietnam as a foreign investor in this comprehensive guide.</p>
       <p>From the bustling streets of Hanoi to the UNESCO World Heritage site of Ha Long Bay, Vietnam’s vibrant tourism sector has been growing rapidly. Just last year alone, the country saw a surge of over 12.6 million international visitors– 3.5 times higher than the year before and exceeding the target of 8 million visitors by a margin.</p>
       <p>This article will explore how to start a travel company in Vietnam, leverage the country’s supportive business environment, and invest in its vibrant tourism industry as a foreign entity.</p>
       <h2>What Services Can a Foreign-Invested Travel Company Offer in Vietnam?</h2>
@@ -1083,16 +1020,8 @@ module.exports = [
         <li>Market entry strategy and business setup.</li>
       </ul>
       <p>Even if you are unable to travel to Vietnam, our all-in-one services can handle your business setup in the country on your behalf. We can also assist with local partnerships, staffing solutions, and maintaining compliance with Vietnam’s evolving tourism regulations.</p>
-      <p>Ready to start a travel company in Vietnam? Fill out the form below and we’ll put you in touch with our local experts to kickstart the process!Share thisX / TwitterLinkedInLink copiedAbout the authorAmira JeffreyContent Writer</p>
-      <p>Amira supports marketing at TTH Business. She writes about market entry and corporate compliance across Emerging Asia, collaborating with our regional offices to ensure our writing is grounded in current practice.More from Amira→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>How to Start a Manufacturing Company in Vietnam: What Foreign Investors Need to Know</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>Fintech Company in Vietnam: Foreign Ownership and Payment Service Licences</h3>
-      <p>Amira Jeffrey→Vietnam</p>
-      <h3>How to Set Up an Office in Vietnam</h3>
-      <p>Marjorie Mendoza→Local team in Vietnam</p>
+      <p>Ready to start a travel company in Vietnam? Fill out the form below and we’ll put you in touch with our local experts to kickstart the process!</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1182,21 +1111,18 @@ module.exports = [
       <p>As part of our end-to-end incorporation service, TTH Business can help you obtain these sub-licenses to establish your restaurant in Vietnam.</p>
       <h2>Frequently asked questions</h2>
       <p>Can a foreigner own a restaurant 100% in Vietnam?</p>
-      <p>Under WTO commitments, there are no restrictions on foreign ownership for restaurant services in Vietnam. You can set up a Limited Liability Company (LLC) with one or more foreign investors.How much capital do I need to start a restaurant in Vietnam?</p>
-      <p>While there is no "minimum" capital required by law for an F&B business, the authorities will look at your "Expected Investment Capital". Generally, for a small to medium restaurant, an investment of $50,000 to $100,000 is seen as realistic for the business to be viable.Is it better to rent or buy property for a restaurant?</p>
-      <p>In Vietnam, foreigners cannot own land; you can only lease it or own the "right to use" it through a company. For 99% of restaurant owners, renting a commercial space is the standard and most cost-effective path.Do I need a Vietnamese partner to get a liquor license?</p>
-      <p>A 100% foreign-owned company can apply for a retail liquor license. However, the requirements for the storage area and the origin of the alcohol are quite strict.How long does the entire setup process take?</p>
-      <p>Usually, it takes about 1-2 months to get your company and another 1-2 months to secure all necessary sub-licenses (Food Safety, Fire, etc.). We recommend planning for a 4-month lead time before your grand opening.Are there specific restrictions for restaurants in Hoi An&#x27;s Ancient Town?</p>
-      <p>Because it is a UNESCO site, any renovations must be approved by the Hoi An Center for Cultural Heritage Management and Preservation. You must maintain the original architecture and follow specific guidelines regarding signage and lighting.Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>The Foreign Investors Guide on How to Open a Restaurant in Vietnam</h3>
-      <p>Colin Young→Vietnam</p>
-      <h3>How to Start a Business in Vietnam as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>5 Ways to Take Money Out of Vietnam</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p>Under WTO commitments, there are no restrictions on foreign ownership for restaurant services in Vietnam.</p>
+      <p><strong>You can set up a Limited Liability Company (LLC) with one or more foreign investors. How much capital do I need to start a restaurant in Vietnam?</strong></p>
+      <p>While there is no "minimum" capital required by law for an F&B business, the authorities will look at your "Expected Investment Capital". Generally, for a small to medium restaurant, an investment of $50,000 to $100,000 is seen as realistic for the business to be viable.</p>
+      <p><strong>Is it better to rent or buy property for a restaurant?</strong></p>
+      <p>In Vietnam, foreigners cannot own land; you can only lease it or own the "right to use" it through a company.</p>
+      <p><strong>For 99% of restaurant owners, renting a commercial space is the standard and most cost-effective path. Do I need a Vietnamese partner to get a liquor license?</strong></p>
+      <p>A 100% foreign-owned company can apply for a retail liquor license.</p>
+      <p><strong>However, the requirements for the storage area and the origin of the alcohol are quite strict. How long does the entire setup process take?</strong></p>
+      <p>Usually, it takes about 1-2 months to get your company and another 1-2 months to secure all necessary sub-licenses (Food Safety, Fire, etc.).</p>
+      <p><strong>We recommend planning for a 4-month lead time before your grand opening. Are there specific restrictions for restaurants in Hoi An&#x27;s Ancient Town?</strong></p>
+      <p>Because it is a UNESCO site, any renovations must be approved by the Hoi An Center for Cultural Heritage Management and Preservation. You must maintain the original architecture and follow specific guidelines regarding signage and lighting.</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1289,16 +1215,8 @@ module.exports = [
       <h3>4. Self-declaration of product quality</h3>
       <p>Before releasing your beer products into the market, you must complete the self-declaration process to confirm that your product meets quality standards. TTH Business can coordinate quality testing with accredited laboratories, and manage submissions to ensure compliance with health regulations throughout the self-declaration process.</p>
       <p>TTH Business’s local experts will handle the necessary submissions for the ERC and IRC and secure necessary licenses and permits from the FDA and the DPI.</p>
-      <p>Looking to set up your craft beer business in Vietnam?. Fill out the form below and our experts will get in touch with you!Share thisX / TwitterLinkedInLink copiedAbout the authorMarjorie Mendoza</p>
-      <p>Marjorie is a professional writer and content specialist focused on business expansion, regulatory compliance, and market entry across the Philippines, Indonesia, Thailand, and Cambodia. With the TTH Business team, we produce clear, research‑driven content for foreign investors and SMEs navigate ASEAN’s emerging markets.More from Marjorie→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Key Locations & Considerations to Start a Restaurant in Vietnam</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Start a Business in Vietnam as a Foreigner</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>How to Start a Wholesale and Retail Business in Vietnam</h3>
-      <p>Amira Jeffrey→Local team in Vietnam</p>
+      <p>Looking to set up your craft beer business in Vietnam?. Fill out the form below and our experts will get in touch with you!</p>
+      
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
@@ -1370,8 +1288,7 @@ module.exports = [
       <p>Because of Vietnam’s focus on technology, there are a lot of software developers and IT staff you can hire. TTH Business offers the employer of record service which allows businesses to hire remote staff without setting up operations abroad. Hire a software developer in Vietnam through TTH Business by filling out the form below.</p>
       <h2>BPO to TTH Business</h2>
       <p>Outsource your business activities to the reliable and educated workforce of Vietnam. TTH Business offers BPO services like the following:</p>
-      <p>ServiceWhat we do</p>
-      <table class="spec-table">
+      <table class="spec-table"><tr><th>Service</th><th>What we do</th></tr>">
         <tr><td>Accounting and tax reporting</td><td>We take care of everything related to accounting and tax reporting, from setting up accounts to submitting your financial statements.</td></tr>
       </table>
       <table class="spec-table">
@@ -1390,15 +1307,7 @@ module.exports = [
         <tr><td>Product Registration and Nominee Registrar</td><td>We register your products under our import company allowing you to use us as your nominee registrar and import your goods to Vietnam</td></tr>
       </table>
       <p>Outsource your business activities to Vietnam by emailing us at vietnam@TTH Business.com. You can also fill out the form below to further discuss how we can help to reduce your costs and improve your business.</p>
-      <p>Share thisX / TwitterLinkedInLink copiedAbout the authorGrace PatelEditorial TeamMore from Grace→Continue reading</p>
-      <h2>More from our Vietnam coverage.</h2>
-      <p>Pieces on adjacent topics from the rest of the archive.Vietnam</p>
-      <h3>Renewable Energy Company in Vietnam - Foreign Ownership, Structures, and Process</h3>
-      <p>Sohaib Arshad→Vietnam</p>
-      <h3>How to Set Up a Foreign Company in Vietnam: Step by Step Process</h3>
-      <p>Marjorie Mendoza→Vietnam</p>
-      <h3>Business Opportunities in Da Nang: Investment and Company Setup</h3>
-      <p>Grace Patel→Local team in Vietnam</p>
+      <p></p>
       <h2>Setting up in Vietnam?</h2>
       <p>A 30-minute call with the team that does the work. We will talk through your sector, structure, and timeline.</p>
       `,
