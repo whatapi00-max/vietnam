@@ -169,6 +169,16 @@ const imgBlock = (root, img, alt) => `
   <div class="wrap"><div class="img-frame" style="max-width:980px;margin:0 auto"><img src="${root}assets/img/${img}" alt="${alt}"></div></div>
 </section>`;
 
+const PHOTO_POOL = [
+  'office-01.jpeg','office-02.jpeg','office-03.jpeg','office-04.jpeg','office-05.jpeg',
+  'office-06.jpeg','office-07.jpeg','office-08.jpeg','office-09.jpeg','office-10.jpeg',
+  'office-11.jpeg','office-12.jpeg','office-13.jpeg','office-14.jpeg','office-15.jpeg',
+  'office-16.jpeg','office-17.jpeg','office-18.jpeg','office-19.jpeg',
+  'bg1.jpeg','bg2.jpeg','bg3.jpeg','bg4.jpeg','bg6.jpeg',
+  'tth-consultation.jpeg','tth-tax-desk.jpeg','em-consult.jpeg','em-office.jpeg','em-hallway.jpeg',
+];
+const pickImage = (slug) => PHOTO_POOL[Math.abs([...slug].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7)) % PHOTO_POOL.length];
+
 const proseSection = (inner) => `
 <section class="section alt">
   <div class="wrap">
@@ -2055,7 +2065,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Practical support for doing business in Vietnam',
     lead: 'Every engagement starts with understanding your plan. From there we advise, coordinate and execute — with licensed local professionals brought in wherever the law requires them.',
-    body: servicesBody + ctaBand('../', 'Not sure which service fits?', 'Describe your plan in a few lines — we will point you in the right direction.') },
+    body: imgBlock('../','office-08.jpeg','TTH Business advisory team in discussion with a client') + servicesBody + ctaBand('../', 'Not sure which service fits?', 'Describe your plan in a few lines — we will point you in the right direction.') },
 
   { file: 'services/company-formation-vietnam/index.html', root: '../../', active: 'services',
     title: 'Company Formation & Licensing in Vietnam — TTH Business',
@@ -2063,7 +2073,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Company Formation &amp; Licensing',
     lead: 'From entity choice to an operating company — we manage the registration sequence so you can plan around a real date.',
-    body: svcFormation + (PAGE_EXTRAS['company-formation-vietnam']||'') + svcExtra('company-formation-vietnam', '../../') + ctaBand('../../', 'Ready to set up your Vietnam company?', 'Send us your intended activity and timeline — we will map the approval path.') },
+    body: imgBlock('../../','office-05.jpeg','TTH Business advisory team in a client meeting in Ho Chi Minh City') + svcFormation + (PAGE_EXTRAS['company-formation-vietnam']||'') + svcExtra('company-formation-vietnam', '../../') + ctaBand('../../', 'Ready to set up your Vietnam company?', 'Send us your intended activity and timeline — we will map the approval path.') },
 
   { file: 'services/market-entry-vietnam/index.html', root: '../../', active: 'services',
     title: 'Market Entry Advisory for Vietnam — TTH Business',
@@ -2071,7 +2081,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Market Entry Advisory',
     lead: 'Straight answers on how your model works in Vietnam — before you commit capital.',
-    body: svcMarketEntry + (PAGE_EXTRAS['market-entry-vietnam']||'') + svcExtra('market-entry-vietnam', '../../') + ctaBand('../../', 'Evaluating Vietnam entry?', 'A short call usually answers the questions that take weeks of desk research.') },
+    body: imgBlock('../../','office-11.jpeg','TTH Business office in Ho Chi Minh City') + svcMarketEntry + (PAGE_EXTRAS['market-entry-vietnam']||'') + svcExtra('market-entry-vietnam', '../../') + ctaBand('../../', 'Evaluating Vietnam entry?', 'A short call usually answers the questions that take weeks of desk research.') },
 
   { file: 'services/compliance-support-vietnam/index.html', root: '../../', active: 'services',
     title: 'Compliance Support in Vietnam — TTH Business',
@@ -2079,7 +2089,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Compliance Support',
     lead: 'Every filing tracked, every deadline owned — so your Vietnamese entity stays in good standing.',
-    body: svcCompliance + (PAGE_EXTRAS['compliance-support-vietnam']||'') + svcExtra('compliance-support-vietnam', '../../') + ctaBand('../../', 'Want a compliance calendar built for your entity?', 'We will list every obligation and take ownership of the deadlines.') },
+    body: imgBlock('../../','office-15.jpeg','TTH Business advisory team reviewing documents') + svcCompliance + (PAGE_EXTRAS['compliance-support-vietnam']||'') + svcExtra('compliance-support-vietnam', '../../') + ctaBand('../../', 'Want a compliance calendar built for your entity?', 'We will list every obligation and take ownership of the deadlines.') },
 
   { file: 'services/tax-accounting-coordination/index.html', root: '../../', active: 'services',
     title: 'Tax & Accounting Coordination in Vietnam — TTH Business',
@@ -2087,7 +2097,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Tax &amp; Accounting Coordination',
     lead: 'Your taxes filed by licensed professionals — and actually explained to you.',
-    body: svcTax + (PAGE_EXTRAS['tax-accounting-coordination']||'') + svcExtra('tax-accounting-coordination', '../../') + ctaBand('../../', 'Need accounting coordination in Vietnam?', 'We will match you with a suitable firm and keep the filings on track.') },
+    body: imgBlock('../../','office-10.jpeg','TTH Business advisor working with client documents') + svcTax + (PAGE_EXTRAS['tax-accounting-coordination']||'') + svcExtra('tax-accounting-coordination', '../../') + ctaBand('../../', 'Need accounting coordination in Vietnam?', 'We will match you with a suitable firm and keep the filings on track.') },
 
   { file: 'services/work-permits-immigration/index.html', root: '../../', active: 'services',
     title: 'Work Permits & Immigration Support in Vietnam — TTH Business',
@@ -2103,7 +2113,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Project &amp; Transaction Support',
     lead: 'One coordination point on the ground for your acquisition, joint venture or expansion.',
-    body: svcProject + (PAGE_EXTRAS['project-transaction-support']||'') + svcExtra('project-transaction-support', '../../') + ctaBand('../../', 'Have a transaction or project in Vietnam?', 'Outline it briefly — we will tell you how we would run the coordination.') },
+    body: imgBlock('../../','office-02.jpeg','TTH Business team in a partnership meeting') + svcProject + (PAGE_EXTRAS['project-transaction-support']||'') + svcExtra('project-transaction-support', '../../') + ctaBand('../../', 'Have a transaction or project in Vietnam?', 'Outline it briefly — we will tell you how we would run the coordination.') },
 
   { file: 'services/employer-of-record-vietnam/index.html', root: '../../', active: 'services',
     title: 'Employer of Record & HR Outsourcing in Vietnam — TTH Business',
@@ -2119,7 +2129,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Importer of Record &amp; Trade Support',
     lead: 'Move goods into Vietnam under a licensed importer — while you keep commercial control.',
-    body: svcIOR + (PAGE_EXTRAS['importer-of-record-vietnam']||'') + svcExtra('importer-of-record-vietnam', '../../') + ctaBand('../../', 'Need to import into Vietnam?', 'Describe the goods and volumes — we will confirm the import route.') },
+    body: imgBlock('../../','office-13.jpeg','Ho Chi Minh City business district') + svcIOR + (PAGE_EXTRAS['importer-of-record-vietnam']||'') + svcExtra('importer-of-record-vietnam', '../../') + ctaBand('../../', 'Need to import into Vietnam?', 'Describe the goods and volumes — we will confirm the import route.') },
 
   { file: 'services/product-registration-vietnam/index.html', root: '../../', active: 'services',
     title: 'Product Registration & Market Access in Vietnam — TTH Business',
@@ -2127,7 +2137,7 @@ const PAGES = [
     eyebrow: 'Services',
     h1: 'Product Registration &amp; Market Access',
     lead: 'Get regulated products legally onto the Vietnamese market — registered correctly the first time.',
-    body: svcProductReg + (PAGE_EXTRAS['product-registration-vietnam']||'') + svcExtra('product-registration-vietnam', '../../') + ctaBand('../../', 'Have a product to register in Vietnam?', 'Tell us the product type — we will confirm which regime applies.') },
+    body: imgBlock('../../','office-07.jpeg','TTH Business team planning a registration project') + svcProductReg + (PAGE_EXTRAS['product-registration-vietnam']||'') + svcExtra('product-registration-vietnam', '../../') + ctaBand('../../', 'Have a product to register in Vietnam?', 'Tell us the product type — we will confirm which regime applies.') },
 
   { file: 'services/trademark-ip-vietnam/index.html', root: '../../', active: 'services',
     title: 'Trademark & IP Protection in Vietnam — TTH Business',
@@ -2159,7 +2169,7 @@ const PAGES = [
     eyebrow: 'Industries',
     h1: 'Manufacturing Investors',
     lead: 'The most involved entry type in Vietnam — and predictable when done in the right order.',
-    body: indManufacturing + (PAGE_EXTRAS['manufacturing-investors']||'') + indExtra('manufacturing-investors', '../../') + ctaBand('../../', 'Planning production in Vietnam?', 'Send the product and region — we will map the approval chain.') },
+    body: imgBlock('../../','office-14.jpeg','Advisory session with a manufacturing investor') + indManufacturing + (PAGE_EXTRAS['manufacturing-investors']||'') + indExtra('manufacturing-investors', '../../') + ctaBand('../../', 'Planning production in Vietnam?', 'Send the product and region — we will map the approval chain.') },
 
   { file: 'industries/technology-companies/index.html', root: '../../', active: 'industries',
     title: 'Advisory for Technology Companies in Vietnam — TTH Business',
@@ -2167,7 +2177,7 @@ const PAGES = [
     eyebrow: 'Industries',
     h1: 'Technology Companies',
     lead: 'Selling into Vietnam or building a team here — the setup differs, and so do the traps.',
-    body: indTech + (PAGE_EXTRAS['technology-companies']||'') + ctaBand('../../', 'Bringing a tech business to Vietnam?', 'Describe the model — we will outline structure and tax points.') },
+    body: imgBlock('../../','office-01.jpeg','TTH Business advisory team working together on laptops') + indTech + (PAGE_EXTRAS['technology-companies']||'') + ctaBand('../../', 'Bringing a tech business to Vietnam?', 'Describe the model — we will outline structure and tax points.') },
 
   { file: 'industries/trading-distribution/index.html', root: '../../', active: 'industries',
     title: 'Trading & Distribution Rights in Vietnam — TTH Business',
@@ -2175,7 +2185,7 @@ const PAGES = [
     eyebrow: 'Industries',
     h1: 'Trading &amp; Distribution',
     lead: 'Owning a company is not the same as having the right to trade — the licence layers explained.',
-    body: indTrading + (PAGE_EXTRAS['trading-distribution']||'') + ctaBand('../../', 'Planning to trade in Vietnam?', 'Tell us your goods and channels — we will map the registrations.') },
+    body: imgBlock('../../','office-17.jpeg','TTH Business partnership discussion') + indTrading + (PAGE_EXTRAS['trading-distribution']||'') + ctaBand('../../', 'Planning to trade in Vietnam?', 'Tell us your goods and channels — we will map the registrations.') },
 
   { file: 'industries/education-services/index.html', root: '../../', active: 'industries',
     title: 'Advisory for Education Providers in Vietnam — TTH Business',
@@ -2183,7 +2193,7 @@ const PAGES = [
     eyebrow: 'Industries',
     h1: 'Education &amp; Training Providers',
     lead: 'A conditional sector — open to foreign investors, but through defined institutional approvals.',
-    body: indEducation + (PAGE_EXTRAS['education-services']||'') + ctaBand('../../', 'Planning an education project?', 'Talk to us early — sequencing the approvals matters here.') },
+    body: imgBlock('../../','office-19.jpeg','TTH Business advisor desk with documents') + indEducation + (PAGE_EXTRAS['education-services']||'') + ctaBand('../../', 'Planning an education project?', 'Talk to us early — sequencing the approvals matters here.') },
 
   { file: 'privacy/index.html', root: '../', active: '',
     title: 'Privacy Notice — TTH Business',
@@ -2191,7 +2201,7 @@ const PAGES = [
     eyebrow: 'Privacy',
     h1: 'Privacy notice',
     lead: 'What we collect, how we use it, and how to reach us about your data.',
-    body: privacyBody },
+    body: imgBlock('../','office-12.jpeg','TTH Business office workspace') + privacyBody },
 
   { file: 'about/index.html', root: '../', active: 'about',
     title: 'About — TTH Business',
@@ -2207,7 +2217,7 @@ const PAGES = [
     eyebrow: 'Contact',
     h1: 'Get in touch',
     lead: 'Tell us briefly what you are working on. We reply within one business day.',
-    body: contactBody },
+    body: imgBlock('../','office-06.jpeg','TTH Business advisor preparing for a client call') + contactBody },
 
   { file: 'faq/index.html', root: '../', active: 'faq',
     title: 'FAQ — Setting Up a Company in Vietnam — TTH Business',
@@ -2215,7 +2225,7 @@ const PAGES = [
     eyebrow: 'Common questions',
     h1: 'Company formation in Vietnam',
     lead: 'What foreign founders ask before they set up.',
-    body: `
+    body: imgBlock('../','office-16.jpeg','TTH Business handshake with a client') + `
 <section class="section alt">
   <div class="wrap">
     <div class="prose faq-list">
@@ -2299,7 +2309,7 @@ for (const a of ALL_ARTICLES) {
     eyebrow: 'Insights · ' + CATS[a.cat],
     h1: a.h1,
     lead: a.lead,
-    body: (a.wrapped ? a.body : proseSection(a.body)) + (PAGE_EXTRAS['art:' + a.slug] || '') +
+    body: imgBlock('../../', pickImage(a.slug), 'TTH Business advisory team in Ho Chi Minh City') + (a.wrapped ? a.body : proseSection(a.body)) + (PAGE_EXTRAS['art:' + a.slug] || '') +
       ctaBand('../../', a.ctaH2 || 'Questions about your situation in Vietnam?', a.ctaP || 'Send us a short description — we will point you in the right direction.'),
   });
 }
